@@ -45,7 +45,7 @@ public sealed class MinecraftBellVisual : MonoBehaviour
 
 	public static Vector3 SourceAngles(float ticks, Vector3Int direction)
 	{
-		float num = MinecraftPhysics.Sin(ticks / MathF.PI) / (4f + ticks / 3f);
+		float num = MinecraftPhysics.Sin(ticks / Mathf.PI) / (4f + ticks / 3f);
 		if (!(direction == Vector3Int.back))
 		{
 			if (!(direction == Vector3Int.forward))

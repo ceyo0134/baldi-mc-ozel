@@ -305,7 +305,7 @@ public class MinecraftInventory : MonoBehaviour
 					}
 				}
 			}
-			int num = MinecraftControlOptions.ScrollSteps(Input.GetAxis("Mouse ScrollWheel"));
+			int num = MinecraftControlOptions.ScrollSteps((Application.isMobilePlatform ? 0f : Input.GetAxis("Mouse ScrollWheel")));
 			if (num != 0)
 			{
 				selected = ((selected - num) % 9 + 9) % 9;

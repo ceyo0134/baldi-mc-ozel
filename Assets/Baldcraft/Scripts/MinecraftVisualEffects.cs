@@ -1028,7 +1028,7 @@ public sealed class MinecraftVisualEffects : MonoBehaviour
 			screen.GetComponent<MeshFilter>().sharedMesh = screenMesh;
 		}
 		screen.SetActive(value: true);
-		float num2 = Mathf.Tan(camera.fieldOfView * (MathF.PI / 180f) / 2f) / Mathf.Tan(0.61086524f);
+		float num2 = Mathf.Tan(camera.fieldOfView * (Mathf.PI / 180f) / 2f) / Mathf.Tan(0.61086524f);
 		screen.transform.localScale = new Vector3(num2, num2, 1f);
 	}
 
@@ -1093,7 +1093,7 @@ public sealed class MinecraftVisualEffects : MonoBehaviour
 				if (particle.kind == "flash")
 				{
 					float num3 = (float)particle.age + motor.RenderAlpha - 1f;
-					num = 7.1f * Mathf.Sin(num3 * 0.25f * MathF.PI);
+					num = 7.1f * Mathf.Sin(num3 * 0.25f * Mathf.PI);
 					Color color = particle.visual.color;
 					color.a = 0.6f - num3 * 0.25f * 0.5f;
 					particle.visual.color = color;
@@ -1105,7 +1105,7 @@ public sealed class MinecraftVisualEffects : MonoBehaviour
 				Vector3 vector = particle.start - particle.end;
 				float y = Mathf.Atan2(vector.x, vector.z) * 57.29578f;
 				float num4 = Mathf.Atan2(vector.y, new Vector2(vector.x, vector.z).magnitude) * 57.29578f;
-				float angle = Mathf.Sin(((float)particle.age + motor.RenderAlpha - MathF.PI * 2f) * 0.05f) * 2f * 57.29578f;
+				float angle = Mathf.Sin(((float)particle.age + motor.RenderAlpha - Mathf.PI * 2f) * 0.05f) * 2f * 57.29578f;
 				particle.visual.transform.rotation = Quaternion.Euler(0f - num4 - 90f, y, 0f) * Quaternion.AngleAxis(angle, Vector3.up);
 			}
 			else

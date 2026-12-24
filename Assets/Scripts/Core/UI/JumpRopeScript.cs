@@ -38,7 +38,8 @@ public class JumpRopeScript : MonoBehaviour
 	private void RopeHit()
 	{
 		ropeHit = true; //Set ropehit to true
-		if (cs.jumpHeight <= 0.2f)
+		float jumped = ps.isMinecraftMode ? Mathf.Max(0f, ps.transform.position.y - ps.frozenPosition.y) : cs.jumpHeight;
+		if (jumped <= 0.2f)
 		{
 			Fail(); //Fail
 		}

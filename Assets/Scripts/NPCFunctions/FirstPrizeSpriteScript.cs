@@ -8,7 +8,8 @@ public class FirstPrizeSpriteScript : MonoBehaviour
 	}
 	private void Update()
 	{
-		angleF = Mathf.Atan2(cam.position.z - body.position.z, cam.position.x - body.position.x) * 57.29578f;
+		Transform view = (MinecraftIntegrationManager.Instance != null && MinecraftIntegrationManager.Instance.isMinecraftMode && MinecraftIntegrationManager.Instance.minecraftCamera != null) ? MinecraftIntegrationManager.Instance.minecraftCamera.transform : cam;
+		angleF = Mathf.Atan2(view.position.z - body.position.z, view.position.x - body.position.x) * 57.29578f;
 		if (angleF < 0f)
 		{
 			angleF += 360f;

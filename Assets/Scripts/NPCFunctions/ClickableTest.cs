@@ -17,7 +17,7 @@ public class ClickableTest : MonoBehaviour
 		{
 			Ray ray = Camera.main.ScreenPointToRay(ControlFreak2.CF2Input.mousePosition);
 			RaycastHit raycastHit;
-			if (Physics.Raycast(ray, out raycastHit) && (raycastHit.transform.tag == "Notebook" & Vector3.Distance(player.position, transform.position) < 10f)) // If you are looking at a notebook
+			if (MinecraftInteract.Raycast(ray, out raycastHit) && (raycastHit.transform.tag == "Notebook" & Vector3.Distance(player.position, transform.position) < 10f)) // If you are looking at a notebook
 			{
 				test.PlayOneShot(testHit);
 				gameObject.SetActive(false); //Disable the notebook

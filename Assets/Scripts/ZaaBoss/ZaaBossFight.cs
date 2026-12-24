@@ -125,7 +125,7 @@ public class ZaaBossFight : MonoBehaviour
 		switch (state)
 		{
 			case State.Waiting:
-				if (gc.finaleMode && gc.exitsReached >= 3 && !player.gameOver) TryTrigger();
+				if (!player.isMinecraftMode && gc.finaleMode && gc.exitsReached >= 3 && !player.gameOver) TryTrigger();
 				return;
 			case State.Intro:
 				HandleThrowInput();

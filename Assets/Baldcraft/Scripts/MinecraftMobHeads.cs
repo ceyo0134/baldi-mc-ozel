@@ -196,15 +196,15 @@ public static class MinecraftMobHeads
 	{
 		if (kind == "dragon" && part == "jaw")
 		{
-			return Quaternion.Euler((Mathf.Sin(phase * MathF.PI * 0.2f) + 1f) * 0.2f * 57.29578f, 0f, 0f);
+			return Quaternion.Euler((Mathf.Sin(phase * Mathf.PI * 0.2f) + 1f) * 0.2f * 57.29578f, 0f, 0f);
 		}
 		if (kind == "piglin" && part == "left_ear")
 		{
-			return Quaternion.Euler(0f, 0f, (Mathf.Cos(phase * MathF.PI * 0.24f) + 2.5f) * 0.2f * 57.29578f);
+			return Quaternion.Euler(0f, 0f, (Mathf.Cos(phase * Mathf.PI * 0.24f) + 2.5f) * 0.2f * 57.29578f);
 		}
 		if (kind == "piglin" && part == "right_ear")
 		{
-			return Quaternion.Euler(0f, 0f, (0f - (Mathf.Cos(phase * MathF.PI * 0.2f) + 2.5f)) * 0.2f * 57.29578f);
+			return Quaternion.Euler(0f, 0f, (0f - (Mathf.Cos(phase * Mathf.PI * 0.2f) + 2.5f)) * 0.2f * 57.29578f);
 		}
 		return original;
 	}

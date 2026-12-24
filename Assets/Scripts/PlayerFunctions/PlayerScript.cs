@@ -16,16 +16,24 @@ public class PlayerScript : MonoBehaviour
 	}
 	private void Update()
 	{
-		transform.position = new Vector3(transform.position.x, height, transform.position.z);
-		MouseMove();
+		if (!isMinecraftMode)
+		{
+			transform.position = new Vector3(transform.position.x, height, transform.position.z);
+			MouseMove();
+		}
 		PlayerMove();
 		StaminaCheck();
 		GuiltCheck();
-		if (cc.velocity.magnitude > 0f)
+		if (!isMinecraftMode && cc.velocity.magnitude > 0f)
 		{
 			gc.LockMouse();
 		}
-		if (jumpRope & (transform.position - frozenPosition).magnitude >= 1f) // If the player moves, deactivate the jumprope minigame
+		Vector3 ropeMove = transform.position - frozenPosition;
+		if (isMinecraftMode)
+		{
+			ropeMove.y = 0f; // Minecraft modunda ziplamak ipi bozmasin
+		}
+		if (jumpRope & ropeMove.magnitude >= 1f) // If the player moves, deactivate the jumprope minigame
 		{
 			DeactivateJumpRope();
 		}
@@ -47,6 +55,10 @@ public class PlayerScript : MonoBehaviour
 	}
 	private void PlayerMove()
 	{
+		if (isMinecraftMode)
+		{
+			return;
+		}
 		float turnInput = ControlFreak2.CF2Input.GetAxis("Strafe");
 		float forwardInput = ControlFreak2.CF2Input.GetAxis("Forward");
 		if (Mathf.Abs(turnInput) < joystickDeadZone) turnInput = 0f;
@@ -94,6 +106,10 @@ public class PlayerScript : MonoBehaviour
 	}
 	private void StaminaCheck()
 	{
+		if (isMinecraftMode)
+		{
+			return;
+		}
 		if (cc.velocity.magnitude > 0.1f)
 		{
 			if (Singleton<InputManager>.Instance.GetActionKey(InputAction.Run) & stamina > 0f)
@@ -113,6 +129,10 @@ public class PlayerScript : MonoBehaviour
 	}
 	private void OnTriggerEnter(Collider other)
 	{
+		if (MinecraftNativeNpcClone.PlayerContact(this, other, 0) || (MinecraftCombat.IsBaldiCollider(other) && MinecraftCombat.HandleContact(other)) || (MinecraftIntegrationManager.Instance != null && MinecraftIntegrationManager.Instance.isMinecraftMode && MinecraftIntegrationManager.Instance.isCreative))
+		{
+			return;
+		}
 		if (other.transform.name == "Baldi" & !gc.debugMode)
 		{
 			gameOver = true;
@@ -136,6 +156,10 @@ public class PlayerScript : MonoBehaviour
 	}
 	private void OnTriggerStay(Collider other)
 	{
+		if (MinecraftNativeNpcClone.PlayerContact(this, other, 1) || (MinecraftCombat.IsBaldiCollider(other) && MinecraftCombat.HandleContact(other)) || (MinecraftIntegrationManager.Instance != null && MinecraftIntegrationManager.Instance.isMinecraftMode && MinecraftIntegrationManager.Instance.isCreative))
+		{
+			return;
+		}
 		if (other.transform.name == "Gotta Sweep")
 		{
 			sweeping = true;
@@ -149,6 +173,10 @@ public class PlayerScript : MonoBehaviour
 	}
 	private void OnTriggerExit(Collider other)
 	{
+		if (MinecraftNativeNpcClone.PlayerContact(this, other, 2))
+		{
+			return;
+		}
 		if (other.transform.name == "Office Trigger")
 		{
 			ResetGuilt("escape", door.lockTime);
@@ -242,4 +270,10 @@ public class PlayerScript : MonoBehaviour
 	public float height;
 	public Material blackSky;
 	public Canvas hud;
+	[System.NonSerialized]
+	public bool isMinecraftMode;
+	public void SyncModeRotation()
+	{
+		playerRotation = transform.rotation;
+	}
 }

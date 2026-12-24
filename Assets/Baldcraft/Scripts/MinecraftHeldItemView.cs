@@ -276,7 +276,7 @@ public class MinecraftHeldItemView : MonoBehaviour
 		{
 			return;
 		}
-		float num3 = Mathf.Tan(manager.minecraftCamera.fieldOfView * (MathF.PI / 180f) / 2f) / Mathf.Tan(0.61086524f);
+		float num3 = Mathf.Tan(manager.minecraftCamera.fieldOfView * (Mathf.PI / 180f) / 2f) / Mathf.Tan(0.61086524f);
 		projection.localScale = new Vector3(num3, num3, 1f);
 		float renderAlpha = motor.RenderAlpha;
 		for (int k = 0; k < 2; k++)
@@ -416,7 +416,7 @@ public class MinecraftHeldItemView : MonoBehaviour
 			float num3 = (float)duration - timeHeld;
 			float num4 = num3 / (float)Mathf.Max(1, duration);
 			float num5 = 1f - (float)Math.Pow(num4, 27.0);
-			return ((num4 < 0.8f) ? T(0f, Mathf.Abs(MinecraftPhysics.Cos(num3 / 4f * MathF.PI) * 0.1f), 0f) : Matrix4x4.identity) * T((float)num * num5 * 0.6f, (0f - num5) * 0.5f, 0f) * R((float)num * num5 * 90f, Vector3.up) * R(num5 * 10f, Vector3.right) * R((float)num * num5 * 30f, Vector3.forward) * matrix4x;
+			return ((num4 < 0.8f) ? T(0f, Mathf.Abs(MinecraftPhysics.Cos(num3 / 4f * Mathf.PI) * 0.1f), 0f) : Matrix4x4.identity) * T((float)num * num5 * 0.6f, (0f - num5) * 0.5f, 0f) * R((float)num * num5 * 90f, Vector3.up) * R(num5 * 10f, Vector3.right) * R((float)num * num5 * 30f, Vector3.forward) * matrix4x;
 		}
 		case "spear":
 			return T((float)num * 0.56f, -0.52f, -0.72f) * SpearUse(stack, timeHeld, num);
@@ -456,9 +456,9 @@ public class MinecraftHeldItemView : MonoBehaviour
 
 	private static Matrix4x4 Swing(float attack, int sign)
 	{
-		float num = MinecraftPhysics.Sin(Mathf.Sqrt(attack) * MathF.PI);
-		float num2 = MinecraftPhysics.Sin(attack * attack * MathF.PI);
-		return T((float)(-sign) * 0.4f * num, 0.2f * MinecraftPhysics.Sin(Mathf.Sqrt(attack) * MathF.PI * 2f), -0.2f * MinecraftPhysics.Sin(attack * MathF.PI)) * R((float)sign * (45f - 20f * num2), Vector3.up) * R((float)(sign * -20) * num, Vector3.forward) * R(-80f * num, Vector3.right) * R(sign * -45, Vector3.up);
+		float num = MinecraftPhysics.Sin(Mathf.Sqrt(attack) * Mathf.PI);
+		float num2 = MinecraftPhysics.Sin(attack * attack * Mathf.PI);
+		return T((float)(-sign) * 0.4f * num, 0.2f * MinecraftPhysics.Sin(Mathf.Sqrt(attack) * Mathf.PI * 2f), -0.2f * MinecraftPhysics.Sin(attack * Mathf.PI)) * R((float)sign * (45f - 20f * num2), Vector3.up) * R((float)(sign * -20) * num, Vector3.forward) * R(-80f * num, Vector3.right) * R(sign * -45, Vector3.up);
 	}
 
 	private static float Progress(float value, float min, float max)
@@ -468,7 +468,7 @@ public class MinecraftHeldItemView : MonoBehaviour
 
 	private static float InOutSine(float x)
 	{
-		return (0f - (MinecraftPhysics.Cos(MathF.PI * x) - 1f)) / 2f;
+		return (0f - (MinecraftPhysics.Cos(Mathf.PI * x) - 1f)) / 2f;
 	}
 
 	private static float OutBack(float x)
@@ -546,8 +546,8 @@ public class MinecraftHeldItemView : MonoBehaviour
 		float num11 = InOutElastic(Progress(time - 20f, num3 - 40, num3));
 		num11 = 1f - (1f - num11) * (1f - num11) * (1f - num11);
 		float num12 = 2f * Mathf.Sqrt(1f - (num9 - 1f) * (num9 - 1f)) - 2f * (1f - Mathf.Sqrt(1f - num10 * num10));
-		float num13 = MinecraftPhysics.Sin(time * 19f * (MathF.PI / 180f)) * num12;
-		float num14 = MinecraftPhysics.Sin(time * 30f * (MathF.PI / 180f)) * num12;
+		float num13 = MinecraftPhysics.Sin(time * 19f * (Mathf.PI / 180f)) * num12;
+		float num14 = MinecraftPhysics.Sin(time * 30f * (Mathf.PI / 180f)) * num12;
 		return T((float)sign * (num5 * 0.15f - num8 * 0.05f - num9 * 0.1f + num13 * 0.005f), (0f - num5) * 0.075f + num7 * 0.075f + num14 * 0.01f, num6 * 0.05f - num8 * 0.05f + num13 * 0.005f) * T(0f, 0.1f, 0f) * R(-65f * InOutBack(num5) - 35f * num11 + 100f * num10 - 0.5f * num14, Vector3.right) * T(0f, -0.1f, 0f) * T((float)sign * 0.15f, 0f, 0f) * R((float)(-sign) * (-90f * Progress(num5, 0.5f, 0.55f) + 90f * num9 + 2f * num13), Vector3.up) * T((float)(-sign) * 0.15f, 0f, 0f);
 	}
 

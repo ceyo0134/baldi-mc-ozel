@@ -8,41 +8,42 @@ public class DoorScript : MonoBehaviour
 	}
 	private void Update()
 	{
-		if (lockTime > 0f) // If the lock time is greater then 0, decrease lockTime
-		{
-			lockTime -= 1f * Time.deltaTime;
-		}
-		else if (bDoorLocked) //If the door is locked, unlock it
-		{
-			UnlockDoor();
-		}
-		if (openTime > 0f) // If the open time is greater then 0, decrease lockTime Decrease open time
+		AdvanceLockTimer();
+		if (openTime > 0f && !StaysOpen) // If the open time is greater then 0, decrease lockTime Decrease open time
 		{
 			openTime -= 1f * Time.deltaTime;
 		}
-		if (openTime <= 0f & bDoorOpen)
+		if (openTime <= 0f && bDoorOpen && !StaysOpen)
 		{
-			barrier.enabled = true; // Turn on collision
-			invisibleBarrier.enabled = true; //Enable the invisible barrier
-			bDoorOpen = false; //Set the door open status to false
-			inside.material = closed; // Change one side of the door to the closed material
-			outside.material = closedOutside; // Change the other side of the door to the closed material
-            if (silentOpens <= 0) //If the door isn't silent
-			{
-				myAudio.PlayOneShot(doorClose, 1f); //Play the door close sound
-			}
+			CloseDoor();
 		}
-		if (Singleton<InputManager>.Instance.GetActionKeyDown(InputAction.Interact) && Time.timeScale != 0f) //If the door is left clicked and the game isn't paused
+		if ((MinecraftInteract.InteractPressed() && !MinecraftInteract.SneakHoldingItem()) && Time.timeScale != 0f) //If the door is left clicked and the game isn't paused
 		{
 			Ray ray = Camera.main.ScreenPointToRay(new Vector3((float)(Screen.width / 2), (float)(Screen.height / 2), 0f));
 			RaycastHit raycastHit;
-			if (Physics.Raycast(ray, out raycastHit) && (raycastHit.collider == trigger & Vector3.Distance(player.position, transform.position) < openingDistance & !bDoorLocked))
+			if (MinecraftInteract.Raycast(ray, out raycastHit) && (MinecraftInteract.HitsDoor(raycastHit, this) & MinecraftInteract.WithinLegacyRange(player.position, transform.position, openingDistance) & !bDoorLocked))
 			{
 				if (baldi.isActiveAndEnabled & silentOpens <= 0)
 				{
 					baldi.Hear(transform.position, 1f); //If the door isn't silent, Baldi hears the door with a priority of 1.
 				}
-				OpenDoor();
+				if (MinecraftIntegrationManager.Instance != null && MinecraftIntegrationManager.Instance.isMinecraftMode)
+				{
+					player.GetComponent<MinecraftPlayerController>()?.TriggerSwing();
+					keepOpen = !bDoorOpen;
+					if (bDoorOpen)
+					{
+						CloseDoor();
+					}
+					else
+					{
+						OpenDoor();
+					}
+				}
+				else
+				{
+					OpenDoor();
+				}
 				if (silentOpens > 0) //If the door is silent
 				{
 					silentOpens--; //Decrease the amount of opens the door will stay quite for.
@@ -72,6 +73,8 @@ public class DoorScript : MonoBehaviour
 	}
 	public void LockDoor(float time) //Lock the door for a specified amount of time
 	{
+		keepOpen = false;
+		lockFrame = Time.frameCount;
 		bDoorLocked = true;
 		lockTime = time;
 	}
@@ -110,4 +113,50 @@ public class DoorScript : MonoBehaviour
 	private float openTime;
 	public float lockTime;
 	private AudioSource myAudio;
+	private bool keepOpen;
+	private int lockFrame = -1;
+	private bool StaysOpen
+	{
+		get
+		{
+			return keepOpen && MinecraftIntegrationManager.Instance != null && MinecraftIntegrationManager.Instance.isMinecraftMode;
+		}
+	}
+	public void CloseDoor()
+	{
+		barrier.enabled = true;
+		invisibleBarrier.enabled = true;
+		bDoorOpen = false;
+		inside.material = closed;
+		outside.material = closedOutside;
+		if (silentOpens <= 0 && myAudio != null && myAudio.isActiveAndEnabled)
+		{
+			myAudio.PlayOneShot(doorClose, 1f);
+		}
+	}
+	public bool OpenForNpc()
+	{
+		if (!isActiveAndEnabled || bDoorLocked)
+		{
+			return false;
+		}
+		OpenDoor();
+		return true;
+	}
+	public void AdvanceLockTimer()
+	{
+		if (lockFrame == Time.frameCount)
+		{
+			return;
+		}
+		lockFrame = Time.frameCount;
+		if (lockTime > 0f)
+		{
+			lockTime = Mathf.Max(0f, lockTime - Time.deltaTime);
+		}
+		if (lockTime <= 0f && bDoorLocked)
+		{
+			UnlockDoor();
+		}
+	}
 }

@@ -81,7 +81,7 @@ public sealed class MinecraftDragonBreathCloud : MonoBehaviour
 		}
 		float unitsPerBlock = manager.minecraftController.unitsPerBlock;
 		bool flag = ticks < 20;
-		int num = (flag ? 2 : Mathf.CeilToInt(MathF.PI * radius * radius));
+		int num = (flag ? 2 : Mathf.CeilToInt(Mathf.PI * radius * radius));
 		for (int i = 0; i < num; i++)
 		{
 			Vector2 vector = UnityEngine.Random.insideUnitCircle * (flag ? 0.2f : radius) * unitsPerBlock;

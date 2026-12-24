@@ -5,7 +5,10 @@ public class SwingingDoorScript : MonoBehaviour
 	private void Start()
 	{
 		myAudio = GetComponent<AudioSource>();
-		bDoorLocked = true;
+		if (!minecraftPlaced)
+		{
+			bDoorLocked = true;
+		}
 	}
 	private void Update()
 	{
@@ -45,7 +48,7 @@ public class SwingingDoorScript : MonoBehaviour
 	}
 	private void OnTriggerEnter(Collider other)
 	{
-		if (!(gc.notebooks < 2 & other.tag == "Player"))
+		if (minecraftPlaced || !(gc.notebooks < 2 & other.tag == "Player"))
 		{
 			if (!bDoorLocked)
 			{
@@ -95,4 +98,45 @@ public class SwingingDoorScript : MonoBehaviour
 	public bool bDoorLocked;
 	private bool requirementMet;
 	private AudioSource myAudio;
+	private bool minecraftPlaced;
+	public bool IsMinecraftPlaced
+	{
+		get
+		{
+			return minecraftPlaced;
+		}
+	}
+	public bool OpenForNpc(bool entering)
+	{
+		if (!isActiveAndEnabled || bDoorLocked)
+		{
+			return false;
+		}
+		if (entering)
+		{
+			if (myAudio == null)
+			{
+				myAudio = GetComponent<AudioSource>();
+			}
+			if (myAudio != null)
+			{
+				myAudio.PlayOneShot(doorOpen, 1f);
+			}
+		}
+		bDoorOpen = true;
+		inside.sharedMaterial = open;
+		outside.sharedMaterial = openOutside;
+		openTime = 2f;
+		return true;
+	}
+	public void InitializeMinecraftPlaced()
+	{
+		minecraftPlaced = true;
+		requirementMet = true;
+		openTime = 0f;
+		lockTime = 0f;
+		bDoorOpen = false;
+		myAudio = GetComponent<AudioSource>();
+		UnlockDoor();
+	}
 }

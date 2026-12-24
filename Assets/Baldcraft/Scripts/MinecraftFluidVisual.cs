@@ -339,7 +339,7 @@ public sealed class MinecraftFluidVisual : MonoBehaviour
 			int arg2 = 0;
 			if (vector3.x != 0f || vector3.z != 0f)
 			{
-				float f = Mathf.Atan2(vector3.z, vector3.x) - MathF.PI / 2f;
+				float f = Mathf.Atan2(vector3.z, vector3.x) - Mathf.PI / 2f;
 				float num6 = Mathf.Sin(f) * 0.25f;
 				float num7 = Mathf.Cos(f) * 0.25f;
 				arg = new Vector2[4]

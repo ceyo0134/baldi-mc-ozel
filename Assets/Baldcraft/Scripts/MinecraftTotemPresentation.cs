@@ -114,7 +114,7 @@ public sealed class MinecraftTotemPresentation : MonoBehaviour
 		float num = Mathf.Clamp01(progress);
 		float num2 = num * num;
 		float num3 = num * num2;
-		float num4 = (10.25f * num3 * num2 - 24.95f * num2 * num2 + 25.5f * num3 - 13.8f * num2 + 4f * num) * MathF.PI;
+		float num4 = (10.25f * num3 * num2 - 24.95f * num2 * num2 + 25.5f * num3 - 13.8f * num2 + 4f * num) * Mathf.PI;
 		float num5 = Mathf.Abs(Mathf.Sin(num4 * 2f));
 		Vector3 pos = new Vector3(offsetX * 0.3f * aspect * num5, offsetY * 0.3f * num5, 10f - 9f * Mathf.Sin(num4));
 		Quaternion q = Quaternion.AngleAxis(-900f * Mathf.Abs(Mathf.Sin(num4)), Vector3.up) * Quaternion.AngleAxis(-6f * Mathf.Cos(num * 8f), Vector3.right) * Quaternion.AngleAxis(6f * Mathf.Cos(num * 8f), Vector3.forward);
@@ -246,7 +246,7 @@ public sealed class MinecraftTotemPresentation : MonoBehaviour
 			if (IsActive)
 			{
 				CurrentPose = Evaluate(((float)(40 - RemainingTicks) + motor.RenderAlpha) / 40f, offX, offY, manager.minecraftCamera.aspect);
-				float num = Mathf.Tan(manager.minecraftCamera.fieldOfView * (MathF.PI / 180f) / 2f) / Mathf.Tan(0.61086524f);
+				float num = Mathf.Tan(manager.minecraftCamera.fieldOfView * (Mathf.PI / 180f) / 2f) / Mathf.Tan(0.61086524f);
 				item.localPosition = Vector3.Scale(CurrentPose.GetColumn(3), new Vector3(num, num, 1f));
 				item.localRotation = CurrentPose.rotation;
 				item.localScale = Vector3.Scale(CurrentPose.lossyScale, new Vector3(num, num, 1f));

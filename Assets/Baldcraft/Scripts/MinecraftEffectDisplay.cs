@@ -187,7 +187,7 @@ public static class MinecraftEffectDisplay
 					if (!effect.ambient && effect.duration != -1 && effect.duration <= 200)
 					{
 						int num8 = 10 - effect.duration / 20;
-						alpha = Mathf.Clamp01(Mathf.Clamp((float)effect.duration / 100f, 0f, 0.5f) + Mathf.Cos((float)effect.duration * MathF.PI / 5f) * Mathf.Clamp((float)num8 / 40f, 0f, 0.25f));
+						alpha = Mathf.Clamp01(Mathf.Clamp((float)effect.duration / 100f, 0f, 0.5f) + Mathf.Cos((float)effect.duration * Mathf.PI / 5f) * Mathf.Clamp((float)num8 / 40f, 0f, 0.25f));
 					}
 					Sprite(effect.id, new Rect(num6 + 3f, num7 + 3f, 18f, 18f), alpha);
 				}

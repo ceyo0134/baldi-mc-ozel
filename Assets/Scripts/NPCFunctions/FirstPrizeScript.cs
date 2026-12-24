@@ -52,9 +52,9 @@ public class FirstPrizeScript : MonoBehaviour
 	}
 	private void FixedUpdate()
 	{
-		Vector3 direction = player.position - transform.position;
+		Vector3 direction = MinecraftNativeNpcClone.PlayerSightDirection(player, transform.position, player.position - transform.position);
 		RaycastHit raycastHit;
-		if (Physics.Raycast(transform.position, direction, out raycastHit, float.PositiveInfinity, 769, QueryTriggerInteraction.Ignore) & raycastHit.transform.tag == "Player")
+		if (Physics.Raycast(transform.position, direction, out raycastHit, float.PositiveInfinity, 769, QueryTriggerInteraction.Ignore) && raycastHit.transform.CompareTag("Player"))
 		{
 			if (!playerSeen && !audioDevice.isPlaying)
 			{

@@ -52,16 +52,16 @@ public class GameControllerScript : MonoBehaviour
 				Time.timeScale = 1f;
 			}
 
-			if (Singleton<InputManager>.Instance.GetActionKeyDown(InputAction.UseItem) && Time.timeScale != 0f)
+			if (Singleton<InputManager>.Instance.GetActionKeyDown(InputAction.UseItem) && Time.timeScale != 0f && !isMinecraftMode)
 			{
 				UseItem();
 			}
 
-			if (ControlFreak2.CF2Input.GetAxis("Mouse ScrollWheel") > 0f && Time.timeScale != 0f)
+			if (ControlFreak2.CF2Input.GetAxis("Mouse ScrollWheel") > 0f && Time.timeScale != 0f && !isMinecraftMode)
 			{
 				DecreaseItemSelection();
 			}
-			else if (ControlFreak2.CF2Input.GetAxis("Mouse ScrollWheel") < 0f && Time.timeScale != 0f)
+			else if (ControlFreak2.CF2Input.GetAxis("Mouse ScrollWheel") < 0f && Time.timeScale != 0f && !isMinecraftMode)
 			{
 				IncreaseItemSelection();
 			}
@@ -352,6 +352,17 @@ public class GameControllerScript : MonoBehaviour
 	}
 	public void CollectItem(int item_ID)
 	{
+		if (isMinecraftMode && MinecraftIntegrationManager.Instance != null)
+		{
+			MinecraftInventory inv = MinecraftIntegrationManager.Instance.GetComponent<MinecraftInventory>();
+			MinecraftItemStack stack = new MinecraftItemStack(MinecraftItemRegistry.FromSchoolItem(item_ID));
+			if (inv.Add(stack) > 0)
+			{
+				inv.Drop(stack);
+			}
+			inv.GetComponent<MinecraftItemUse>()?.ProtectSchoolPickup();
+			return;
+		}
 		for (int i = 0; i < item.Length; i++)
 		{
 			if (item[i] == 0)
@@ -381,7 +392,7 @@ public class GameControllerScript : MonoBehaviour
 			{
 				Ray ray = Camera.main.ScreenPointToRay(new Vector3((float)(Screen.width / 2), (float)(Screen.height / 2), 0f));
 				RaycastHit raycastHit;
-				if (Physics.Raycast(ray, out raycastHit) && (raycastHit.collider.tag == "SwingingDoor" & Vector3.Distance(playerTransform.position, raycastHit.transform.position) <= 10f))
+				if (MinecraftInteract.Raycast(ray, out raycastHit) && (raycastHit.collider.tag == "SwingingDoor" & MinecraftInteract.WithinLegacyRange(playerTransform.position, raycastHit.transform.position, 10f, true)))
 				{
 					raycastHit.collider.gameObject.GetComponent<SwingingDoorScript>().LockDoor(15f);
 					ResetItem();
@@ -391,7 +402,7 @@ public class GameControllerScript : MonoBehaviour
 			{
 				Ray ray2 = Camera.main.ScreenPointToRay(new Vector3((float)(Screen.width / 2), (float)(Screen.height / 2), 0f));
 				RaycastHit raycastHit2;
-				if (Physics.Raycast(ray2, out raycastHit2) && (raycastHit2.collider.tag == "Door" & Vector3.Distance(playerTransform.position, raycastHit2.transform.position) <= 10f))
+				if (MinecraftInteract.Raycast(ray2, out raycastHit2) && (raycastHit2.collider.tag == "Door" & MinecraftInteract.WithinLegacyRange(playerTransform.position, raycastHit2.transform.position, 10f, true)))
 				{
 					DoorScript component = raycastHit2.collider.gameObject.GetComponent<DoorScript>();
 					if (component.DoorLocked)
@@ -414,19 +425,19 @@ public class GameControllerScript : MonoBehaviour
 			{
 				Ray ray3 = Camera.main.ScreenPointToRay(new Vector3((float)(Screen.width / 2), (float)(Screen.height / 2), 0f));
 				RaycastHit raycastHit3;
-				if (Physics.Raycast(ray3, out raycastHit3))
+				if (MinecraftInteract.Raycast(ray3, out raycastHit3))
 				{
-					if (raycastHit3.collider.name == "BSODAMachine" & Vector3.Distance(playerTransform.position, raycastHit3.transform.position) <= 10f)
+					if (raycastHit3.collider.name == "BSODAMachine" & MinecraftInteract.WithinLegacyRange(playerTransform.position, raycastHit3.transform.position, 10f, true))
 					{
 						ResetItem();
 						CollectItem(4);
 					}
-					else if (raycastHit3.collider.name == "ZestyMachine" & Vector3.Distance(playerTransform.position, raycastHit3.transform.position) <= 10f)
+					else if (raycastHit3.collider.name == "ZestyMachine" & MinecraftInteract.WithinLegacyRange(playerTransform.position, raycastHit3.transform.position, 10f, true))
 					{
 						ResetItem();
 						CollectItem(1);
 					}
-					else if (raycastHit3.collider.name == "PayPhone" & Vector3.Distance(playerTransform.position, raycastHit3.transform.position) <= 10f)
+					else if (raycastHit3.collider.name == "PayPhone" & MinecraftInteract.WithinLegacyRange(playerTransform.position, raycastHit3.transform.position, 10f, true))
 					{
 						raycastHit3.collider.gameObject.GetComponent<TapePlayerScript>().Play();
 						ResetItem();
@@ -437,7 +448,7 @@ public class GameControllerScript : MonoBehaviour
 			{
 				Ray ray4 = Camera.main.ScreenPointToRay(new Vector3((float)(Screen.width / 2), (float)(Screen.height / 2), 0f));
 				RaycastHit raycastHit4;
-				if (Physics.Raycast(ray4, out raycastHit4) && (raycastHit4.collider.name == "TapePlayer" & Vector3.Distance(playerTransform.position, raycastHit4.transform.position) <= 10f))
+				if (MinecraftInteract.Raycast(ray4, out raycastHit4) && (raycastHit4.collider.name == "TapePlayer" & MinecraftInteract.WithinLegacyRange(playerTransform.position, raycastHit4.transform.position, 10f, true)))
 				{
 					raycastHit4.collider.gameObject.GetComponent<TapePlayerScript>().Play();
 					ResetItem();
@@ -447,7 +458,7 @@ public class GameControllerScript : MonoBehaviour
 			//{
 				//Ray ray4 = Camera.main.ScreenPointToRay(new Vector3((float)(Screen.width / 2), (float)(Screen.height / 2), 0f));
 				//RaycastHit raycastHit4;
-				//if (Physics.Raycast(ray4, out raycastHit4) && (raycastHit4.collider.name == "TapePlayer" & Vector3.Distance(playerTransform.position, raycastHit4.transform.position) <= 10f))
+				//if (MinecraftInteract.Raycast(ray4, out raycastHit4) && (raycastHit4.collider.name == "TapePlayer" & MinecraftInteract.WithinLegacyRange(playerTransform.position, raycastHit4.transform.position, 10f, true)))
 				//{
 					//raycastHit4.collider.gameObject.GetComponent<TapePlayerRecordingsScript>().Play();
 					//ResetItem();
@@ -463,7 +474,7 @@ public class GameControllerScript : MonoBehaviour
 			{
 				Ray ray5 = Camera.main.ScreenPointToRay(new Vector3((float)(Screen.width / 2), (float)(Screen.height / 2), 0f));
 				RaycastHit raycastHit5;
-				if (Physics.Raycast(ray5, out raycastHit5) && (raycastHit5.collider.tag == "Door" & Vector3.Distance(playerTransform.position, raycastHit5.transform.position) <= 10f))
+				if (MinecraftInteract.Raycast(ray5, out raycastHit5) && (raycastHit5.collider.tag == "Door" & MinecraftInteract.WithinLegacyRange(playerTransform.position, raycastHit5.transform.position, 10f, true)))
 				{
 					raycastHit5.collider.gameObject.GetComponent<DoorScript>().SilenceDoor();
 					ResetItem();
@@ -480,7 +491,7 @@ public class GameControllerScript : MonoBehaviour
 					playtimeScript.Disappoint();
 					ResetItem();
 				}
-				else if (Physics.Raycast(ray6, out raycastHit6) && raycastHit6.collider.name == "1st Prize")
+				else if (MinecraftInteract.Raycast(ray6, out raycastHit6) && raycastHit6.collider.name == "1st Prize")
 				{
 					firstPrizeScript.GoCrazy();
 					ResetItem();
@@ -1014,4 +1025,52 @@ public class GameControllerScript : MonoBehaviour
     public bool MathGameOnOff = true;
     public List<AnimText> AnimTexts = new List<AnimText>();
     public List<Baldis> ExtraBaldis = new List<Baldis>();
+	[System.NonSerialized]
+	public bool isMinecraftMode;
+	public bool IsLearningActive
+	{
+		get
+		{
+			return learningActive;
+		}
+	}
+	public bool IsGamePaused
+	{
+		get
+		{
+			return gamePaused;
+		}
+	}
+	// Okul esyasini (gazoz, anahtar...) Minecraft envanterinden kullanir
+	public bool UseMinecraftSchoolItem(int itemId)
+	{
+		if (!isMinecraftMode || itemId <= 0)
+		{
+			return false;
+		}
+		int oldSelected = itemSelected;
+		int[] oldItems = (int[])item.Clone();
+		Transform oldCamera = cameraTransform;
+		itemSelected = 0;
+		item[0] = itemId;
+		if (Camera.main != null)
+		{
+			cameraTransform = Camera.main.transform;
+		}
+		try
+		{
+			UseItem();
+			return item[0] == 0;
+		}
+		finally
+		{
+			System.Array.Copy(oldItems, item, item.Length);
+			itemSelected = oldSelected;
+			cameraTransform = oldCamera;
+			for (int i = 0; i < item.Length && i < itemSlot.Length; i++)
+			{
+				itemSlot[i].texture = itemTextures[item[i]];
+			}
+		}
+	}
 }

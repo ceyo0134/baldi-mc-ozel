@@ -156,37 +156,37 @@ public class MinecraftModelAnimator : MonoBehaviour
 		lastPos = modelRoot.position;
 		limbSwingAmount = Mathf.Lerp(b: Mathf.Clamp01(((Time.unscaledDeltaTime > 0.001f) ? (magnitude / Time.unscaledDeltaTime / playerController.unitsPerBlock) : 0f) * 0.15f), a: limbSwingAmount, t: Time.unscaledDeltaTime * 10f);
 		limbSwing += limbSwingAmount * Time.unscaledDeltaTime * 15f;
-		Vector3 right = new Vector3(Mathf.Cos(limbSwing + MathF.PI) * limbSwingAmount, 0f, 0f);
+		Vector3 right = new Vector3(Mathf.Cos(limbSwing + Mathf.PI) * limbSwingAmount, 0f, 0f);
 		Vector3 left = new Vector3(Mathf.Cos(limbSwing) * limbSwingAmount, 0f, 0f);
 		if (num != 0)
 		{
-			right.x = (left.x = -MathF.PI / 5f);
+			right.x = (left.x = -Mathf.PI / 5f);
 		}
-		float num4 = ((view != null) ? (view.xRotation * (MathF.PI / 180f)) : 0f);
-		float num5 = Mathf.DeltaAngle(num3, target) * (MathF.PI / 180f);
+		float num4 = ((view != null) ? (view.xRotation * (Mathf.PI / 180f)) : 0f);
+		float num5 = Mathf.DeltaAngle(num3, target) * (Mathf.PI / 180f);
 		MinecraftItemStack minecraftItemStack = ((inventory != null) ? inventory.Held : new MinecraftItemStack());
 		MinecraftItemStack minecraftItemStack2 = ((inventory != null) ? inventory.Offhand : new MinecraftItemStack());
 		if (!minecraftItemStack.IsEmpty)
 		{
-			right.x = right.x * 0.5f - MathF.PI / 10f;
+			right.x = right.x * 0.5f - Mathf.PI / 10f;
 		}
 		if (!minecraftItemStack2.IsEmpty)
 		{
-			left.x = left.x * 0.5f - MathF.PI / 10f;
+			left.x = left.x * 0.5f - Mathf.PI / 10f;
 		}
 		ApplyUsePose(ref right, ref left, num4, num5, minecraftItemStack, minecraftItemStack2, flag);
 		float swingProgress = playerController.swingProgress;
 		float num6 = 0f;
 		if (swingProgress > 0f)
 		{
-			num6 = Mathf.Sin(Mathf.Sqrt(swingProgress) * MathF.PI * 2f) * 0.2f;
+			num6 = Mathf.Sin(Mathf.Sqrt(swingProgress) * Mathf.PI * 2f) * 0.2f;
 			if (minecraftItemStack.Definition != null && minecraftItemStack.Definition.spear)
 			{
-				float num7 = (0f - (Mathf.Cos(MathF.PI * Mathf.Clamp01(swingProgress / 0.05f)) - 1f)) / 2f;
+				float num7 = (0f - (Mathf.Cos(Mathf.PI * Mathf.Clamp01(swingProgress / 0.05f)) - 1f)) / 2f;
 				float num8 = Mathf.Pow(Mathf.Clamp01((swingProgress - 0.05f) / 0.15f), 2f);
 				float num9 = Mathf.Clamp01((swingProgress - 0.4f) / 0.6f);
 				float num10 = ((num9 == 0f || num9 == 1f) ? num9 : ((num9 < 0.5f) ? (Mathf.Pow(2f, 20f * num9 - 10f) / 2f) : ((2f - Mathf.Pow(2f, -20f * num9 + 10f)) / 2f)));
-				right.x += (90f * num7 - 120f * num8 + 30f * num10) * (MathF.PI / 180f);
+				right.x += (90f * num7 - 120f * num8 + 30f * num10) * (Mathf.PI / 180f);
 			}
 			else
 			{
@@ -194,8 +194,8 @@ public class MinecraftModelAnimator : MonoBehaviour
 				left.y += num6;
 				left.x += num6;
 				float num11 = 1f - Mathf.Pow(1f - swingProgress, 4f);
-				right.x -= Mathf.Sin(num11 * MathF.PI) * 1.2f + Mathf.Sin(swingProgress * MathF.PI) * (0f - (num4 - 0.7f)) * 0.75f;
-				right.z += Mathf.Sin(swingProgress * MathF.PI) * -0.4f;
+				right.x -= Mathf.Sin(num11 * Mathf.PI) * 1.2f + Mathf.Sin(swingProgress * Mathf.PI) * (0f - (num4 - 0.7f)) * 0.75f;
+				right.z += Mathf.Sin(swingProgress * Mathf.PI) * -0.4f;
 			}
 		}
 		if (flag2)
@@ -232,17 +232,17 @@ public class MinecraftModelAnimator : MonoBehaviour
 		if (leftLeg != null)
 		{
 			leftLeg.localPosition = new Vector3(-19f / 160f, 0.75f, flag2 ? (-0.25f) : 0f);
-			leftLeg.localRotation = Quaternion.Euler(Mathf.Cos(limbSwing + MathF.PI) * 1.4f * limbSwingAmount * 57.29578f, 0f, 0f);
+			leftLeg.localRotation = Quaternion.Euler(Mathf.Cos(limbSwing + Mathf.PI) * 1.4f * limbSwingAmount * 57.29578f, 0f, 0f);
 		}
 		if (num != 0)
 		{
 			if (rightLeg != null)
 			{
-				rightLeg.localRotation = SourceRotation(new Vector3(MathF.PI * -9f / 20f, MathF.PI / 10f, MathF.PI / 40f));
+				rightLeg.localRotation = SourceRotation(new Vector3(Mathf.PI * -9f / 20f, Mathf.PI / 10f, Mathf.PI / 40f));
 			}
 			if (leftLeg != null)
 			{
-				leftLeg.localRotation = SourceRotation(new Vector3(MathF.PI * -9f / 20f, -MathF.PI / 10f, -MathF.PI / 40f));
+				leftLeg.localRotation = SourceRotation(new Vector3(Mathf.PI * -9f / 20f, -Mathf.PI / 10f, -Mathf.PI / 40f));
 			}
 		}
 		return;
@@ -282,8 +282,8 @@ public class MinecraftModelAnimator : MonoBehaviour
 		bool flag4 = off.Definition != null && off.Definition.crossbow && off.components.ContainsKey("minecraft:charged_projectiles");
 		if (text == "bow")
 		{
-			right = new Vector3(-MathF.PI / 2f + headX, headY + (flag2 ? (-0.1f) : (-0.5f)), 0f);
-			left = new Vector3(-MathF.PI / 2f + headX, headY + (flag2 ? 0.5f : 0.1f), 0f);
+			right = new Vector3(-Mathf.PI / 2f + headX, headY + (flag2 ? (-0.1f) : (-0.5f)), 0f);
+			left = new Vector3(-Mathf.PI / 2f + headX, headY + (flag2 ? 0.5f : 0.1f), 0f);
 		}
 		else if (text == "crossbow" || (!flag && (flag3 || flag4)))
 		{
@@ -296,11 +296,11 @@ public class MinecraftModelAnimator : MonoBehaviour
 				MinecraftItemStack minecraftItemStack = (flag5 ? main : off);
 				float t = Mathf.Clamp01((float)combat.UseTicks / Mathf.Max(1f, 25 - 5 * minecraftItemStack.GetEnchantment("quick_charge")));
 				vector = new Vector3(-0.97079635f, -0.8f * (float)num, 0f);
-				vector2 = new Vector3(Mathf.Lerp(-0.97079635f, -MathF.PI / 2f, t), Mathf.Lerp(0.4f, 0.85f, t) * (float)num, 0f);
+				vector2 = new Vector3(Mathf.Lerp(-0.97079635f, -Mathf.PI / 2f, t), Mathf.Lerp(0.4f, 0.85f, t) * (float)num, 0f);
 			}
 			else
 			{
-				vector = new Vector3(-MathF.PI / 2f + headX + 0.1f, headY - 0.3f * (float)num, 0f);
+				vector = new Vector3(-Mathf.PI / 2f + headX + 0.1f, headY - 0.3f * (float)num, 0f);
 				vector2 = new Vector3(-1.5f + headX, headY + 0.6f * (float)num, 0f);
 			}
 			if (flag5)
@@ -321,19 +321,19 @@ public class MinecraftModelAnimator : MonoBehaviour
 			{
 			case "shield":
 				vector3.x = vector3.x * 0.5f - 0.9424779f + Mathf.Clamp(headX, -1.3962634f, 0.43633232f);
-				vector3.y = (float)(flag2 ? (-30) : 30) * (MathF.PI / 180f) + Mathf.Clamp(headY, -MathF.PI / 6f, MathF.PI / 6f);
+				vector3.y = (float)(flag2 ? (-30) : 30) * (Mathf.PI / 180f) + Mathf.Clamp(headY, -Mathf.PI / 6f, Mathf.PI / 6f);
 				break;
 			case "trident":
-				vector3.x = vector3.x * 0.5f - MathF.PI;
+				vector3.x = vector3.x * 0.5f - Mathf.PI;
 				vector3.y = 0f;
 				break;
 			case "spear":
-				vector3.x = Mathf.Clamp(-MathF.PI / 2f + headX + 0.8f - (prone ? 0.9599311f : 0f), MathF.PI * -2f / 3f, MathF.PI / 6f);
+				vector3.x = Mathf.Clamp(-Mathf.PI / 2f + headX + 0.8f - (prone ? 0.9599311f : 0f), Mathf.PI * -2f / 3f, Mathf.PI / 6f);
 				vector3.y = (flag2 ? (-0.1f) : 0.1f);
 				break;
 			case "toot_horn":
 				vector3.x = Mathf.Clamp(headX, -1.2f, 1.2f) - 1.4835298f;
-				vector3.y = headY + (flag2 ? (-MathF.PI / 6f) : (MathF.PI / 6f));
+				vector3.y = headY + (flag2 ? (-Mathf.PI / 6f) : (Mathf.PI / 6f));
 				break;
 			}
 			if (flag2)

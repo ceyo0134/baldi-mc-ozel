@@ -116,7 +116,7 @@ public class MinecraftIntegrationManager : MonoBehaviour
 			}
 			for (int i = 0; i < 3; i++)
 			{
-				if (!Input.GetMouseButton(i))
+				if (Application.isMobilePlatform || !Input.GetMouseButton(i))
 				{
 					consumedMouseButtons &= ~(1 << i);
 				}

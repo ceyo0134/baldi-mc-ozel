@@ -43,7 +43,7 @@ public sealed class MinecraftDarknessView : MonoBehaviour
 			}
 			float renderAlpha = motor.RenderAlpha;
 			float num = ((motor.Simulation != null) ? motor.Simulation.ticks : 0);
-			return Mathf.Max(0f, MinecraftPhysics.Cos((num - renderAlpha) * MathF.PI * 0.025f) * 0.45f * Blend);
+			return Mathf.Max(0f, MinecraftPhysics.Cos((num - renderAlpha) * Mathf.PI * 0.025f) * 0.45f * Blend);
 		}
 	}
 
@@ -128,7 +128,7 @@ public sealed class MinecraftDarknessView : MonoBehaviour
 		Color value = (RenderSettings.fog ? RenderSettings.fogColor : view.backgroundColor);
 		value *= Mathf.Pow(1f - blend, 2f);
 		value.a = 1f;
-		float num2 = Mathf.Tan(view.fieldOfView * (MathF.PI / 180f) * 0.5f);
+		float num2 = Mathf.Tan(view.fieldOfView * (Mathf.PI / 180f) * 0.5f);
 		material.SetVector("_Darkness", new Vector4(pulse, y, num, view.farClipPlane));
 		material.SetVector("_ViewFrustum", new Vector4(num2 * view.aspect, num2, 0f, 0f));
 		material.SetColor("_FogColor", value);

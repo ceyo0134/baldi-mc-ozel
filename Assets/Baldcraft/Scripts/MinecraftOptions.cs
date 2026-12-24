@@ -249,8 +249,12 @@ public static class MinecraftOptions
 
 	public static bool GetKey(string id)
 	{
+		if (BaldcraftTouch.GetKey(id))
+		{
+			return true;
+		}
 		KeyCode binding = GetBinding(id);
-		if (binding != 0)
+		if (binding != 0 && BaldcraftTouch.AllowKey(binding))
 		{
 			return Input.GetKey(binding);
 		}
@@ -259,8 +263,12 @@ public static class MinecraftOptions
 
 	public static bool GetKeyDown(string id)
 	{
+		if (BaldcraftTouch.GetKeyDown(id))
+		{
+			return true;
+		}
 		KeyCode binding = GetBinding(id);
-		if (binding != 0)
+		if (binding != 0 && BaldcraftTouch.AllowKey(binding))
 		{
 			return Input.GetKeyDown(binding);
 		}
@@ -269,8 +277,12 @@ public static class MinecraftOptions
 
 	public static bool GetKeyUp(string id)
 	{
+		if (BaldcraftTouch.GetKeyUp(id))
+		{
+			return true;
+		}
 		KeyCode binding = GetBinding(id);
-		if (binding != 0)
+		if (binding != 0 && BaldcraftTouch.AllowKey(binding))
 		{
 			return Input.GetKeyUp(binding);
 		}

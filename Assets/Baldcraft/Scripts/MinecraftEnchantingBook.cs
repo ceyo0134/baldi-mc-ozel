@@ -162,9 +162,9 @@ public sealed class MinecraftEnchantingBook : MonoBehaviour
 				5 => num - num * 2f * num2, 
 				4 => 0f - num, 
 				3 => num, 
-				2 => MathF.PI / 2f, 
+				2 => Mathf.PI / 2f, 
 				1 => 0f - num, 
-				0 => MathF.PI + num, 
+				0 => Mathf.PI + num, 
 				_ => num - num * 2f * num3, 
 			}) * 57.29578f, Vector3.up);
 			parts[i].localPosition = ((i == 0) ? (Vector3.forward / 16f) : ((i == 1) ? (Vector3.back / 16f) : ((i >= 3) ? (Vector3.right * (Mathf.Sin(num) / 16f)) : Vector3.zero)));
@@ -229,7 +229,7 @@ public sealed class MinecraftEnchantingBook : MonoBehaviour
 			targetRotation += 0.02f;
 			open -= 0.1f;
 		}
-		rotation += Mathf.DeltaAngle(rotation * 57.29578f, targetRotation * 57.29578f) * (MathF.PI / 180f) * 0.4f;
+		rotation += Mathf.DeltaAngle(rotation * 57.29578f, targetRotation * 57.29578f) * (Mathf.PI / 180f) * 0.4f;
 		open = Mathf.Clamp01(open);
 		float num2 = Mathf.Clamp((flipTarget - flip) * 0.4f, -0.2f, 0.2f);
 		flipSpeed += (num2 - flipSpeed) * 0.9f;

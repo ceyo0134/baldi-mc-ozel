@@ -9,11 +9,11 @@ public class EndlessNotebookScript : MonoBehaviour
 	}
 	private void Update()
 	{
-		if (ControlFreak2.CF2Input.GetMouseButtonDown(0)) //If left clicked
+		if (((MinecraftIntegrationManager.Instance != null && MinecraftIntegrationManager.Instance.isMinecraftMode) ? MinecraftInteract.InteractPressed() : ControlFreak2.CF2Input.GetMouseButtonDown(0))) //If left clicked
 		{
 			Ray ray = Camera.main.ScreenPointToRay(new Vector3((float)(Screen.width / 2), (float)(Screen.height / 2), 0f));
 			RaycastHit raycastHit;
-			if (Physics.Raycast(ray, out raycastHit) && (raycastHit.transform.tag == "Notebook" & Vector3.Distance(player.position, transform.position) < openingDistance)) //If it is a notebook
+			if (MinecraftInteract.Raycast(ray, out raycastHit) && (raycastHit.transform.tag == "Notebook" & MinecraftInteract.WithinLegacyRange(player.position, transform.position, openingDistance))) //If it is a notebook
 			{
 				gameObject.SetActive(false); //Disable the object being clicked
 				gc.CollectNotebook(); //Collect the notebook

@@ -76,7 +76,7 @@ public sealed class MinecraftStartupLoading : MonoBehaviour
 		SceneManager.sceneLoaded -= InitialSceneLoaded;
 	}
 
-	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
+	// Zaaa kendi acilisini kullanir; Baldcraft acilis ekrani kapali
 	private static void Boot()
 	{
 		if (!booted)

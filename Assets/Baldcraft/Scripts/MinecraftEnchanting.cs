@@ -88,7 +88,7 @@ public static class MinecraftEnchanting
 		private int Next(int bits)
 		{
 			state = (state * 25214903917L + 11) & 0xFFFFFFFFFFFFL;
-			return (int)(state >>> 48 - bits);
+			return (int)((ulong)state >> 48 - bits);
 		}
 
 		public int NextInt()

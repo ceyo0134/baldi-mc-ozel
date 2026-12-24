@@ -387,7 +387,7 @@ public sealed class MinecraftEntityNames : MonoBehaviour
 				Vector3 vector = component.WorldToScreenPoint(position);
 				if (!(vector.z <= 0f))
 				{
-					float num = 0.025f * unitsPerBlock * (float)Screen.height / (2f * Mathf.Tan(component.fieldOfView * (MathF.PI / 180f) / 2f) * vector.z);
+					float num = 0.025f * unitsPerBlock * (float)Screen.height / (2f * Mathf.Tan(component.fieldOfView * (Mathf.PI / 180f) / 2f) * vector.z);
 					float num2 = MinecraftGuiFont.Width(key.CustomName, num);
 					float num3 = vector.x - num2 / 2f;
 					float num4 = (float)Screen.height - vector.y - 9f * num;

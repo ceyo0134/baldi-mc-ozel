@@ -24,12 +24,42 @@ public class NotebookScript : MonoBehaviour
 				audioDevice.Play();
 			}
 		}
-		if (Singleton<InputManager>.Instance.GetActionKey(InputAction.Interact) && Time.timeScale != 0f)
+		if (MinecraftInteract.InteractPressed(true) && Time.timeScale != 0f)
 		{
 			Ray ray = Camera.main.ScreenPointToRay(new Vector3((float)(Screen.width / 2), (float)(Screen.height / 2), 0f));
 			RaycastHit raycastHit;
-			if (Physics.Raycast(ray, out raycastHit) && (raycastHit.transform.tag == "Notebook" & Vector3.Distance(player.position, transform.position) < openingDistance))
+			if (MinecraftInteract.Raycast(ray, out raycastHit))
 			{
+				TryCollect(raycastHit);
+			}
+		}
+	}
+	public float openingDistance;
+	public GameControllerScript gc;
+	public BaldiScript bsc;
+	public float respawnTime;
+	public bool up;
+	public Transform player;
+	public GameObject learningGame;
+	public AudioSource audioDevice;
+	public bool TryCollect(RaycastHit hit)
+	{
+		if (!isActiveAndEnabled || !up || gc.IsLearningActive || Time.timeScale == 0f || hit.collider == null || hit.transform.tag != "Notebook")
+		{
+			return false;
+		}
+		if (MinecraftIntegrationManager.Instance != null && MinecraftIntegrationManager.Instance.isMinecraftMode)
+		{
+			if (hit.collider.GetComponentInParent<NotebookScript>() != this)
+			{
+				return false;
+			}
+		}
+		else if (Vector3.Distance(player.position, transform.position) >= openingDistance)
+		{
+			return false;
+		}
+
 				if (gc.MathGameOnOff)
 				{
                     transform.position = new Vector3(transform.position.x, -20f, transform.position.z);
@@ -59,15 +89,6 @@ public class NotebookScript : MonoBehaviour
 					gc.NoteBookText();
 
                 }
-            }
-		}
+		return true;
 	}
-	public float openingDistance;
-	public GameControllerScript gc;
-	public BaldiScript bsc;
-	public float respawnTime;
-	public bool up;
-	public Transform player;
-	public GameObject learningGame;
-	public AudioSource audioDevice;
 }

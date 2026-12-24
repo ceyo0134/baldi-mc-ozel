@@ -94,9 +94,9 @@ public class BaldiScript : MonoBehaviour
 		{
 			agent.speed = 0f;
 		}
-		Vector3 direction = player.position - transform.position; 
+		Vector3 direction = MinecraftNativeNpcClone.PlayerSightDirection(player, transform.position + Vector3.up * 2f, player.position - transform.position); 
 		RaycastHit raycastHit;
-		if (Physics.Raycast(transform.position + Vector3.up * 2f, direction, out raycastHit, float.PositiveInfinity, 769, QueryTriggerInteraction.Ignore) & raycastHit.transform.tag == "Player") //Create a raycast, if the raycast hits the player, Baldi can see the player
+		if (Physics.Raycast(transform.position + Vector3.up * 2f, direction, out raycastHit, float.PositiveInfinity, 769, QueryTriggerInteraction.Ignore) && raycastHit.transform.CompareTag("Player")) //Create a raycast, if the raycast hits the player, Baldi can see the player
 		{
 			db = true;
 			TargetPlayer(); //Start attacking the player
@@ -156,6 +156,15 @@ public class BaldiScript : MonoBehaviour
 	}
 	public void GetAngry(float value)
 	{
+		MinecraftNativeNpcClone.ForwardBaldi(this, "anger", value);
+		if (value > 0f && MinecraftIntegrationManager.Instance != null && MinecraftIntegrationManager.Instance.isMinecraftMode)
+		{
+			MinecraftPlayerStats mcStats = MinecraftIntegrationManager.Instance.GetComponent<MinecraftPlayerStats>();
+			if (mcStats != null && mcStats.difficulty == MinecraftPlayerStats.Difficulty.Hard)
+			{
+				value *= 2f;
+			}
+		}
 		baldiAnger += value; // Increase Baldi's anger by the value provided
 		if (baldiAnger < 0.5f) //Cap Baldi anger at a minimum of 0.5
 		{
@@ -165,10 +174,12 @@ public class BaldiScript : MonoBehaviour
 	}
 	public void GetTempAngry(float value)
 	{
+		MinecraftNativeNpcClone.ForwardBaldi(this, "temporary", value);
 		baldiTempAnger += value; //Increase Baldi's Temporary Anger
 	}
 	public void Hear(Vector3 soundLocation, float priority)
 	{
+		MinecraftNativeNpcClone.ForwardBaldi(this, "hear", priority, soundLocation);
 		if (!antiHearing && priority >= currentPriority) //If anti-hearing is not active and the priority is greater then the priority of the current sound
 		{
 			agent.SetDestination(soundLocation); //Go to that sound
@@ -177,6 +188,7 @@ public class BaldiScript : MonoBehaviour
 	}
 	public void ActivateAntiHearing(float t)
 	{
+		MinecraftNativeNpcClone.ForwardBaldi(this, "silence", t);
 		Wander(); //Start wandering
 		antiHearing = true; //Set the antihearing variable to true for other scripts
 		antiHearingTime = t; //Set the time the tape's effect on baldi will last

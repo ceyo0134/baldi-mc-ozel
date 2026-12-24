@@ -167,8 +167,8 @@ public class MinecraftCamera : MonoBehaviour
 				currentPerspective = (CameraPerspective)((int)(currentPerspective + 1) % 3);
 				UpdateVisibility();
 			}
-			xRotation = Mathf.Clamp(xRotation - Input.GetAxis("Mouse Y") * mouseSensitivity * (float)((!MinecraftControlOptions.InvertMouse) ? 1 : (-1)), -90f, 90f);
-			playerBody.Rotate(Vector3.up * Input.GetAxis("Mouse X") * mouseSensitivity, Space.World);
+			xRotation = Mathf.Clamp(xRotation - BaldcraftTouch.LookY * mouseSensitivity * (float)((!MinecraftControlOptions.InvertMouse) ? 1 : (-1)), -90f, 90f);
+			playerBody.Rotate(Vector3.up * BaldcraftTouch.LookX * mouseSensitivity, Space.World);
 		}
 	}
 
@@ -240,13 +240,13 @@ public class MinecraftCamera : MonoBehaviour
 			quaternion = playerBody.rotation * Quaternion.Euler(0f - xRotation, 180f, 0f);
 		}
 		cam.fieldOfView = baseFov * Mathf.Lerp(1f, Mathf.Lerp(oldFov, fov, num), MinecraftVideoOptions.FovEffects) * (controller.HeadUnderwater ? 0.85714287f : 1f);
-		float num2 = Mathf.Tan(cam.fieldOfView * (MathF.PI / 180f) * 0.5f);
+		float num2 = Mathf.Tan(cam.fieldOfView * (Mathf.PI / 180f) * 0.5f);
 		float num3 = Mathf.Sqrt(1f + num2 * num2 * (1f + cam.aspect * cam.aspect));
 		float num4 = 0.1f * unitsPerBlock;
 		cam.nearClipPlane = Mathf.Max(0.001f, Mathf.Min(0.05f * unitsPerBlock, num4 / num3));
 		float backwardsWalk = BackwardsInterpolatedWalkDistance(oldWalk, walk, num);
 		float amount = (viewBobbing ? Mathf.Lerp(oldBob, bob, num) : 0f);
-		float hurtTilt = ((stats != null && stats.hurtTime > 0f) ? (14f * Mathf.Sin(Mathf.Pow(stats.hurtTime / 0.5f, 4f) * MathF.PI) * MinecraftVideoOptions.DamageTilt) : 0f);
+		float hurtTilt = ((stats != null && stats.hurtTime > 0f) ? (14f * Mathf.Sin(Mathf.Pow(stats.hurtTime / 0.5f, 4f) * Mathf.PI) * MinecraftVideoOptions.DamageTilt) : 0f);
 		float num5 = javaYaw - Mathf.DeltaAngle(lastUnityYaw, playerBody.eulerAngles.y);
 		FirstPersonMotion = (flag ? EvaluateFirstPersonMotion(backwardsWalk, amount, hurtTilt, xRotation - Mathf.Lerp(oldXBob, xBob, num), num5 - Mathf.Lerp(oldYBob, yBob, num)) : Matrix4x4.identity);
 		if (!flag)
@@ -266,7 +266,7 @@ public class MinecraftCamera : MonoBehaviour
 			Matrix4x4 matrix4x = FirstPersonMotion * MinecraftHandPose.Evaluate(controller.swingProgress);
 			hand.localPosition = matrix4x.GetColumn(3);
 			hand.localRotation = Quaternion.LookRotation(matrix4x.GetColumn(2), matrix4x.GetColumn(1));
-			float num7 = Mathf.Tan(cam.fieldOfView * (MathF.PI / 180f) / 2f) / Mathf.Tan(0.61086524f);
+			float num7 = Mathf.Tan(cam.fieldOfView * (Mathf.PI / 180f) / 2f) / Mathf.Tan(0.61086524f);
 			handProjection.localScale = new Vector3(num7, num7, 1f);
 		}
 	}
@@ -330,7 +330,7 @@ public class MinecraftCamera : MonoBehaviour
 
 	public static Matrix4x4 EvaluateViewMotion(float backwardsWalk, float amount, float hurtTilt)
 	{
-		float num = backwardsWalk * MathF.PI;
+		float num = backwardsWalk * Mathf.PI;
 		Vector3 vector = new Vector3(MinecraftPhysics.Sin(num) * amount * 0.5f, 0f - Mathf.Abs(MinecraftPhysics.Cos(num) * amount), 0f);
 		float angle = MinecraftPhysics.Sin(num) * amount * 3f;
 		float num2 = Mathf.Abs(MinecraftPhysics.Cos(num - 0.2f) * amount) * 5f;

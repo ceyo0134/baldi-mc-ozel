@@ -1183,7 +1183,7 @@ public class MinecraftProjectile : MonoBehaviour
 			{
 				for (int k = 0; k < ((j == 0) ? 1 : 8); k++)
 				{
-					float f = (float)k * MathF.PI / 4f;
+					float f = (float)k * Mathf.PI / 4f;
 					Vector3 vector3 = vector + new Vector3(Mathf.Cos(f) * (float)j * 0.25f, (float)(-i) * 0.25f, Mathf.Sin(f) * (float)j * 0.25f) * unitsPerBlock;
 					if ((vector2.y > 0.5f && i > 0) || (hitNormal.HasValue && Mathf.Abs(vector2.y) < 0.5f && Vector3.Dot(vector3 - impact, vector2) < num3 + num * 0.5f))
 					{

@@ -7,7 +7,7 @@ public static class MinecraftThrowableParticles
 
 	private static float Gaussian()
 	{
-		return Mathf.Sqrt(-2f * Mathf.Log(Mathf.Max(1E-07f, UnityEngine.Random.value))) * Mathf.Cos(MathF.PI * 2f * UnityEngine.Random.value);
+		return Mathf.Sqrt(-2f * Mathf.Log(Mathf.Max(1E-07f, UnityEngine.Random.value))) * Mathf.Cos(Mathf.PI * 2f * UnityEngine.Random.value);
 	}
 
 	public static void Portal(Vector3 point)
@@ -40,7 +40,7 @@ public static class MinecraftThrowableParticles
 		for (int j = 0; j < 100; j++)
 		{
 			float num = UnityEngine.Random.value * 4f;
-			float f = UnityEngine.Random.value * MathF.PI * 2f;
+			float f = UnityEngine.Random.value * Mathf.PI * 2f;
 			Vector3 vector2 = new Vector3(Mathf.Cos(f) * num, 0.01f + UnityEngine.Random.value * 0.5f, Mathf.Sin(f) * num);
 			Color value = color * (0.75f + UnityEngine.Random.value * 0.25f);
 			value.a = 1f;
@@ -52,11 +52,11 @@ public static class MinecraftThrowableParticles
 	{
 		if (!waiting || !(UnityEngine.Random.value < 0.5f))
 		{
-			int num = (waiting ? 2 : Mathf.CeilToInt(MathF.PI * radius * radius));
+			int num = (waiting ? 2 : Mathf.CeilToInt(Mathf.PI * radius * radius));
 			float num2 = (waiting ? 0.2f : radius);
 			for (int i = 0; i < num; i++)
 			{
-				float f = UnityEngine.Random.value * MathF.PI * 2f;
+				float f = UnityEngine.Random.value * Mathf.PI * 2f;
 				float num3 = Mathf.Sqrt(UnityEngine.Random.value) * num2;
 				Vector3 position = center + new Vector3(Mathf.Cos(f) * num3, 0f, Mathf.Sin(f) * num3) * Scale;
 				MinecraftVisualEffects.SourceParticle("entity_effect", position, Vector3.zero, 0, (waiting && UnityEngine.Random.value < 0.5f) ? Color.white : color);

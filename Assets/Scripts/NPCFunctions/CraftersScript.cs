@@ -54,9 +54,9 @@ public class CraftersScript : MonoBehaviour
 	{
 		if (gc.notebooks >= 7) // If the player has more then 7 notebooks
 		{
-			Vector3 direction = player.position - transform.position;
+			Vector3 direction = MinecraftNativeNpcClone.PlayerSightDirection(player, transform.position + Vector3.up * 2f, player.position - transform.position);
 			RaycastHit raycastHit;
-			if (Physics.Raycast(transform.position + Vector3.up * 2f, direction, out raycastHit, float.PositiveInfinity, 769, QueryTriggerInteraction.Ignore) & raycastHit.transform.tag == "Player" & craftersRenderer.isVisible & sprite.activeSelf) // If Arts is Visible, and active and sees the player
+			if (Physics.Raycast(transform.position + Vector3.up * 2f, direction, out raycastHit, float.PositiveInfinity, 769, QueryTriggerInteraction.Ignore) && raycastHit.transform.CompareTag("Player") & craftersRenderer.isVisible & sprite.activeSelf) // If Arts is Visible, and active and sees the player
 			{
 				gettingAngry = true; // Start to get angry
 			}
@@ -85,6 +85,22 @@ public class CraftersScript : MonoBehaviour
 	{
 		if (other.tag == "Player" & angry) // If arts is angry and is touching the player
 		{
+			MinecraftIntegrationManager mc = MinecraftIntegrationManager.Instance;
+			if (mc != null && mc.isMinecraftMode)
+			{
+				if (!mc.isCreative && !mc.isSpectator)
+				{
+					mc.minecraftController.Teleport(new Vector3(playerTeleportPoint.position.x, 0f, playerTeleportPoint.position.z));
+					if (baldiAgent != null && baldiAgent.isActiveAndEnabled && baldiAgent.isOnNavMesh)
+					{
+						baldiAgent.Warp(baldiTeleportPoint.position);
+					}
+					mc.BaldiPlayer.DeactivateJumpRope();
+					mc.minecraftCamera.GetComponent<MinecraftCamera>()?.SnapToTarget();
+					gameObject.SetActive(false);
+				}
+				return;
+			}
 			cc.enabled = false;
 			player.position = new Vector3(playerTeleportPoint.position.x, 4f, playerTeleportPoint.position.z); // Teleport the player to Player_WarpPoint
 			baldiAgent.Warp(baldiTeleportPoint.position); // Teleport Baldi to Baldi_WarpPoint

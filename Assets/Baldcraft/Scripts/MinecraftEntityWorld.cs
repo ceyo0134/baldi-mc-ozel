@@ -7331,9 +7331,9 @@ public sealed class MinecraftEntityWorld : MonoBehaviour
 	{
 		a.Goal = (wet ? "squid_swim" : "stranded");
 		a.waterPosePhase += a.squidPhaseSpeed;
-		if (a.waterPosePhase > MathF.PI * 2f)
+		if (a.waterPosePhase > Mathf.PI * 2f)
 		{
-			a.waterPosePhase -= MathF.PI * 2f;
+			a.waterPosePhase -= Mathf.PI * 2f;
 			a.waterPosePhaseOld = a.waterPosePhase;
 			if (UnityEngine.Random.Range(0, 10) == 0)
 			{
@@ -7356,10 +7356,10 @@ public sealed class MinecraftEntityWorld : MonoBehaviour
 					a.Goal = "flee";
 				}
 			}
-			if (a.waterPosePhase < MathF.PI)
+			if (a.waterPosePhase < Mathf.PI)
 			{
-				float num = a.waterPosePhase / MathF.PI;
-				a.squidTentacle = Mathf.Sin(num * num * MathF.PI) * MathF.PI * 0.25f;
+				float num = a.waterPosePhase / Mathf.PI;
+				a.squidTentacle = Mathf.Sin(num * num * Mathf.PI) * Mathf.PI * 0.25f;
 				if (num > 0.75f)
 				{
 					a.vx = a.squidDirection.x;
@@ -7382,7 +7382,7 @@ public sealed class MinecraftEntityWorld : MonoBehaviour
 		}
 		else
 		{
-			a.squidTentacle = Mathf.Abs(Mathf.Sin(a.waterPosePhase)) * MathF.PI * 0.25f;
+			a.squidTentacle = Mathf.Abs(Mathf.Sin(a.waterPosePhase)) * Mathf.PI * 0.25f;
 			a.squidPitch = Mathf.Lerp(a.squidPitch, -90f, 0.02f);
 			Move(a, Vector3.zero, 0f);
 		}
@@ -9161,7 +9161,7 @@ public sealed class MinecraftEntityWorld : MonoBehaviour
 	private Vector3 BreezeBehindTarget(Actor a)
 	{
 		float num = (a.HasPlayerTarget ? base.transform.eulerAngles.y : a.mobTarget.health.transform.eulerAngles.y) + 180f + SimpleGaussian() * 45f;
-		Vector3 vector = new Vector3(MinecraftPhysics.Sin(num * (MathF.PI / 180f)), 0f, MinecraftPhysics.Cos(num * (MathF.PI / 180f))) * UnityEngine.Random.Range(4f, 8f) * motor.unitsPerBlock;
+		Vector3 vector = new Vector3(MinecraftPhysics.Sin(num * (Mathf.PI / 180f)), 0f, MinecraftPhysics.Cos(num * (Mathf.PI / 180f))) * UnityEngine.Random.Range(4f, 8f) * motor.unitsPerBlock;
 		return BreezeDestination(a, RaidTargetFeet(a) + vector, 4f * motor.unitsPerBlock);
 	}
 
@@ -12694,7 +12694,7 @@ public sealed class MinecraftEntityWorld : MonoBehaviour
 
 	private void PickDragonHoldingPoint(Actor a)
 	{
-		float f = UnityEngine.Random.value * MathF.PI * 2f;
+		float f = UnityEngine.Random.value * Mathf.PI * 2f;
 		a.dragonDestination = a.dragonAnchor + new Vector3(Mathf.Sin(f) * 20f, 10f + UnityEngine.Random.value * 10f, Mathf.Cos(f) * 20f) * motor.unitsPerBlock;
 	}
 
@@ -12709,7 +12709,7 @@ public sealed class MinecraftEntityWorld : MonoBehaviour
 		a.dragonFlapOld = a.dragonFlap;
 		float num = 0.2f / (new Vector2(a.specialVelocity.x, a.specialVelocity.z).magnitude * 10f + 1f) * Mathf.Pow(2f, a.specialVelocity.y);
 		a.dragonFlap += (a.DragonSitting ? 0.1f : (a.dragonBlocked ? (num * 0.5f) : num));
-		if (Mathf.Cos(a.dragonFlapOld * 2f * MathF.PI) <= -0.3f && Mathf.Cos(a.dragonFlap * 2f * MathF.PI) >= -0.3f)
+		if (Mathf.Cos(a.dragonFlapOld * 2f * Mathf.PI) <= -0.3f && Mathf.Cos(a.dragonFlap * 2f * Mathf.PI) >= -0.3f)
 		{
 			MinecraftAudio.PlayAt("entity.ender_dragon.flap", position, 5f, 0.8f + UnityEngine.Random.value * 0.3f);
 		}
@@ -12936,7 +12936,7 @@ public sealed class MinecraftEntityWorld : MonoBehaviour
 		SetDragonPart(a, 2, position + forward * 0.5f * unitsPerBlock, 5f, 3f);
 		for (int i = 0; i < 3; i++)
 		{
-			float f = a.DragonHistoricalYaw(12 + i * 2) * (MathF.PI / 180f);
+			float f = a.DragonHistoricalYaw(12 + i * 2) * (Mathf.PI / 180f);
 			Vector3 vector = new Vector3(Mathf.Sin(f), 0f, Mathf.Cos(f));
 			SetDragonPart(a, 3 + i, position - (forward * 1.5f + vector * ((i + 1) * 2)) * unitsPerBlock + Vector3.up * 1.5f * unitsPerBlock, 2f, 2f);
 		}
@@ -14171,7 +14171,7 @@ public sealed class MinecraftEntityWorld : MonoBehaviour
 			int num2 = Mathf.CeilToInt(width * 32f);
 			for (int i = 0; i < num2; i++)
 			{
-				float f = UnityEngine.Random.value * MathF.PI * 2f;
+				float f = UnityEngine.Random.value * Mathf.PI * 2f;
 				float num3 = (UnityEngine.Random.value * 0.5f + 0.5f) * width;
 				Vector3 position = a.health.FeetPosition + new Vector3(Mathf.Sin(f) * num3, 0f, Mathf.Cos(f) * num3) * unitsPerBlock;
 				if (flag)
@@ -16272,7 +16272,7 @@ public sealed class MinecraftEntityWorld : MonoBehaviour
 		}
 		vector2 -= new Vector3(vector2.x, 0f, vector2.z).normalized * 0.5f;
 		magnitude -= 0.5f;
-		float f = (float)(65 + 5 * UnityEngine.Random.Range(0, 4)) * (MathF.PI / 180f);
+		float f = (float)(65 + 5 * UnityEngine.Random.Range(0, 4)) * (Mathf.PI / 180f);
 		float num = 2f * Mathf.Cos(f) * Mathf.Cos(f) * (magnitude * Mathf.Tan(f) - vector2.y);
 		if (num <= 0f)
 		{
@@ -16611,8 +16611,8 @@ public sealed class MinecraftEntityWorld : MonoBehaviour
 				if (num2 != 0f)
 				{
 					float num4 = ((num2 < 0f) ? (-0.5f) : 1f);
-					num2 = Mathf.Cos(xRotation * (MathF.PI / 180f)) * num4;
-					num3 = (0f - Mathf.Sin(xRotation * (MathF.PI / 180f))) * num4;
+					num2 = Mathf.Cos(xRotation * (Mathf.PI / 180f)) * num4;
+					num3 = (0f - Mathf.Sin(xRotation * (Mathf.PI / 180f))) * num4;
 				}
 				if (MinecraftOptions.GetKey("jump"))
 				{
@@ -18664,7 +18664,7 @@ public sealed class MinecraftEntityWorld : MonoBehaviour
 				a.health.transform.rotation = Quaternion.Euler(0f, Mathf.LerpAngle(a.health.transform.eulerAngles.y, y, 0.5f), 0f);
 				float num = (minecraftInput.forward ? 1f : (minecraftInput.backward ? (-0.5f) : 0f));
 				float num2 = (minecraftInput.right ? 1 : (minecraftInput.left ? (-1) : 0));
-				Vector3 vector = new Vector3(Mathf.Sin(y * (MathF.PI / 180f)), 0f, Mathf.Cos(y * (MathF.PI / 180f))) * (new Vector2(direction.x, direction.z).magnitude * num) + Vector3.up * (direction.y * num) + a.health.transform.right * num2;
+				Vector3 vector = new Vector3(Mathf.Sin(y * (Mathf.PI / 180f)), 0f, Mathf.Cos(y * (Mathf.PI / 180f))) * (new Vector2(direction.x, direction.z).magnitude * num) + Vector3.up * (direction.y * num) + a.health.transform.right * num2;
 				if (vector.sqrMagnitude > 1f)
 				{
 					vector.Normalize();
@@ -19718,7 +19718,7 @@ public sealed class MinecraftEntityWorld : MonoBehaviour
 
 	private void NextPhantomCircle(Actor a)
 	{
-		a.phantomAngle += a.phantomClockwise * 15f * (MathF.PI / 180f);
+		a.phantomAngle += a.phantomClockwise * 15f * (Mathf.PI / 180f);
 		a.phantomWanted = a.phantomAnchor + new Vector3(a.phantomRadius * Mathf.Cos(a.phantomAngle), -4f + a.phantomHeight, a.phantomRadius * Mathf.Sin(a.phantomAngle)) * motor.unitsPerBlock;
 		Vector3 origin = a.phantomWanted + Vector3.up * 8f * motor.unitsPerBlock;
 		if (MinecraftLargeFireball.RaycastSolid(motor, new Ray(origin, Vector3.down), 16f * motor.unitsPerBlock, out var nearest) && nearest.normal.y > 0.5f && nearest.point.y < a.phantomAnchor.y)
@@ -19831,7 +19831,7 @@ public sealed class MinecraftEntityWorld : MonoBehaviour
 			}
 			if (UnityEngine.Random.Range(0, 225) == 0)
 			{
-				a.phantomAngle = UnityEngine.Random.value * 2f * MathF.PI;
+				a.phantomAngle = UnityEngine.Random.value * 2f * Mathf.PI;
 				flag3 = true;
 			}
 			if ((a.phantomWanted - feetPosition).sqrMagnitude < 4f * unitsPerBlock * unitsPerBlock)
@@ -19873,7 +19873,7 @@ public sealed class MinecraftEntityWorld : MonoBehaviour
 			a.health.transform.rotation = Quaternion.Euler(0f, num2, 0f);
 			a.phantomMoveSpeed = ((Mathf.Abs(Mathf.DeltaAngle(y, num2)) < 3f) ? Mathf.MoveTowards(a.phantomMoveSpeed, 1.8f, 0.005f * (1.8f / a.phantomMoveSpeed)) : Mathf.MoveTowards(a.phantomMoveSpeed, 0.2f, 0.025f));
 			a.PhantomPitch = Mathf.Atan2(vector2.y, magnitude) * 57.29578f;
-			Vector3 vector3 = new Vector3(a.phantomMoveSpeed * Mathf.Sin(num2 * (MathF.PI / 180f)) * Mathf.Abs(vector2.x / magnitude2), a.phantomMoveSpeed * Mathf.Sin(a.PhantomPitch * (MathF.PI / 180f)) * Mathf.Abs(vector2.y / magnitude2), a.phantomMoveSpeed * Mathf.Cos(num2 * (MathF.PI / 180f)) * Mathf.Abs(vector2.z / magnitude2));
+			Vector3 vector3 = new Vector3(a.phantomMoveSpeed * Mathf.Sin(num2 * (Mathf.PI / 180f)) * Mathf.Abs(vector2.x / magnitude2), a.phantomMoveSpeed * Mathf.Sin(a.PhantomPitch * (Mathf.PI / 180f)) * Mathf.Abs(vector2.y / magnitude2), a.phantomMoveSpeed * Mathf.Cos(num2 * (Mathf.PI / 180f)) * Mathf.Abs(vector2.z / magnitude2));
 			a.specialVelocity += (vector3 - a.specialVelocity) * 0.2f;
 		}
 		Vector3 feetPosition2 = a.health.FeetPosition;
@@ -19890,7 +19890,7 @@ public sealed class MinecraftEntityWorld : MonoBehaviour
 		{
 			MinecraftAudio.PlayAt("entity.phantom.flap", feetPosition, 0.95f + UnityEngine.Random.value * 0.05f, 0.95f + UnityEngine.Random.value * 0.05f);
 		}
-		float f = a.health.transform.eulerAngles.y * (MathF.PI / 180f);
+		float f = a.health.transform.eulerAngles.y * (Mathf.PI / 180f);
 		float num6 = a.definition.width * a.aquaticScale * 1.48f * unitsPerBlock;
 		float num7 = (0.3f + num4 * 0.45f) * a.Height * 2.5f * unitsPerBlock;
 		Vector3 vector5 = new Vector3(Mathf.Cos(f) * num6, 0f, Mathf.Sin(f) * num6);
@@ -21286,7 +21286,7 @@ public sealed class MinecraftEntityWorld : MonoBehaviour
 	private void EvokerParticles(Actor a)
 	{
 		Color value = ((a.EvokerSpell == 1) ? new Color(0.7f, 0.7f, 0.8f) : ((a.EvokerSpell == 2) ? new Color(0.4f, 0.3f, 0.35f) : new Color(0.7f, 0.5f, 0.2f)));
-		float f = a.health.transform.eulerAngles.y * (MathF.PI / 180f) + MinecraftPhysics.Cos((float)a.age * 0.6662f) * 0.25f;
+		float f = a.health.transform.eulerAngles.y * (Mathf.PI / 180f) + MinecraftPhysics.Cos((float)a.age * 0.6662f) * 0.25f;
 		float unitsPerBlock = motor.unitsPerBlock;
 		Vector3 vector = new Vector3(Mathf.Cos(f) * 0.6f, 0f, Mathf.Sin(f) * 0.6f) * unitsPerBlock;
 		Vector3 vector2 = a.health.FeetPosition + Vector3.up * 1.8f * unitsPerBlock;
@@ -21329,11 +21329,11 @@ public sealed class MinecraftEntityWorld : MonoBehaviour
 		{
 			for (int i = 0; i < 5; i++)
 			{
-				CreateEvokerFang(a, feetPosition, num + (float)i * MathF.PI * 0.4f, 1.5f, minY, maxY, 0);
+				CreateEvokerFang(a, feetPosition, num + (float)i * Mathf.PI * 0.4f, 1.5f, minY, maxY, 0);
 			}
 			for (int j = 0; j < 8; j++)
 			{
-				CreateEvokerFang(a, feetPosition, num + (float)j * MathF.PI * 0.25f + MathF.PI * 2f / 5f, 2.5f, minY, maxY, 3);
+				CreateEvokerFang(a, feetPosition, num + (float)j * Mathf.PI * 0.25f + Mathf.PI * 2f / 5f, 2.5f, minY, maxY, 3);
 			}
 		}
 		else
@@ -23456,7 +23456,7 @@ public sealed class MinecraftEntityWorld : MonoBehaviour
 		{
 			if (actor.definition.id == "minecraft:shulker" && actor != shulkerCollisionExcluded && actor.health != null && actor.health.IsAvailable && !actor.health.IsMounted)
 			{
-				DBox dBox = ShulkerBox(actor, 0.5f - MinecraftPhysics.Sin((0.5f + actor.ShulkerOpen) * MathF.PI) * 0.5f);
+				DBox dBox = ShulkerBox(actor, 0.5f - MinecraftPhysics.Sin((0.5f + actor.ShulkerOpen) * Mathf.PI) * 0.5f);
 				if (region.Intersects(dBox))
 				{
 					output.Add(dBox);
@@ -23628,8 +23628,8 @@ public sealed class MinecraftEntityWorld : MonoBehaviour
 		}
 		a.ShulkerOpenOld = a.ShulkerOpen;
 		a.ShulkerOpen = Mathf.MoveTowards(a.ShulkerOpen, (float)a.ShulkerPeek * 0.01f, 0.05f);
-		float num = 0.5f - MinecraftPhysics.Sin((0.5f + a.ShulkerOpen) * MathF.PI) * 0.5f;
-		float num2 = 0.5f - MinecraftPhysics.Sin((0.5f + a.ShulkerOpenOld) * MathF.PI) * 0.5f;
+		float num = 0.5f - MinecraftPhysics.Sin((0.5f + a.ShulkerOpen) * Mathf.PI) * 0.5f;
+		float num2 = 0.5f - MinecraftPhysics.Sin((0.5f + a.ShulkerOpenOld) * Mathf.PI) * 0.5f;
 		DBox box = ShulkerBox(a, num);
 		BoxCollider component = a.body.GetComponent<BoxCollider>();
 		component.size = motor.ToWorld(box.max - box.min);
@@ -25055,7 +25055,7 @@ public sealed class MinecraftEntityWorld : MonoBehaviour
 
 	private static float SimpleGaussian()
 	{
-		return Mathf.Sqrt(-2f * Mathf.Log(Mathf.Max(1E-07f, UnityEngine.Random.value))) * Mathf.Cos(MathF.PI * 2f * UnityEngine.Random.value);
+		return Mathf.Sqrt(-2f * Mathf.Log(Mathf.Max(1E-07f, UnityEngine.Random.value))) * Mathf.Cos(Mathf.PI * 2f * UnityEngine.Random.value);
 	}
 
 	private void BeforeSimpleMobMove(Actor a)
@@ -25465,7 +25465,7 @@ public sealed class MinecraftEntityWorld : MonoBehaviour
 			{
 				a.striderBoostTicks = (a.striderBoostDuration = 0);
 			}
-			float num2 = ((a.striderBoostDuration > 0) ? (1f + 1.15f * Mathf.Sin((float)a.striderBoostTicks / (float)a.striderBoostDuration * MathF.PI)) : 1f);
+			float num2 = ((a.striderBoostDuration > 0) ? (1f + 1.15f * Mathf.Sin((float)a.striderBoostTicks / (float)a.striderBoostDuration * Mathf.PI)) : 1f);
 			desired = a.health.transform.forward;
 			Move(a, desired, num * (a.striderCold ? 0.35f : 0.55f) * num2, strafing: true);
 		}

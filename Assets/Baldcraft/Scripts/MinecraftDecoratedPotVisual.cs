@@ -41,12 +41,12 @@ public sealed class MinecraftDecoratedPotVisual : MonoBehaviour
 		{
 			if (positive)
 			{
-				float num2 = num * MathF.PI * 2f;
+				float num2 = num * Mathf.PI * 2f;
 				quaternion = Quaternion.AngleAxis(-1.5f * (Mathf.Cos(num2) + 0.5f) * Mathf.Sin(num2 / 2f) * 57.29578f / 64f, Vector3.right) * Quaternion.AngleAxis(Mathf.Sin(num2) * 57.29578f / 64f, Vector3.forward);
 			}
 			else
 			{
-				quaternion = Quaternion.Euler(0f, Mathf.Sin((0f - num) * 3f * MathF.PI) * 0.125f * (1f - num) * 57.29578f, 0f);
+				quaternion = Quaternion.Euler(0f, Mathf.Sin((0f - num) * 3f * Mathf.PI) * 0.125f * (1f - num) * 57.29578f, 0f);
 			}
 		}
 		quaternion = facing * quaternion * Quaternion.Inverse(facing);

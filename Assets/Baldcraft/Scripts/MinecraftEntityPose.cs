@@ -485,7 +485,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			return;
 		}
 		float num = ((remaining <= 0) ? 0f : ((remaining >= 4 && remaining <= 36) ? 1f : ((remaining < 4) ? (((float)remaining - partial) / 4f) : ((0f - ((float)(remaining - 40) - partial)) / 4f))));
-		float num2 = ((remaining > 4 && remaining <= 36) ? (MathF.PI / 5f + 0.21991149f * MinecraftPhysics.Sin(((float)(remaining - 4) - partial) / 32f * 28.7f)) : ((remaining > 0) ? (MathF.PI / 5f) : 0f));
+		float num2 = ((remaining > 4 && remaining <= 36) ? (Mathf.PI / 5f + 0.21991149f * MinecraftPhysics.Sin(((float)(remaining - 4) - partial) / 32f * 28.7f)) : ((remaining > 0) ? (Mathf.PI / 5f) : 0f));
 		foreach (Bone bone in bones)
 		{
 			if (bone.name == "head")
@@ -571,7 +571,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			bone.transform.localRotation = bone.rotation * quaternion;
 			continue;
 			IL_0082:
-			num2 = MathF.PI;
+			num2 = Mathf.PI;
 			goto IL_0087;
 		}
 		float num5 = 1f + MinecraftPhysics.Sin(swell * 100f) * swell * 0.01f;
@@ -703,7 +703,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 		{
 			ApplySourceAnimation("nautilus/swimming", (num2 + num / 5f) * 0.1f, Mathf.Min(1f, (num3 + 0.2f) * 3f));
 			float num4 = Mathf.Atan2(a.vertical, new Vector2(a.vx, a.vz).magnitude) * 57.29578f;
-			SourcePoseAngle("body", 0, Mathf.Clamp(0f - num4, -10f, 10f) * (MathF.PI / 180f));
+			SourcePoseAngle("body", 0, Mathf.Clamp(0f - num4, -10f, 10f) * (Mathf.PI / 180f));
 			break;
 		}
 		}
@@ -724,8 +724,8 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 		float radians4 = 0f;
 		if (dead)
 		{
-			zero3 = new Vector3(MathF.PI * 9f / 20f, 1.0995574f, MathF.PI / 4f);
-			zero4 = new Vector3(MathF.PI / 4f, 2.042035f, 0f);
+			zero3 = new Vector3(Mathf.PI * 9f / 20f, 1.0995574f, Mathf.PI / 4f);
+			zero4 = new Vector3(Mathf.PI / 4f, 2.042035f, 0f);
 			radians = new Vector3(-0.15f, 0f, 0.35f);
 		}
 		else if (water && moving)
@@ -739,8 +739,8 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			num2 = 0.3f * num3 + 0.9f;
 			radians4 = 0f - num2;
 			zero2.y = 0.3f * Mathf.Cos(age * 0.33f * 0.9f);
-			zero3 = new Vector3(1.8849558f, -0.4f * num3, MathF.PI / 2f);
-			zero4 = new Vector3(1.8849558f, -0.2f * num4 - 0.1f, MathF.PI / 2f);
+			zero3 = new Vector3(1.8849558f, -0.4f * num3, Mathf.PI / 2f);
+			zero4 = new Vector3(1.8849558f, -0.2f * num4 - 0.1f, Mathf.PI / 2f);
 		}
 		else if (water)
 		{
@@ -751,8 +751,8 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			num = 0.2f * num5;
 			num2 = -0.3f * num5 - 0.19f;
 			radians4 = 0f - num2;
-			zero3 = new Vector3(MathF.PI * 3f / 4f - num5 * 0.11f, 0.47123894f, MathF.PI * 11f / 20f);
-			zero4 = new Vector3(MathF.PI / 4f - num5 * 0.2f, 2.042035f, 0f);
+			zero3 = new Vector3(Mathf.PI * 3f / 4f - num5 * 0.11f, 0.47123894f, Mathf.PI * 11f / 20f);
+			zero4 = new Vector3(Mathf.PI / 4f - num5 * 0.2f, 2.042035f, 0f);
 			zero2.y = 0.5f * num5;
 		}
 		else if (moving)
@@ -766,8 +766,8 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			radians4 = num;
 			zero3 = new Vector3(0.9424779f, 1.5f - num7, -0.1f);
 			radians2 = new Vector3(0.9424779f, -1f - num7, 0f);
-			zero4 = new Vector3(1.0995574f, MathF.PI / 2f - num8, 0f);
-			radians3 = new Vector3(1.0995574f, -MathF.PI / 2f - num8, 0f);
+			zero4 = new Vector3(1.0995574f, Mathf.PI / 2f - num8, 0f);
+			radians3 = new Vector3(1.0995574f, -Mathf.PI / 2f - num8, 0f);
 		}
 		else
 		{
@@ -910,7 +910,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 		}
 		float num = (float)(a.age - 1) + alpha;
 		bool flag = a.FluidKind == "water";
-		float num2 = MathF.PI / 180f;
+		float num2 = Mathf.PI / 180f;
 		base.transform.localPosition = Vector3.zero;
 		base.transform.localRotation = Quaternion.identity;
 		foreach (Bone bone in bones)
@@ -957,7 +957,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 						1 => 0.1f, 
 						0 => 0.05f, 
 						_ => 0.15f, 
-					} * MathF.PI / num2, 0f);
+					} * Mathf.PI / num2, 0f);
 				}
 			}
 		}
@@ -1121,19 +1121,19 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			}
 			bossOverlay.mainTextureOffset = new Vector2(Mathf.Cos(age * 0.02f) * 3f, age * 0.01f);
 			float num2 = MinecraftPhysics.Cos(age * 0.1f);
-			float num3 = (0.065f + 0.05f * num2) * MathF.PI;
+			float num3 = (0.065f + 0.05f * num2) * Mathf.PI;
 			BossRotation("ribcage", num3, 0f, 0f);
 			BossPosition("tail", -2f, 6.9f + Mathf.Cos(num3) * 10f, -0.5f + Mathf.Sin(num3) * 10f);
-			BossRotation("tail", (0.265f + 0.1f * num2) * MathF.PI, 0f, 0f);
+			BossRotation("tail", (0.265f + 0.1f * num2) * Mathf.PI, 0f, 0f);
 			for (int i = 0; i < 2; i++)
 			{
-				BossRotation((i == 0) ? "right_head" : "left_head", actor.WitherHeadPitch[i] * (MathF.PI / 180f), (0f - Mathf.DeltaAngle(actor.health.transform.eulerAngles.y, actor.WitherHeadYaw[i])) * (MathF.PI / 180f), 0f);
+				BossRotation((i == 0) ? "right_head" : "left_head", actor.WitherHeadPitch[i] * (Mathf.PI / 180f), (0f - Mathf.DeltaAngle(actor.health.transform.eulerAngles.y, actor.WitherHeadYaw[i])) * (Mathf.PI / 180f), 0f);
 			}
-			BossRotation("center_head", 0f, (0f - actor.headYaw) * (MathF.PI / 180f), 0f);
+			BossRotation("center_head", 0f, (0f - actor.headYaw) * (Mathf.PI / 180f), 0f);
 			return;
 		}
 		float t = Mathf.Clamp01(age - (float)(actor.age - 1));
-		float num4 = Mathf.Lerp(actor.dragonFlapOld, actor.dragonFlap, t) * 2f * MathF.PI;
+		float num4 = Mathf.Lerp(actor.dragonFlapOld, actor.dragonFlap, t) * 2f * Mathf.PI;
 		float num5 = MinecraftPhysics.Sin(num4 - 1f) + 1f;
 		num5 = (num5 * num5 + num5 * 2f) * 0.05f;
 		BossRotation("jaw", (MinecraftPhysics.Sin(num4) + 1f) * 0.2f, 0f, 0f);
@@ -1155,9 +1155,9 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 		{
 			float target = actor.DragonHistoricalYaw(5 - j);
 			float partY = actor.DragonHistoricalY(5 - j);
-			float num11 = (0f - Mathf.DeltaAngle(current, target)) * (MathF.PI / 180f) * 1.5f;
-			float num12 = MinecraftPhysics.Cos((float)j * 0.45f + num4) * 0.15f + DragonHeadOffset(actor, j, bodyY, partY) * (MathF.PI / 180f) * 1.5f * 5f;
-			float z = Mathf.DeltaAngle(current2, target) * (MathF.PI / 180f) * 1.5f;
+			float num11 = (0f - Mathf.DeltaAngle(current, target)) * (Mathf.PI / 180f) * 1.5f;
+			float num12 = MinecraftPhysics.Cos((float)j * 0.45f + num4) * 0.15f + DragonHeadOffset(actor, j, bodyY, partY) * (Mathf.PI / 180f) * 1.5f * 5f;
+			float z = Mathf.DeltaAngle(current2, target) * (Mathf.PI / 180f) * 1.5f;
 			BossPosition("neck" + j, num8, num9, num10);
 			BossRotation("neck" + j, num12, num11, z);
 			num8 -= Mathf.Sin(num11) * Mathf.Cos(num12) * 10f;
@@ -1165,8 +1165,8 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			num10 -= Mathf.Cos(num11) * Mathf.Cos(num12) * 10f;
 		}
 		BossPosition("head", num8, num9, num10);
-		BossRotation("head", DragonHeadOffset(actor, 6, bodyY, actor.DragonHistoricalY(0)) * (MathF.PI / 180f) * 7.5f, (0f - Mathf.DeltaAngle(current, actor.DragonHistoricalYaw(0))) * (MathF.PI / 180f), Mathf.DeltaAngle(current2, actor.DragonHistoricalYaw(0)) * (MathF.PI / 180f));
-		BossRotation("body", 0f, 0f, (0f - num7) * 1.5f * (MathF.PI / 180f));
+		BossRotation("head", DragonHeadOffset(actor, 6, bodyY, actor.DragonHistoricalY(0)) * (Mathf.PI / 180f) * 7.5f, (0f - Mathf.DeltaAngle(current, actor.DragonHistoricalYaw(0))) * (Mathf.PI / 180f), Mathf.DeltaAngle(current2, actor.DragonHistoricalYaw(0)) * (Mathf.PI / 180f));
+		BossRotation("body", 0f, 0f, (0f - num7) * 1.5f * (Mathf.PI / 180f));
 		float x = 0.125f - MinecraftPhysics.Cos(num4) * 0.2f;
 		float num13 = (0f - (MinecraftPhysics.Sin(num4) + 0.125f)) * 0.8f;
 		float num14 = (MinecraftPhysics.Sin(num4 + 2f) + 0.5f) * 0.75f;
@@ -1195,9 +1195,9 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			float target2 = actor.DragonHistoricalYaw(12 + l);
 			float num16 = actor.DragonHistoricalY(12 + l);
 			num15 += MinecraftPhysics.Sin((float)l * 0.45f + num4) * 0.05f;
-			float num17 = ((0f - Mathf.DeltaAngle(current, target2)) * 1.5f + 180f) * (MathF.PI / 180f);
-			float num18 = num15 + (num16 - bodyY) * (MathF.PI / 180f) * 7.5f;
-			float z2 = (0f - Mathf.DeltaAngle(current2, target2)) * (MathF.PI / 180f) * 1.5f;
+			float num17 = ((0f - Mathf.DeltaAngle(current, target2)) * 1.5f + 180f) * (Mathf.PI / 180f);
+			float num18 = num15 + (num16 - bodyY) * (Mathf.PI / 180f) * 7.5f;
+			float z2 = (0f - Mathf.DeltaAngle(current2, target2)) * (Mathf.PI / 180f) * 1.5f;
 			BossPosition("tail" + l, num8, num9, num10);
 			BossRotation("tail" + l, num18, num17, z2);
 			num9 += Mathf.Sin(num18) * 10f;
@@ -1332,7 +1332,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 	private static float WolfRoll(float shake, float offset)
 	{
 		float num = Mathf.Clamp01((shake + offset) / 1.8f);
-		return Mathf.Sin(num * MathF.PI) * Mathf.Sin(num * MathF.PI * 11f) * 0.15f * MathF.PI;
+		return Mathf.Sin(num * Mathf.PI) * Mathf.Sin(num * Mathf.PI * 11f) * 0.15f * Mathf.PI;
 	}
 
 	private void WolfPose(MinecraftEntityWorld.Actor a, float alpha, float walk, float amount)
@@ -1344,7 +1344,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 		if (a.petSitting)
 		{
 			SourcePoseOffset("body", new Vector3(0f, 4f, -2f) * num);
-			SourcePoseAngle("body", 0, a.IsBaby ? (-MathF.PI / 4f) : (MathF.PI / 4f));
+			SourcePoseAngle("body", 0, a.IsBaby ? (-Mathf.PI / 4f) : (Mathf.PI / 4f));
 			SourcePoseOffset("tail", new Vector3(0f, 9f, -2f) * num);
 			string[] companionHind = CompanionHind;
 			foreach (string bone in companionHind)
@@ -1361,26 +1361,26 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			if (!a.IsBaby)
 			{
 				SourcePoseOffset("upper_body", new Vector3(0f, 2f, 0f));
-				SourcePoseAngle("upper_body", 0, MathF.PI * 2f / 5f);
+				SourcePoseAngle("upper_body", 0, Mathf.PI * 2f / 5f);
 				SourcePoseAngle("upper_body", 1, 0f);
 			}
 		}
 		else
 		{
 			float radians = Mathf.Cos(num2) * 1.4f * amount;
-			float radians2 = Mathf.Cos(num2 + MathF.PI) * 1.4f * amount;
+			float radians2 = Mathf.Cos(num2 + Mathf.PI) * 1.4f * amount;
 			SourcePoseAngle("right_hind_leg", 0, radians);
 			SourcePoseAngle("left_front_leg", 0, radians);
 			SourcePoseAngle("left_hind_leg", 0, radians2);
 			SourcePoseAngle("right_front_leg", 0, radians2);
 		}
 		float num3 = Mathf.Lerp(a.wolfShakeOld, a.wolfShake, alpha);
-		float num4 = Mathf.Lerp(a.wolfBegOld, a.wolfBeg, alpha) * 0.15f * MathF.PI;
+		float num4 = Mathf.Lerp(a.wolfBegOld, a.wolfBeg, alpha) * 0.15f * Mathf.PI;
 		SourcePoseAngle("body", 2, WolfRoll(num3, -0.16f));
 		SourcePoseAngle(a.IsBaby ? "head" : "real_head", 2, num4 + WolfRoll(num3, 0f));
 		SourcePoseAngle(a.IsBaby ? "tail" : "real_tail", 2, WolfRoll(num3, -0.2f));
 		SourcePoseAngle("upper_body", 2, WolfRoll(num3, -0.08f));
-		SourcePoseAngle("tail", 0, flag ? 1.5393804f : (a.petTamed ? ((0.55f - (a.health.MaxHealth - a.health.Health) / a.health.MaxHealth * 0.4f) * MathF.PI) : (MathF.PI / 5f)));
+		SourcePoseAngle("tail", 0, flag ? 1.5393804f : (a.petTamed ? ((0.55f - (a.health.MaxHealth - a.health.Health) / a.health.MaxHealth * 0.4f) * Mathf.PI) : (Mathf.PI / 5f)));
 		float num5 = (a.wolfWet ? Mathf.Min(0.75f + num3 / 2f * 0.25f, 1f) : 1f);
 		CompanionColor(companionBase, new Color(num5, num5, num5), a.health);
 	}
@@ -1394,28 +1394,28 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			SourcePoseOffset("head", Vector3.up * (2f * num));
 			SourcePoseOffset("tail1", Vector3.up * num);
 			SourcePoseOffset("tail2", new Vector3(0f, -4f, 2f) * num);
-			SourcePoseAngle("tail1", 0, MathF.PI / 2f);
-			SourcePoseAngle("tail2", 0, MathF.PI / 2f);
+			SourcePoseAngle("tail1", 0, Mathf.PI / 2f);
+			SourcePoseAngle("tail2", 0, Mathf.PI / 2f);
 		}
 		else if (a.catSprinting)
 		{
 			sourceBones["tail2"].position.y = sourceBones["tail1"].position.y;
 			SourcePoseOffset("tail2", Vector3.forward * (2f * num));
-			SourcePoseAngle("tail1", 0, MathF.PI / 2f);
-			SourcePoseAngle("tail2", 0, MathF.PI / 2f);
+			SourcePoseAngle("tail1", 0, Mathf.PI / 2f);
+			SourcePoseAngle("tail2", 0, Mathf.PI / 2f);
 		}
 		if (!a.petSitting)
 		{
 			if (!a.IsBaby)
 			{
-				SourcePoseAngle("body", 0, MathF.PI / 2f);
+				SourcePoseAngle("body", 0, Mathf.PI / 2f);
 			}
 			float num2 = walk * 0.6662f;
 			SourcePoseAngle("left_hind_leg", 0, Mathf.Cos(num2) * amount);
-			SourcePoseAngle("right_hind_leg", 0, Mathf.Cos(num2 + (a.catSprinting ? 0.3f : MathF.PI)) * amount);
-			SourcePoseAngle("left_front_leg", 0, Mathf.Cos(num2 + MathF.PI + (a.catSprinting ? 0.3f : 0f)) * amount);
-			SourcePoseAngle("right_front_leg", 0, Mathf.Cos(num2 + (a.catSprinting ? MathF.PI : 0f)) * amount);
-			SourcePoseAngle("tail2", 0, MathF.PI * 11f / 20f + (a.catSprinting ? (MathF.PI / 10f) : (a.catCrouching ? 0.47123894f : (MathF.PI / 4f))) * Mathf.Cos(walk) * amount);
+			SourcePoseAngle("right_hind_leg", 0, Mathf.Cos(num2 + (a.catSprinting ? 0.3f : Mathf.PI)) * amount);
+			SourcePoseAngle("left_front_leg", 0, Mathf.Cos(num2 + Mathf.PI + (a.catSprinting ? 0.3f : 0f)) * amount);
+			SourcePoseAngle("right_front_leg", 0, Mathf.Cos(num2 + (a.catSprinting ? Mathf.PI : 0f)) * amount);
+			SourcePoseAngle("tail2", 0, Mathf.PI * 11f / 20f + (a.catSprinting ? (Mathf.PI / 10f) : (a.catCrouching ? 0.47123894f : (Mathf.PI / 4f))) * Mathf.Cos(walk) * amount);
 			return;
 		}
 		if (a.IsBaby)
@@ -1423,29 +1423,29 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			sourceBones["body"].rotation.x -= 0.43633232f;
 			SourcePoseOffset("body", new Vector3(0f, 1.25f, 0f));
 			SourcePoseOffset("head", new Vector3(0f, 0f, 0.75f));
-			sourceBones["tail1"].rotation.x += MathF.PI * 25f / 144f;
+			sourceBones["tail1"].rotation.x += Mathf.PI * 25f / 144f;
 			SourcePoseOffset("tail1", new Vector3(0f, 4f, -0.9f));
 			SourcePoseOffset("left_hind_leg", new Vector3(0f, 0f, -0.9f));
 			SourcePoseOffset("right_hind_leg", new Vector3(0f, 0f, -0.9f));
 			return;
 		}
-		SourcePoseAngle("body", 0, MathF.PI / 4f);
+		SourcePoseAngle("body", 0, Mathf.PI / 4f);
 		SourcePoseOffset("body", new Vector3(0f, -4f, 5f));
 		SourcePoseOffset("head", new Vector3(0f, -3.3f, 1f));
 		SourcePoseOffset("tail1", new Vector3(0f, 8f, -2f));
 		SourcePoseOffset("tail2", new Vector3(0f, 2f, -0.8f));
-		SourcePoseAngle("tail1", 0, MathF.PI * 11f / 20f);
-		SourcePoseAngle("tail2", 0, MathF.PI * 17f / 20f);
+		SourcePoseAngle("tail1", 0, Mathf.PI * 11f / 20f);
+		SourcePoseAngle("tail2", 0, Mathf.PI * 17f / 20f);
 		string[] companionFront = CompanionFront;
 		foreach (string bone in companionFront)
 		{
-			SourcePoseAngle(bone, 0, -MathF.PI / 20f);
+			SourcePoseAngle(bone, 0, -Mathf.PI / 20f);
 			SourcePoseOffset(bone, new Vector3(0f, 2f, -2f));
 		}
 		companionFront = CompanionHind;
 		foreach (string bone2 in companionFront)
 		{
-			SourcePoseAngle(bone2, 0, -MathF.PI / 2f);
+			SourcePoseAngle(bone2, 0, -Mathf.PI / 2f);
 			SourcePoseOffset(bone2, new Vector3(0f, 3f, -4f));
 		}
 	}
@@ -1488,7 +1488,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 		}
 		if (text != "rabbit" || a.rabbitIdleStart < 0)
 		{
-			SourcePoseAngle("head", 1, (0f - Mathf.LerpAngle(a.headYawOld, a.headYaw, num)) * (MathF.PI / 180f));
+			SourcePoseAngle("head", 1, (0f - Mathf.LerpAngle(a.headYawOld, a.headYaw, num)) * (Mathf.PI / 180f));
 			if (!flag)
 			{
 				SourcePoseAngle("head", 0, 0f);
@@ -1515,16 +1515,16 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			break;
 		default:
 		{
-			SourcePoseAngle("right_ear", 2, MathF.PI * -2f / 9f - num3 * Mathf.Sin(num2));
-			SourcePoseAngle("left_ear", 2, MathF.PI * 2f / 9f + num3 * Mathf.Sin(num2));
+			SourcePoseAngle("right_ear", 2, Mathf.PI * -2f / 9f - num3 * Mathf.Sin(num2));
+			SourcePoseAngle("left_ear", 2, Mathf.PI * 2f / 9f + num3 * Mathf.Sin(num2));
 			float num4 = 1f - (float)Mathf.Abs(10 - 2 * a.hoglinAttackTicks) / 10f;
-			SourcePoseAngle("head", 0, Mathf.Lerp(0.87266463f, -MathF.PI / 9f, num4));
+			SourcePoseAngle("head", 0, Mathf.Lerp(0.87266463f, -Mathf.PI / 9f, num4));
 			if (a.IsBaby)
 			{
 				SourcePoseOffset("head", Vector3.up * (num4 * 2.5f));
 			}
 			float radians = Mathf.Cos(num2) * 1.2f * num3;
-			float radians2 = Mathf.Cos(num2 + MathF.PI) * 1.2f * num3;
+			float radians2 = Mathf.Cos(num2 + Mathf.PI) * 1.2f * num3;
 			SourcePoseAngle("right_front_leg", 0, radians);
 			SourcePoseAngle("left_hind_leg", 0, radians);
 			SourcePoseAngle("left_front_leg", 0, radians2);
@@ -1560,7 +1560,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			return;
 		}
 		float num = Mathf.Clamp01(age - (float)(a.age - 1));
-		float num2 = (0f - Mathf.LerpAngle(a.headYawOld, a.headYaw, num)) * (MathF.PI / 180f);
+		float num2 = (0f - Mathf.LerpAngle(a.headYawOld, a.headYaw, num)) * (Mathf.PI / 180f);
 		if (MinecraftEntityWorld.IsCubeMob(a.definition.id))
 		{
 			float num3 = Mathf.Lerp(a.CubeSquishOld, a.CubeSquish, num);
@@ -1592,10 +1592,10 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 					int num6 = result2 / 4;
 					float num7 = num6 switch
 					{
-						1 => MathF.PI / 4f + age * MathF.PI * 0.03f, 
-						0 => age * MathF.PI * -0.1f, 
-						_ => 0.47123894f + age * MathF.PI * -0.05f, 
-					} + (float)(result2 % 4) * MathF.PI / 2f;
+						1 => Mathf.PI / 4f + age * Mathf.PI * 0.03f, 
+						0 => age * Mathf.PI * -0.1f, 
+						_ => 0.47123894f + age * Mathf.PI * -0.05f, 
+					} + (float)(result2 % 4) * Mathf.PI / 2f;
 					float num8 = num6 switch
 					{
 						1 => 7, 
@@ -1630,7 +1630,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 				{
 					bool flag = bone2.name == "left_arm";
 					float num10 = num2 * 0.25f;
-					zero.y = num10 + (flag ? 0f : MathF.PI);
+					zero.y = num10 + (flag ? 0f : Mathf.PI);
 					zero.z = (flag ? 1 : (-1));
 					bone2.transform.localPosition = new Vector3((float)(flag ? 1 : (-1)) * MinecraftPhysics.Cos(num10) * 5f / 16f, bone2.position.y, (float)(flag ? 1 : (-1)) * MinecraftPhysics.Sin(num10) * 5f / 16f);
 				}
@@ -1645,7 +1645,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 				float num11 = a.walk - a.walkSpeed * (1f - num);
 				float num12 = Mathf.Min(1f, Mathf.Lerp(a.walkSpeedOld, a.walkSpeed, num));
 				bool flag2 = bone2.name.StartsWith("left", StringComparison.Ordinal);
-				float num13 = (flag2 ? MathF.PI : 0f);
+				float num13 = (flag2 ? Mathf.PI : 0f);
 				Vector3 zero2 = Vector3.zero;
 				if (bone2.name.Contains("leg"))
 				{
@@ -1660,9 +1660,9 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 					if (a.HasPlayerTarget || a.TargetEntity != null)
 					{
 						float num14 = ((a.ElementalSwingTicks > 0) ? Mathf.Clamp01(((float)(6 - a.ElementalSwingTicks) + num) / 6f) : 0f);
-						float num15 = MinecraftPhysics.Sin(num14 * MathF.PI);
-						float num16 = MinecraftPhysics.Sin((1f - (1f - num14) * (1f - num14)) * MathF.PI);
-						zero2.x = -MathF.PI / 2f - num15 * 1.2f + num16 * 0.4f;
+						float num15 = MinecraftPhysics.Sin(num14 * Mathf.PI);
+						float num16 = MinecraftPhysics.Sin((1f - (1f - num14) * (1f - num14)) * Mathf.PI);
+						zero2.x = -Mathf.PI / 2f - num15 * 1.2f + num16 * 0.4f;
 						zero2.y = (float)(flag2 ? 1 : (-1)) * (0.1f - num15 * 0.6f);
 						zero2.x += (float)((!flag2) ? 1 : (-1)) * MinecraftPhysics.Sin(age * 0.067f) * 0.05f;
 						zero2.z = (float)((!flag2) ? 1 : (-1)) * (MinecraftPhysics.Cos(age * 0.09f) * 0.05f + 0.05f);
@@ -1973,24 +1973,24 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 		float num = Mathf.Clamp01(age - (float)(a.age - 1));
 		float num2 = a.walk - a.walkSpeed * (1f - num);
 		float num3 = Mathf.Min(1f, Mathf.Lerp(a.walkSpeedOld, a.walkSpeed, num));
-		float num4 = (0f - Mathf.LerpAngle(a.headYawOld, a.headYaw, num)) * (MathF.PI / 180f);
+		float num4 = (0f - Mathf.LerpAngle(a.headYawOld, a.headYaw, num)) * (Mathf.PI / 180f);
 		SourcePoseAngle("head", 1, num4);
 		SourcePoseAngle("right_leg", 0, MinecraftPhysics.Cos(num2 * 0.6662f) * 1.4f * num3);
-		SourcePoseAngle("left_leg", 0, MinecraftPhysics.Cos(num2 * 0.6662f + MathF.PI) * 1.4f * num3);
-		SourcePoseAngle("right_arm", 0, MinecraftPhysics.Cos(num2 * 0.6662f + MathF.PI) * num3);
+		SourcePoseAngle("left_leg", 0, MinecraftPhysics.Cos(num2 * 0.6662f + Mathf.PI) * 1.4f * num3);
+		SourcePoseAngle("right_arm", 0, MinecraftPhysics.Cos(num2 * 0.6662f + Mathf.PI) * num3);
 		SourcePoseAngle("left_arm", 0, MinecraftPhysics.Cos(num2 * 0.6662f) * num3);
 		float num5 = age * 0.1f + num2 * 0.5f;
 		float num6 = 0.08f + num3 * 0.4f;
-		float num7 = (float)(a.IsBaby ? 5 : 30) * (MathF.PI / 180f);
+		float num7 = (float)(a.IsBaby ? 5 : 30) * (Mathf.PI / 180f);
 		SourcePoseAngle("left_ear", 2, 0f - num7 - MinecraftPhysics.Cos(num5 * 1.2f) * num6);
 		SourcePoseAngle("right_ear", 2, num7 + MinecraftPhysics.Cos(num5) * num6);
 		bool flag = a.HasPlayerTarget || a.TargetEntity != null;
 		float num8 = ((a.WildlifeSwingTicks > 0) ? (1f - ((float)a.WildlifeSwingTicks - num) / 6f) : 0f);
 		if (a.definition.id == "minecraft:zombified_piglin")
 		{
-			float num9 = MinecraftPhysics.Sin(num8 * MathF.PI);
-			float num10 = MinecraftPhysics.Sin((1f - (1f - num8) * (1f - num8)) * MathF.PI);
-			float num11 = ((a.IsBaby && a.WildlifeWeapon != null) ? 0f : (-MathF.PI / (flag ? 1.5f : 2.25f)));
+			float num9 = MinecraftPhysics.Sin(num8 * Mathf.PI);
+			float num10 = MinecraftPhysics.Sin((1f - (1f - num8) * (1f - num8)) * Mathf.PI);
+			float num11 = ((a.IsBaby && a.WildlifeWeapon != null) ? 0f : (-Mathf.PI / (flag ? 1.5f : 2.25f)));
 			SourcePoseRotation("right_arm", new Vector3(num11 + num9 * 1.2f - num10 * 0.4f, -0.1f + num9 * 0.6f, 0f));
 			SourcePoseRotation("left_arm", new Vector3(num11 + num9 * 1.2f - num10 * 0.4f, 0.1f - num9 * 0.6f, 0f));
 		}
@@ -2005,7 +2005,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			{
 				float t = Mathf.Clamp01(((float)a.CrossbowUseTicks + num) / (float)a.CrossbowChargeDuration);
 				SourcePoseRotation("right_arm", new Vector3(-0.97079635f, -0.8f, 0f));
-				SourcePoseRotation("left_arm", new Vector3(Mathf.Lerp(-0.97079635f, -MathF.PI / 2f, t), Mathf.Lerp(0.4f, 0.85f, t), 0f));
+				SourcePoseRotation("left_arm", new Vector3(Mathf.Lerp(-0.97079635f, -Mathf.PI / 2f, t), Mathf.Lerp(0.4f, 0.85f, t), 0f));
 			}
 			else if (a.CrossbowState >= 2)
 			{
@@ -2022,12 +2022,12 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			}
 			else if (flag)
 			{
-				float num12 = MinecraftPhysics.Sin(num8 * MathF.PI);
-				float num13 = MinecraftPhysics.Sin((1f - (1f - num8) * (1f - num8)) * MathF.PI);
-				SourcePoseRotation("right_arm", new Vector3((num8 == 0f) ? (-1.8f) : (-1.8849558f + MinecraftPhysics.Cos(age * 0.09f) * 0.15f + num12 * 2.2f - num13 * 0.4f), MathF.PI / 20f, 0f));
+				float num12 = MinecraftPhysics.Sin(num8 * Mathf.PI);
+				float num13 = MinecraftPhysics.Sin((1f - (1f - num8) * (1f - num8)) * Mathf.PI);
+				SourcePoseRotation("right_arm", new Vector3((num8 == 0f) ? (-1.8f) : (-1.8849558f + MinecraftPhysics.Cos(age * 0.09f) * 0.15f + num12 * 2.2f - num13 * 0.4f), Mathf.PI / 20f, 0f));
 				if (num8 > 0f)
 				{
-					SourcePoseRotation("left_arm", new Vector3(MinecraftPhysics.Cos(age * 0.19f) * 0.5f + num12 * 1.2f - num13 * 0.4f, -MathF.PI / 20f, 0f));
+					SourcePoseRotation("left_arm", new Vector3(MinecraftPhysics.Cos(age * 0.19f) * 0.5f + num12 * 1.2f - num13 * 0.4f, -Mathf.PI / 20f, 0f));
 				}
 			}
 		}
@@ -2266,18 +2266,18 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			float num = Mathf.Clamp01(age - (float)(a.age - 1));
 			float num2 = a.walk - a.walkSpeed * (1f - num);
 			float num3 = Mathf.Min(1f, Mathf.Lerp(a.walkSpeedOld, a.walkSpeed, num));
-			float y = (0f - Mathf.LerpAngle(a.headYawOld, a.headYaw, num)) * (MathF.PI / 180f);
+			float y = (0f - Mathf.LerpAngle(a.headYawOld, a.headYaw, num)) * (Mathf.PI / 180f);
 			BeginSourcePose(Kind);
 			if (Kind == "evoker")
 			{
 				SourcePoseRotation("head", new Vector3(0f, y, 0f));
 				SourcePoseAngle("right_leg", 0, MinecraftPhysics.Cos(num2 * 0.6662f) * 0.7f * num3);
-				SourcePoseAngle("left_leg", 0, MinecraftPhysics.Cos(num2 * 0.6662f + MathF.PI) * 0.7f * num3);
+				SourcePoseAngle("left_leg", 0, MinecraftPhysics.Cos(num2 * 0.6662f + Mathf.PI) * 0.7f * num3);
 				if (a.EvokerSpellTicks > 0)
 				{
 					float x = MinecraftPhysics.Cos(age * 0.6662f) * 0.25f;
-					SourcePoseRotation("right_arm", new Vector3(x, 0f, MathF.PI * 3f / 4f));
-					SourcePoseRotation("left_arm", new Vector3(x, 0f, MathF.PI * -3f / 4f));
+					SourcePoseRotation("right_arm", new Vector3(x, 0f, Mathf.PI * 3f / 4f));
+					SourcePoseRotation("left_arm", new Vector3(x, 0f, Mathf.PI * -3f / 4f));
 				}
 				foreach (Bone bone in bones)
 				{
@@ -2298,15 +2298,15 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			else if (Kind == "vex")
 			{
 				SourcePoseRotation("head", new Vector3(0f, y, 0f));
-				float num4 = MinecraftPhysics.Cos(age * 5.5f * (MathF.PI / 180f)) * 0.1f;
-				SourcePoseAngle("right_arm", 2, MathF.PI / 5f + num4);
-				SourcePoseAngle("left_arm", 2, -MathF.PI / 5f - num4);
-				SourcePoseAngle("body", 0, a.VexCharging ? 0f : (MathF.PI / 20f));
+				float num4 = MinecraftPhysics.Cos(age * 5.5f * (Mathf.PI / 180f)) * 0.1f;
+				SourcePoseAngle("right_arm", 2, Mathf.PI / 5f + num4);
+				SourcePoseAngle("left_arm", 2, -Mathf.PI / 5f - num4);
+				SourcePoseAngle("body", 0, a.VexCharging ? 0f : (Mathf.PI / 20f));
 				if (a.VexCharging)
 				{
-					SourcePoseRotation("right_arm", new Vector3(3.6651917f, MathF.PI / 12f, -0.47123888f - num4));
+					SourcePoseRotation("right_arm", new Vector3(3.6651917f, Mathf.PI / 12f, -0.47123888f - num4));
 				}
-				float num5 = 1.0995574f + MinecraftPhysics.Cos(age * (144f / MathF.PI) * (MathF.PI / 180f)) * (MathF.PI / 180f) * 16.2f;
+				float num5 = 1.0995574f + MinecraftPhysics.Cos(age * (144f / Mathf.PI) * (Mathf.PI / 180f)) * (Mathf.PI / 180f) * 16.2f;
 				SourcePoseRotation("left_wing", new Vector3(0.47123888f, num5, -0.47123888f));
 				SourcePoseRotation("right_wing", new Vector3(0.47123888f, 0f - num5, 0.47123888f));
 				string text = (a.VexCharging ? "vex_charging" : "vex");
@@ -2333,26 +2333,26 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 					float num9 = (1f + num8) * 0.5f;
 					float num10 = num9 * num9 * num9 * 12f;
 					SourcePoseOffset("neck", new Vector3(0f, 0f, -12f + num10));
-					SourcePoseAngle("mouth", 0, (num6 > 5f) ? (MinecraftPhysics.Sin((-4f + num6) / 4f) * MathF.PI * 0.4f) : (MathF.PI / 20f * MinecraftPhysics.Sin(MathF.PI * num6 / 10f)));
+					SourcePoseAngle("mouth", 0, (num6 > 5f) ? (MinecraftPhysics.Sin((-4f + num6) / 4f) * Mathf.PI * 0.4f) : (Mathf.PI / 20f * MinecraftPhysics.Sin(Mathf.PI * num6 / 10f)));
 				}
 				else
 				{
 					SourcePoseAngle("neck", 0, (num7 > 0f) ? 0.21991149f : 0f);
-					SourcePoseAngle("mouth", 0, MathF.PI * ((num7 > 0f) ? 0.05f : 0.01f));
+					SourcePoseAngle("mouth", 0, Mathf.PI * ((num7 > 0f) ? 0.05f : 0.01f));
 					if (num7 > 0f)
 					{
 						SourcePoseOffset("neck", new Vector3(Mathf.Sin(num7 / 40f * 10f) * 3f, 0f, 0f));
 					}
 					else if (a.RavagerRoarTicks > 0)
 					{
-						SourcePoseAngle("mouth", 0, MathF.PI / 2f * Mathf.Sin(((float)a.RavagerRoarTicks - num) * MathF.PI * 0.25f));
+						SourcePoseAngle("mouth", 0, Mathf.PI / 2f * Mathf.Sin(((float)a.RavagerRoarTicks - num) * Mathf.PI * 0.25f));
 					}
 				}
 				SourcePoseRotation("head", new Vector3(0f, y, 0f));
 				SourcePoseAngle("right_hind_leg", 0, MinecraftPhysics.Cos(num2 * 0.6662f) * 0.4f * num3);
 				SourcePoseAngle("left_front_leg", 0, MinecraftPhysics.Cos(num2 * 0.6662f) * 0.4f * num3);
-				SourcePoseAngle("left_hind_leg", 0, MinecraftPhysics.Cos(num2 * 0.6662f + MathF.PI) * 0.4f * num3);
-				SourcePoseAngle("right_front_leg", 0, MinecraftPhysics.Cos(num2 * 0.6662f + MathF.PI) * 0.4f * num3);
+				SourcePoseAngle("left_hind_leg", 0, MinecraftPhysics.Cos(num2 * 0.6662f + Mathf.PI) * 0.4f * num3);
+				SourcePoseAngle("right_front_leg", 0, MinecraftPhysics.Cos(num2 * 0.6662f + Mathf.PI) * 0.4f * num3);
 			}
 			CommitSourcePose();
 			if (a.WildlifeWeapon != null)
@@ -2367,8 +2367,8 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 		BeginSourcePose("evoker_fangs");
 		float num = Mathf.Min(progress * 2f, 1f);
 		num = 1f - num * num * num;
-		SourcePoseAngle("upper_jaw", 2, MathF.PI - num * 0.35f * MathF.PI);
-		SourcePoseAngle("lower_jaw", 2, MathF.PI + num * 0.35f * MathF.PI);
+		SourcePoseAngle("upper_jaw", 2, Mathf.PI - num * 0.35f * Mathf.PI);
+		SourcePoseAngle("lower_jaw", 2, Mathf.PI + num * 0.35f * Mathf.PI);
 		SourcePoseOffset("base", new Vector3(0f, (0f - (progress + MinecraftPhysics.Sin(progress * 2.7f))) * 7.2f, 0f));
 		CommitSourcePose();
 		if (base.transform.childCount != 0)
@@ -2423,15 +2423,15 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 
 	private void RideableHorsePose(MinecraftEntityWorld.Actor a, float age, float alpha, float walk, float amount)
 	{
-		float num = (0f - Mathf.Clamp(Mathf.LerpAngle(a.headYawOld, a.headYaw, alpha), -20f, 20f)) * (MathF.PI / 180f);
+		float num = (0f - Mathf.Clamp(Mathf.LerpAngle(a.headYawOld, a.headYaw, alpha), -20f, 20f)) * (Mathf.PI / 180f);
 		float num2 = ((amount > 0.2f) ? (Mathf.Cos(walk * 0.8f) * 0.15f * amount) : 0f);
 		float num3 = Mathf.Lerp(a.mountEatOld, a.mountEat, alpha);
 		float num4 = Mathf.Lerp(a.mountRearOld, a.mountRear, alpha);
 		float num5 = Mathf.Lerp(a.mountMouthOld, a.mountMouth, alpha);
 		float num6 = 1f - num4;
-		float num7 = Mathf.Cos(((a.FluidKind == "water") ? 0.2f : 1f) * walk * 0.6662f + MathF.PI);
-		float num8 = (1f - Mathf.Max(num4, num3)) * (MathF.PI / 6f + num2 + num5 * Mathf.Sin(age) * 0.05f);
-		SourcePoseAngle("head_parts", 0, num4 * (MathF.PI / 12f + num2) + num3 * (MathF.PI * 25f / 36f + Mathf.Sin(age) * 0.05f) + num8);
+		float num7 = Mathf.Cos(((a.FluidKind == "water") ? 0.2f : 1f) * walk * 0.6662f + Mathf.PI);
+		float num8 = (1f - Mathf.Max(num4, num3)) * (Mathf.PI / 6f + num2 + num5 * Mathf.Sin(age) * 0.05f);
+		SourcePoseAngle("head_parts", 0, num4 * (Mathf.PI / 12f + num2) + num3 * (Mathf.PI * 25f / 36f + Mathf.Sin(age) * 0.05f) + num8);
 		SourcePoseAngle("head_parts", 1, num4 * num + (1f - Mathf.Max(num4, num3)) * num);
 		SourcePoseOffset("head_parts", Vector3.up * Mathf.Lerp(Mathf.Lerp(0f, a.IsBaby ? (-2) : (-8), num4), a.IsBaby ? 2 : 7, num3));
 		if (sourceBones.TryGetValue("head_parts", out var value))
@@ -2440,20 +2440,20 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 		}
 		if (sourceBones.TryGetValue("body", out var value2))
 		{
-			value2.rotation.x = num4 * (-MathF.PI / 4f) + num6 * value2.rotation.x;
+			value2.rotation.x = num4 * (-Mathf.PI / 4f) + num6 * value2.rotation.x;
 		}
 		string[] array = new string[2] { "left_front_leg", "right_front_leg" };
 		foreach (string bone in array)
 		{
 			SourcePoseOffset(bone, new Vector3(0f, (float)(-(a.IsBaby ? 4 : 12)) * num4, (float)((!a.IsBaby) ? 4 : 0) * num4));
 		}
-		float num9 = Mathf.Cos(age * 0.6f + MathF.PI);
+		float num9 = Mathf.Cos(age * 0.6f + Mathf.PI);
 		float num10 = num7 * 0.8f * amount;
-		SourcePoseAngle("left_hind_leg", 0, MathF.PI / 12f * num4 - num7 * 0.5f * amount * num6);
-		SourcePoseAngle("right_hind_leg", 0, MathF.PI / 12f * num4 + num7 * 0.5f * amount * num6);
-		SourcePoseAngle("left_front_leg", 0, (-MathF.PI / 3f + num9) * num4 + num10 * num6);
-		SourcePoseAngle("right_front_leg", 0, (-MathF.PI / 3f - num9) * num4 - num10 * num6);
-		SourcePoseAngle("tail", 0, (a.IsBaby ? (-MathF.PI / 2f) : 0f) + MathF.PI / 6f + amount * 0.75f);
+		SourcePoseAngle("left_hind_leg", 0, Mathf.PI / 12f * num4 - num7 * 0.5f * amount * num6);
+		SourcePoseAngle("right_hind_leg", 0, Mathf.PI / 12f * num4 + num7 * 0.5f * amount * num6);
+		SourcePoseAngle("left_front_leg", 0, (-Mathf.PI / 3f + num9) * num4 + num10 * num6);
+		SourcePoseAngle("right_front_leg", 0, (-Mathf.PI / 3f - num9) * num4 - num10 * num6);
+		SourcePoseAngle("tail", 0, (a.IsBaby ? (-Mathf.PI / 2f) : 0f) + Mathf.PI / 6f + amount * 0.75f);
 		SourcePoseOffset("tail", new Vector3(0f, amount, amount * 2f) * (a.IsBaby ? 0.7f : 1f));
 		SourcePoseAngle("tail", 1, (a.age % 200 < 8) ? Mathf.Cos(age * 0.7f) : 0f);
 		array = new string[2] { "left_chest", "right_chest" };
@@ -2470,26 +2470,26 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 	{
 		amount = Mathf.Min(amount, 0.25f);
 		float num = walk * 1.5f;
-		SourcePoseAngle("body", 1, a.mountRidden ? 0f : ((0f - a.headYaw) * (MathF.PI / 180f)));
+		SourcePoseAngle("body", 1, a.mountRidden ? 0f : ((0f - a.headYaw) * (Mathf.PI / 180f)));
 		SourcePoseAngle("body", 0, 0f);
 		SourcePoseAngle("body", 2, 0.1f * Mathf.Sin(num) * 4f * amount);
 		SourcePoseAngle("left_leg", 0, Mathf.Sin(num * 0.5f) * 2f * amount);
-		SourcePoseAngle("right_leg", 0, Mathf.Sin(num * 0.5f + MathF.PI) * 2f * amount);
-		SourcePoseAngle("left_leg", 2, MathF.PI / 18f * Mathf.Cos(num * 0.5f) * amount);
-		SourcePoseAngle("right_leg", 2, MathF.PI / 18f * Mathf.Cos(num * 0.5f + MathF.PI) * amount);
+		SourcePoseAngle("right_leg", 0, Mathf.Sin(num * 0.5f + Mathf.PI) * 2f * amount);
+		SourcePoseAngle("left_leg", 2, Mathf.PI / 18f * Mathf.Cos(num * 0.5f) * amount);
+		SourcePoseAngle("right_leg", 2, Mathf.PI / 18f * Mathf.Cos(num * 0.5f + Mathf.PI) * amount);
 		if (sourceBones.TryGetValue("body", out var value))
 		{
 			value.position.y = (a.IsBaby ? 17.25f : 2f) - (float)(a.IsBaby ? 2 : 4) * Mathf.Cos(num) * amount;
 		}
 		if (sourceBones.TryGetValue("left_leg", out var value2))
 		{
-			value2.position.y = (float)(a.IsBaby ? 20 : 8) + 4f * Mathf.Sin(num * 0.5f + MathF.PI) * amount;
+			value2.position.y = (float)(a.IsBaby ? 20 : 8) + 4f * Mathf.Sin(num * 0.5f + Mathf.PI) * amount;
 		}
 		if (sourceBones.TryGetValue("right_leg", out var value3))
 		{
 			value3.position.y = (float)(a.IsBaby ? 20 : 8) + 4f * Mathf.Sin(num * 0.5f) * amount;
 		}
-		float num2 = Mathf.Cos(num + MathF.PI) * amount;
+		float num2 = Mathf.Cos(num + Mathf.PI) * amount;
 		float[] array = new float[3]
 		{
 			num2 * 0.6f + 0.1f * Mathf.Sin(age * 0.4f),
@@ -2511,7 +2511,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 		float[] array3 = new float[3]
 		{
 			0.87266463f,
-			MathF.PI * 13f / 36f,
+			Mathf.PI * 13f / 36f,
 			1.2217305f
 		};
 		for (int j = 0; j < 3; j++)
@@ -2564,8 +2564,8 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			else
 			{
 				string text4 = (a.IsBaby ? "camel_baby/camel_baby_" : "camel/camel_");
-				SourcePoseAngle("head", 1, (0f - Mathf.Clamp(Mathf.LerpAngle(a.headYawOld, a.headYaw, num), -30f, 30f)) * (MathF.PI / 180f));
-				SourcePoseAngle("head", 0, Mathf.Clamp((float)(45 * a.camelDashTicks) / 55f, -25f, 70f) * (MathF.PI / 180f));
+				SourcePoseAngle("head", 1, (0f - Mathf.Clamp(Mathf.LerpAngle(a.headYawOld, a.headYaw, num), -30f, 30f)) * (Mathf.PI / 180f));
+				SourcePoseAngle("head", 0, Mathf.Clamp((float)(45 * a.camelDashTicks) / 55f, -25f, 70f) * (Mathf.PI / 180f));
 				ApplySourceAnimation(text4 + "walk", num2 * 0.1f, Mathf.Min(num3 * 2.5f, 1f));
 				float num4 = age - (float)a.camelLastPoseTick;
 				if (a.camelSitting)
@@ -2654,7 +2654,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 		float num = Mathf.Clamp01(age - (float)(a.age - 1));
 		float walk = a.walk - a.walkSpeed * (1f - num);
 		float speed = Mathf.Min(1f, Mathf.Lerp(a.walkSpeedOld, a.walkSpeed, num));
-		float num2 = (0f - Mathf.LerpAngle(a.headYawOld, a.headYaw, num)) * (MathF.PI / 180f);
+		float num2 = (0f - Mathf.LerpAngle(a.headYawOld, a.headYaw, num)) * (Mathf.PI / 180f);
 		BeginSourcePose(Kind);
 		if (Kind == "bat")
 		{
@@ -2668,9 +2668,9 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 		{
 			for (int i = 0; i < 7; i++)
 			{
-				float num3 = age * 0.9f + (float)i * 0.15f * MathF.PI;
-				float radians = MinecraftPhysics.Cos(num3) * MathF.PI * 0.05f * (float)(1 + Mathf.Abs(i - 2));
-				float num4 = MinecraftPhysics.Sin(num3) * MathF.PI * 0.2f * (float)Mathf.Abs(i - 2);
+				float num3 = age * 0.9f + (float)i * 0.15f * Mathf.PI;
+				float radians = MinecraftPhysics.Cos(num3) * Mathf.PI * 0.05f * (float)(1 + Mathf.Abs(i - 2));
+				float num4 = MinecraftPhysics.Sin(num3) * Mathf.PI * 0.2f * (float)Mathf.Abs(i - 2);
 				SourcePoseAngle("segment" + i, 1, radians);
 				SourcePoseOffset("segment" + i, Vector3.right * num4);
 				int num5 = i switch
@@ -2738,20 +2738,20 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 	{
 		SourcePoseRotation("head", new Vector3(0f, yaw, 0f));
 		SourcePoseRotation("right_leg", new Vector3(MinecraftPhysics.Cos(walk * 0.6662f) * 1.4f * speed, 0f, 0f));
-		SourcePoseRotation("left_leg", new Vector3(MinecraftPhysics.Cos(walk * 0.6662f + MathF.PI) * 1.4f * speed, 0f, 0f));
-		float num = MinecraftPhysics.Cos(walk * 0.6662f + MathF.PI) * speed;
+		SourcePoseRotation("left_leg", new Vector3(MinecraftPhysics.Cos(walk * 0.6662f + Mathf.PI) * 1.4f * speed, 0f, 0f));
+		float num = MinecraftPhysics.Cos(walk * 0.6662f + Mathf.PI) * speed;
 		float num2 = MinecraftPhysics.Cos(walk * 0.6662f) * speed;
 		if (seated)
 		{
-			num -= MathF.PI / 5f;
-			num2 -= MathF.PI / 5f;
-			SourcePoseRotation("right_leg", new Vector3(MathF.PI * -9f / 20f, MathF.PI / 10f, MathF.PI / 40f));
-			SourcePoseRotation("left_leg", new Vector3(MathF.PI * -9f / 20f, -MathF.PI / 10f, -MathF.PI / 40f));
+			num -= Mathf.PI / 5f;
+			num2 -= Mathf.PI / 5f;
+			SourcePoseRotation("right_leg", new Vector3(Mathf.PI * -9f / 20f, Mathf.PI / 10f, Mathf.PI / 40f));
+			SourcePoseRotation("left_leg", new Vector3(Mathf.PI * -9f / 20f, -Mathf.PI / 10f, -Mathf.PI / 40f));
 		}
 		if (a.usingBow || a.HasPlayerTarget || a.TargetEntity != null)
 		{
-			SourcePoseRotation("right_arm", new Vector3(-MathF.PI / 2f, yaw - 0.1f, 0f));
-			SourcePoseRotation("left_arm", new Vector3(-MathF.PI / 2f, yaw + 0.5f, 0f));
+			SourcePoseRotation("right_arm", new Vector3(-Mathf.PI / 2f, yaw - 0.1f, 0f));
+			SourcePoseRotation("left_arm", new Vector3(-Mathf.PI / 2f, yaw + 0.5f, 0f));
 			return;
 		}
 		float num3 = MinecraftPhysics.Cos(age * 0.09f) * 0.05f + 0.05f;
@@ -2763,15 +2763,15 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 	private void AnimateIllager(MinecraftEntityWorld.Actor a, float age, float walk, float speed, float yaw)
 	{
 		SourcePoseRotation("head", new Vector3(0f, yaw, 0f));
-		float x = MinecraftPhysics.Cos(walk * 0.6662f + MathF.PI) * speed;
+		float x = MinecraftPhysics.Cos(walk * 0.6662f + Mathf.PI) * speed;
 		float x2 = MinecraftPhysics.Cos(walk * 0.6662f) * speed;
 		SourcePoseRotation("right_leg", new Vector3(MinecraftPhysics.Cos(walk * 0.6662f) * 0.7f * speed, 0f, 0f));
-		SourcePoseRotation("left_leg", new Vector3(MinecraftPhysics.Cos(walk * 0.6662f + MathF.PI) * 0.7f * speed, 0f, 0f));
+		SourcePoseRotation("left_leg", new Vector3(MinecraftPhysics.Cos(walk * 0.6662f + Mathf.PI) * 0.7f * speed, 0f, 0f));
 		if (seated)
 		{
-			x = (x2 = -MathF.PI / 5f);
-			SourcePoseRotation("right_leg", new Vector3(MathF.PI * -9f / 20f, MathF.PI / 10f, MathF.PI / 40f));
-			SourcePoseRotation("left_leg", new Vector3(MathF.PI * -9f / 20f, -MathF.PI / 10f, -MathF.PI / 40f));
+			x = (x2 = -Mathf.PI / 5f);
+			SourcePoseRotation("right_leg", new Vector3(Mathf.PI * -9f / 20f, Mathf.PI / 10f, Mathf.PI / 40f));
+			SourcePoseRotation("left_leg", new Vector3(Mathf.PI * -9f / 20f, -Mathf.PI / 10f, -Mathf.PI / 40f));
 		}
 		SourcePoseRotation("right_arm", new Vector3(x, 0f, 0f));
 		SourcePoseRotation("left_arm", new Vector3(x2, 0f, 0f));
@@ -2783,7 +2783,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			{
 				float t = Mathf.Clamp01(((float)a.CrossbowUseTicks + Mathf.Clamp01(age - (float)(a.age - 1))) / (float)a.CrossbowChargeDuration);
 				SourcePoseRotation("right_arm", new Vector3(-0.97079635f, -0.8f, 0f));
-				SourcePoseRotation("left_arm", new Vector3(Mathf.Lerp(-0.97079635f, -MathF.PI / 2f, t), Mathf.Lerp(0.4f, 0.85f, t), 0f));
+				SourcePoseRotation("left_arm", new Vector3(Mathf.Lerp(-0.97079635f, -Mathf.PI / 2f, t), Mathf.Lerp(0.4f, 0.85f, t), 0f));
 			}
 			else
 			{
@@ -2795,14 +2795,14 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 		{
 			float num = Mathf.Clamp01(age - (float)(a.age - 1));
 			float num2 = ((a.WildlifeSwingTicks > 0) ? Mathf.Clamp01(((float)(6 - a.WildlifeSwingTicks) + num) / 6f) : 0f);
-			float num3 = MinecraftPhysics.Sin(num2 * MathF.PI);
-			float num4 = MinecraftPhysics.Sin((1f - (1f - num2) * (1f - num2)) * MathF.PI);
+			float num3 = MinecraftPhysics.Sin(num2 * Mathf.PI);
+			float num4 = MinecraftPhysics.Sin((1f - (1f - num2) * (1f - num2)) * Mathf.PI);
 			float num5 = MinecraftPhysics.Cos(age * 0.09f) * 0.05f + 0.05f;
 			float num6 = MinecraftPhysics.Sin(age * 0.067f) * 0.05f;
 			x = -1.8849558f + MinecraftPhysics.Cos(age * 0.09f) * 0.15f + num3 * 2.2f - num4 * 0.4f + num6;
 			x2 = MinecraftPhysics.Cos(age * 0.19f) * 0.5f + num3 * 1.2f - num4 * 0.4f - num6;
-			SourcePoseRotation("right_arm", new Vector3(x, MathF.PI / 20f, num5));
-			SourcePoseRotation("left_arm", new Vector3(x2, -MathF.PI / 20f, 0f - num5));
+			SourcePoseRotation("right_arm", new Vector3(x, Mathf.PI / 20f, num5));
+			SourcePoseRotation("left_arm", new Vector3(x2, -Mathf.PI / 20f, 0f - num5));
 		}
 		foreach (Bone bone in bones)
 		{
@@ -2971,7 +2971,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 		float num = Mathf.Clamp01(age - (float)(actor.age - 1));
 		float num2 = actor.walk - actor.walkSpeed * (1f - num);
 		float num3 = Mathf.Min(1f, Mathf.Lerp(actor.walkSpeedOld, actor.walkSpeed, num));
-		float num4 = (0f - Mathf.LerpAngle(actor.headYawOld, actor.headYaw, num)) * (MathF.PI / 180f);
+		float num4 = (0f - Mathf.LerpAngle(actor.headYawOld, actor.headYaw, num)) * (Mathf.PI / 180f);
 		foreach (SimpleBone simpleBone in simpleBones)
 		{
 			Bone bone = simpleBone.bone;
@@ -2984,24 +2984,24 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			}
 			if (flag && bone.name.Contains("leg"))
 			{
-				float num5 = (bone.name.Contains("middle_hind") ? MathF.PI : (bone.name.Contains("middle_front") ? (MathF.PI / 2f) : (bone.name.EndsWith("front_leg", StringComparison.Ordinal) ? 4.712389f : 0f)));
+				float num5 = (bone.name.Contains("middle_hind") ? Mathf.PI : (bone.name.Contains("middle_front") ? (Mathf.PI / 2f) : (bone.name.EndsWith("front_leg", StringComparison.Ordinal) ? 4.712389f : 0f)));
 				float num6 = (bone.name.StartsWith("right", StringComparison.Ordinal) ? 1 : (-1));
 				sourceRotation2.y += (0f - MinecraftPhysics.Cos(num2 * 0.6662f * 2f + num5)) * 0.4f * num3 * num6;
 				sourceRotation2.z += Mathf.Abs(MinecraftPhysics.Sin(num2 * 0.6662f + num5) * 0.4f) * num3 * num6;
 			}
 			else if (bone.name == "right_leg" || bone.name == "left_leg")
 			{
-				sourceRotation2.x = MinecraftPhysics.Cos(num2 * 0.6662f + ((bone.name == "left_leg") ? MathF.PI : 0f)) * 1.4f * num3 * (flag2 ? 0.5f : 1f);
+				sourceRotation2.x = MinecraftPhysics.Cos(num2 * 0.6662f + ((bone.name == "left_leg") ? Mathf.PI : 0f)) * 1.4f * num3 * (flag2 ? 0.5f : 1f);
 				if (seated)
 				{
-					sourceRotation2.x = MathF.PI * -9f / 20f;
-					sourceRotation2.y = ((bone.name == "right_leg") ? (MathF.PI / 10f) : (-MathF.PI / 10f));
-					sourceRotation2.z = ((bone.name == "right_leg") ? (MathF.PI / 40f) : (-MathF.PI / 40f));
+					sourceRotation2.x = Mathf.PI * -9f / 20f;
+					sourceRotation2.y = ((bone.name == "right_leg") ? (Mathf.PI / 10f) : (-Mathf.PI / 10f));
+					sourceRotation2.z = ((bone.name == "right_leg") ? (Mathf.PI / 40f) : (-Mathf.PI / 40f));
 				}
 			}
 			else if (flag3 && (bone.name == "right_arm" || bone.name == "left_arm"))
 			{
-				sourceRotation2.x = -MathF.PI / ((actor.HasPlayerTarget || actor.TargetEntity != null) ? 1.5f : 2.25f);
+				sourceRotation2.x = -Mathf.PI / ((actor.HasPlayerTarget || actor.TargetEntity != null) ? 1.5f : 2.25f);
 				sourceRotation2.y = ((bone.name == "right_arm") ? (-0.1f) : 0.1f);
 				sourceRotation2.z = 0f;
 			}
@@ -3009,20 +3009,20 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			{
 				if (actor.HasPlayerTarget || actor.TargetEntity != null)
 				{
-					sourceRotation2.x = -MathF.PI / 2f;
+					sourceRotation2.x = -Mathf.PI / 2f;
 					sourceRotation2.y = num4 + ((bone.name == "right_arm") ? (-0.1f) : 0.5f);
 					sourceRotation2.z = 0f;
 				}
 				else
 				{
-					sourceRotation2.x = (0f - MinecraftPhysics.Cos(num2 * 0.6662f + ((bone.name == "left_arm") ? MathF.PI : 0f))) * 1.4f * num3;
+					sourceRotation2.x = (0f - MinecraftPhysics.Cos(num2 * 0.6662f + ((bone.name == "left_arm") ? Mathf.PI : 0f))) * 1.4f * num3;
 				}
 			}
 			else if (flag2 && bone.name == "nose")
 			{
 				float num7 = 0.01f * (float)Math.Abs(actor.health.GetInstanceID() % 10);
-				sourceRotation2.x = MinecraftPhysics.Sin(age * num7) * 4.5f * (MathF.PI / 180f);
-				sourceRotation2.z = MinecraftPhysics.Cos(age * num7) * 2.5f * (MathF.PI / 180f);
+				sourceRotation2.x = MinecraftPhysics.Sin(age * num7) * 4.5f * (Mathf.PI / 180f);
+				sourceRotation2.z = MinecraftPhysics.Cos(age * num7) * 2.5f * (Mathf.PI / 180f);
 				if (actor.WitchDrinking)
 				{
 					bone.transform.localPosition = new Vector3(0f, -1f, 1.5f) / 16f;
@@ -3335,7 +3335,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 				vector5 *= weight;
 				if (genericSourceChannel.target == "rotation")
 				{
-					value2.rotation += vector5 * (MathF.PI / 180f);
+					value2.rotation += vector5 * (Mathf.PI / 180f);
 				}
 				else if (genericSourceChannel.target == "position")
 				{
@@ -3369,7 +3369,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 		float num = Mathf.Clamp01(age - (float)(a.age - 1));
 		float walk = a.walk - a.walkSpeed * (1f - num);
 		float amount = Mathf.Min(Mathf.Lerp(a.walkSpeedOld, a.walkSpeed, num), 1f);
-		float yaw = (0f - Mathf.LerpAngle(a.headYawOld, a.headYaw, num)) * (MathF.PI / 180f);
+		float yaw = (0f - Mathf.LerpAngle(a.headYawOld, a.headYaw, num)) * (Mathf.PI / 180f);
 		foreach (SpecialBone specialBone in specialBones)
 		{
 			specialBone.position = specialBone.basePosition;
@@ -3503,10 +3503,10 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 		float num4 = MinecraftPhysics.Sin(num3);
 		float num5 = MinecraftPhysics.Cos(num3);
 		float num6 = age * 0.1f;
-		SetSpecialRotation("head", new Vector3(Mathf.LerpAngle(a.specialHeadPitchOld, a.specialHeadPitch, alpha) * (MathF.PI / 180f) + 1.2f * MinecraftPhysics.Cos(num3 + MathF.PI / 2f) * num2 + 0.06f * MinecraftPhysics.Sin(num6), yaw, 0.3f * num4 * num + 0.06f * MinecraftPhysics.Cos(num6)));
+		SetSpecialRotation("head", new Vector3(Mathf.LerpAngle(a.specialHeadPitchOld, a.specialHeadPitch, alpha) * (Mathf.PI / 180f) + 1.2f * MinecraftPhysics.Cos(num3 + Mathf.PI / 2f) * num2 + 0.06f * MinecraftPhysics.Sin(num6), yaw, 0.3f * num4 * num + 0.06f * MinecraftPhysics.Cos(num6)));
 		SetSpecialRotation("body", new Vector3(num5 * num2 + 0.025f * MinecraftPhysics.Cos(num6), 0f, 0.1f * num4 * num + 0.025f * MinecraftPhysics.Sin(num6)));
 		SetSpecialRotation("left_leg", new Vector3(num5 * num, 0f, 0f));
-		SetSpecialRotation("right_leg", new Vector3(MinecraftPhysics.Cos(num3 + MathF.PI) * num, 0f, 0f));
+		SetSpecialRotation("right_leg", new Vector3(MinecraftPhysics.Cos(num3 + Mathf.PI) * num, 0f, 0f));
 		SetSpecialRotation("left_arm", new Vector3(-0.8f * num5 * num, 0f, 0f));
 		SetSpecialRotation("right_arm", new Vector3(-0.8f * num4 * num, 0f, 0f));
 		float num7 = InterpolatedPulse(a.WardenTendrilTicks, alpha) * (float)(Math.Cos((double)age * 2.25) * Math.PI * 0.10000000149011612);
@@ -3573,7 +3573,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 				}
 				if (sourceChannel.target == "ROTATION")
 				{
-					value2.rotation += vector5 * (MathF.PI / 180f);
+					value2.rotation += vector5 * (Mathf.PI / 180f);
 				}
 				else if (sourceChannel.target == "POSITION")
 				{
@@ -3597,22 +3597,22 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 		float num = walk * 0.6662f;
 		float num2 = MinecraftPhysics.Sin(age * 0.067f) * 0.05f;
 		float num3 = MinecraftPhysics.Cos(age * 0.09f) * 0.05f + 0.05f;
-		float num4 = MinecraftPhysics.Cos(num + MathF.PI) * amount + num2;
+		float num4 = MinecraftPhysics.Cos(num + Mathf.PI) * amount + num2;
 		float num5 = MinecraftPhysics.Cos(num) * amount - num2;
 		float num6 = MinecraftPhysics.Cos(num) * 1.4f * amount;
-		float num7 = MinecraftPhysics.Cos(num + MathF.PI) * 1.4f * amount;
+		float num7 = MinecraftPhysics.Cos(num + Mathf.PI) * 1.4f * amount;
 		if (seated)
 		{
-			num4 -= MathF.PI / 5f;
-			num5 -= MathF.PI / 5f;
-			num6 = (num7 = MathF.PI * -9f / 20f);
+			num4 -= Mathf.PI / 5f;
+			num5 -= Mathf.PI / 5f;
+			num6 = (num7 = Mathf.PI * -9f / 20f);
 		}
 		float t = Mathf.Clamp01(age - (float)(a.age - 1));
-		SetSpecialRotation("head", new Vector3(Mathf.LerpAngle(a.specialHeadPitchOld, a.specialHeadPitch, t) * (MathF.PI / 180f), yaw, 0f));
+		SetSpecialRotation("head", new Vector3(Mathf.LerpAngle(a.specialHeadPitchOld, a.specialHeadPitch, t) * (Mathf.PI / 180f), yaw, 0f));
 		SetSpecialRotation("right_arm", new Vector3(Mathf.Clamp(num4 * 0.5f, -0.4f, 0.4f), 0f, num3));
 		SetSpecialRotation("left_arm", new Vector3(Mathf.Clamp(num5 * 0.5f, -0.4f, 0.4f), 0f, 0f - num3));
-		SetSpecialRotation("right_leg", new Vector3(Mathf.Clamp(num6 * 0.5f, -0.4f, 0.4f), seated ? (MathF.PI / 10f) : 0.005f, seated ? (MathF.PI / 40f) : 0.005f));
-		SetSpecialRotation("left_leg", new Vector3(Mathf.Clamp(num7 * 0.5f, -0.4f, 0.4f), seated ? (-MathF.PI / 10f) : (-0.005f), seated ? (-MathF.PI / 40f) : (-0.005f)));
+		SetSpecialRotation("right_leg", new Vector3(Mathf.Clamp(num6 * 0.5f, -0.4f, 0.4f), seated ? (Mathf.PI / 10f) : 0.005f, seated ? (Mathf.PI / 40f) : 0.005f));
+		SetSpecialRotation("left_leg", new Vector3(Mathf.Clamp(num7 * 0.5f, -0.4f, 0.4f), seated ? (-Mathf.PI / 10f) : (-0.005f), seated ? (-Mathf.PI / 40f) : (-0.005f)));
 		if (a.EndermanCarriedBlock != null)
 		{
 			SetSpecialRotation("right_arm", new Vector3(-0.5f, 0f, 0.05f));
@@ -3796,7 +3796,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 	{
 		foreach (EmissivePart emissivePart in emissiveParts)
 		{
-			float num = ((emissivePart.layer == "spots1") ? Mathf.Max(0f, MinecraftPhysics.Cos(age * 0.045f) * 0.25f) : ((emissivePart.layer == "spots2") ? Mathf.Max(0f, MinecraftPhysics.Cos(age * 0.045f + MathF.PI) * 0.25f) : ((emissivePart.layer == "heart") ? InterpolatedPulse(a.WardenHeartTicks, alpha) : ((emissivePart.layer == "tendrils") ? InterpolatedPulse(a.WardenTendrilTicks, alpha) : 1f))));
+			float num = ((emissivePart.layer == "spots1") ? Mathf.Max(0f, MinecraftPhysics.Cos(age * 0.045f) * 0.25f) : ((emissivePart.layer == "spots2") ? Mathf.Max(0f, MinecraftPhysics.Cos(age * 0.045f + Mathf.PI) * 0.25f) : ((emissivePart.layer == "heart") ? InterpolatedPulse(a.WardenHeartTicks, alpha) : ((emissivePart.layer == "tendrils") ? InterpolatedPulse(a.WardenTendrilTicks, alpha) : 1f))));
 			if (Kind == "warden" && a.health.Amplifier("invisibility") >= 0)
 			{
 				num = 0f;
@@ -3916,7 +3916,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			}
 		}
 		BeginSourcePose("copper_golem");
-		SourcePoseAngle("head", 1, (0f - Mathf.LerpAngle(a.headYawOld, a.headYaw, num)) * (MathF.PI / 180f));
+		SourcePoseAngle("head", 1, (0f - Mathf.LerpAngle(a.headYawOld, a.headYaw, num)) * (Mathf.PI / 180f));
 		float num7 = a.walk - a.walkSpeed * (1f - num);
 		float num8 = Mathf.Min(Mathf.Lerp(a.walkSpeedOld, a.walkSpeed, num), 1f);
 		ApplySourceAnimation("copper_golem/copper_golem_walk" + (a.copperHeld.IsEmpty ? "" : "_item"), num7 * 0.1f, Mathf.Min(num8 * 2.5f, 1f));
@@ -4043,7 +4043,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			{
 				if (bone.name == "head")
 				{
-					bone.transform.localRotation = JavaSpecialRotation(new Vector3(0.4f, (0f - Mathf.LerpAngle(a.headYawOld, a.headYaw, Mathf.Clamp01(age - (float)(a.age - 1)))) * (MathF.PI / 180f), 0.3f * MinecraftPhysics.Sin(0.45f * age)));
+					bone.transform.localRotation = JavaSpecialRotation(new Vector3(0.4f, (0f - Mathf.LerpAngle(a.headYawOld, a.headYaw, Mathf.Clamp01(age - (float)(a.age - 1)))) * (Mathf.PI / 180f), 0.3f * MinecraftPhysics.Sin(0.45f * age)));
 				}
 			}
 		}
@@ -4084,7 +4084,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 	private void WildQuadruped(float walk, float amount)
 	{
 		float radians = Mathf.Cos(walk * 0.6662f) * 1.4f * amount;
-		float radians2 = Mathf.Cos(walk * 0.6662f + MathF.PI) * 1.4f * amount;
+		float radians2 = Mathf.Cos(walk * 0.6662f + Mathf.PI) * 1.4f * amount;
 		SourcePoseAngle("right_hind_leg", 0, radians);
 		SourcePoseAngle("left_front_leg", 0, radians);
 		SourcePoseAngle("left_hind_leg", 0, radians2);
@@ -4096,7 +4096,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 		WildBoneVisible("stinger", !a.beeStung);
 		if (!a.grounded)
 		{
-			float num = Mathf.Cos(age * 120.32113f * (MathF.PI / 180f)) * MathF.PI * 0.15f;
+			float num = Mathf.Cos(age * 120.32113f * (Mathf.PI / 180f)) * Mathf.PI * 0.15f;
 			SourcePoseAngle("right_wing", 1, 0f);
 			SourcePoseAngle("right_wing", 2, num);
 			SourcePoseAngle("left_wing", 1, 0f);
@@ -4104,20 +4104,20 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			string[] array = new string[3] { "front_legs", "middle_legs", "back_legs" };
 			foreach (string bone in array)
 			{
-				SourcePoseAngle(bone, 0, MathF.PI / 4f);
+				SourcePoseAngle(bone, 0, Mathf.PI / 4f);
 			}
 			if (a.wildAngryTicks <= 0)
 			{
 				float num2 = Mathf.Cos(age * 0.18f);
-				SourcePoseAngle("bone", 0, 0.1f + num2 * MathF.PI * 0.025f);
+				SourcePoseAngle("bone", 0, 0.1f + num2 * Mathf.PI * 0.025f);
 				SourcePoseOffset("bone", Vector3.down * (num2 * 0.9f));
-				SourcePoseAngle("front_legs", 0, (0f - num2) * MathF.PI * 0.1f + MathF.PI / 8f);
-				SourcePoseAngle("back_legs", 0, (0f - num2) * MathF.PI * 0.05f + MathF.PI / 4f);
+				SourcePoseAngle("front_legs", 0, (0f - num2) * Mathf.PI * 0.1f + Mathf.PI / 8f);
+				SourcePoseAngle("back_legs", 0, (0f - num2) * Mathf.PI * 0.05f + Mathf.PI / 4f);
 			}
 		}
 		if (sourceBones.TryGetValue("bone", out var value))
 		{
-			value.rotation.x = Mathf.LerpAngle(value.rotation.x * 57.29578f, 177.13522f, Mathf.Lerp(a.wildStandOld, a.wildStand, alpha)) * (MathF.PI / 180f);
+			value.rotation.x = Mathf.LerpAngle(value.rotation.x * 57.29578f, 177.13522f, Mathf.Lerp(a.wildStandOld, a.wildStand, alpha)) * (Mathf.PI / 180f);
 		}
 	}
 
@@ -4185,7 +4185,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			{
 				if (sourceBones.TryGetValue("body", out var value))
 				{
-					value.rotation.x += MathF.PI / 30f;
+					value.rotation.x += Mathf.PI / 30f;
 				}
 				float num2 = Mathf.Cos(age) * 0.05f;
 				SourcePoseAngle("body", 1, num2);
@@ -4202,22 +4202,22 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 		}
 		if (a.wildSleeping)
 		{
-			SourcePoseAngle("body", 2, -MathF.PI / 2f);
+			SourcePoseAngle("body", 2, -Mathf.PI / 2f);
 			if (a.IsBaby)
 			{
-				SourcePoseAngle("body", 0, -MathF.PI / 18f);
+				SourcePoseAngle("body", 0, -Mathf.PI / 18f);
 				SourcePoseOffset("body", new Vector3(-1.5f, 1.5f, -1.5f));
-				SourcePoseAngle("tail", 0, MathF.PI * -25f / 36f);
+				SourcePoseAngle("tail", 0, Mathf.PI * -25f / 36f);
 				SourcePoseOffset("tail", new Vector3(-0.7f, 0.9f, 0.6f));
 				SourcePoseOffset("head", new Vector3(-2f, 2.8f, -4f));
 			}
 			else
 			{
 				SourcePoseOffset("body", Vector3.up * 5f);
-				SourcePoseAngle("tail", 0, MathF.PI * -5f / 6f);
+				SourcePoseAngle("tail", 0, Mathf.PI * -5f / 6f);
 				SourcePoseOffset("head", new Vector3(2f, 2.99f, 0f));
 			}
-			SourcePoseRotation("head", new Vector3(0f, MathF.PI * -2f / 3f, Mathf.Cos(age * 0.027f) / 22f));
+			SourcePoseRotation("head", new Vector3(0f, Mathf.PI * -2f / 3f, Mathf.Cos(age * 0.027f) / 22f));
 		}
 	}
 
@@ -4232,7 +4232,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			{
 				if (sourceBones.TryGetValue("body", out var value))
 				{
-					value.rotation.x = Mathf.Lerp(value.rotation.x, MathF.PI / 18f, num);
+					value.rotation.x = Mathf.Lerp(value.rotation.x, Mathf.PI / 18f, num);
 					value.position.z = Mathf.Lerp(value.position.z, -1.5f, num);
 				}
 				if (sourceBones.TryGetValue("head", out var value2))
@@ -4255,7 +4255,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			}
 			if (sourceBones.TryGetValue("head", out var value5))
 			{
-				value5.rotation.x = Mathf.Lerp(value5.rotation.x, MathF.PI / 2f, num);
+				value5.rotation.x = Mathf.Lerp(value5.rotation.x, Mathf.PI / 2f, num);
 			}
 			SourcePoseAngle("right_front_leg", 2, -0.27079642f * num);
 			SourcePoseAngle("left_front_leg", 2, 0.27079642f * num);
@@ -4265,14 +4265,14 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 		if (a.wildEatTicks > 0)
 		{
 			float num2 = Mathf.Sin(age * 0.6f);
-			SourcePoseAngle("head", 0, MathF.PI / 2f + 0.2f * num2);
+			SourcePoseAngle("head", 0, Mathf.PI / 2f + 0.2f * num2);
 			SourcePoseAngle("right_front_leg", 0, -0.4f - 0.2f * num2);
 			SourcePoseAngle("left_front_leg", 0, -0.4f - 0.2f * num2);
 		}
 		if (a.IsBaby && a.wildAttackTicks > 0)
 		{
 			float num3 = 20 - a.wildAttackTicks;
-			SourcePoseAngle("head", 0, (num3 < 15f) ? (-MathF.PI / 4f * num3 / 14f) : (-MathF.PI / 4f * (1f - (num3 - 15f) / 5f)));
+			SourcePoseAngle("head", 0, (num3 < 15f) ? (-Mathf.PI / 4f * num3 / 14f) : (-Mathf.PI / 4f * (1f - (num3 - 15f) / 5f)));
 		}
 	}
 
@@ -4283,7 +4283,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 		float num2 = (a.IsBaby ? 0.5f : 1f);
 		if (sourceBones.TryGetValue("body", out var value))
 		{
-			value.rotation.x -= num * MathF.PI * 0.35f;
+			value.rotation.x -= num * Mathf.PI * 0.35f;
 		}
 		SourcePoseOffset("body", Vector3.up * (num * num2 * 2f));
 		string[] companionFront = CompanionFront;
@@ -4292,13 +4292,13 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			SourcePoseOffset(text, new Vector3(0f, -20f, 4f) * (num * num2));
 			if (sourceBones.TryGetValue(text, out var value2))
 			{
-				value2.rotation.x -= num * MathF.PI * 0.45f;
+				value2.rotation.x -= num * Mathf.PI * 0.45f;
 			}
 		}
 		SourcePoseOffset("head", new Vector3(0f, -24f, 13f) * num);
 		if (sourceBones.TryGetValue("head", out var value3))
 		{
-			value3.rotation.x += num * MathF.PI * 0.15f;
+			value3.rotation.x += num * Mathf.PI * 0.15f;
 		}
 	}
 
@@ -4314,23 +4314,23 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			}
 			if (sourceBones.TryGetValue("tail", out var value))
 			{
-				value.rotation.x += MathF.PI / 6f;
+				value.rotation.x += Mathf.PI / 6f;
 			}
 			array = new string[2] { "left_leg", "right_leg" };
 			foreach (string key in array)
 			{
 				if (sourceBones.TryGetValue(key, out var value2))
 				{
-					value2.rotation.x += MathF.PI / 2f;
+					value2.rotation.x += Mathf.PI / 2f;
 				}
 			}
 			return;
 		}
 		float num2 = Mathf.Cos(walk * 0.6662f) * 1.4f * amount;
-		float num3 = Mathf.Cos(walk * 0.6662f + MathF.PI) * 1.4f * amount;
+		float num3 = Mathf.Cos(walk * 0.6662f + Mathf.PI) * 1.4f * amount;
 		if (!a.grounded)
 		{
-			num2 = (num3 = MathF.PI * 2f / 9f);
+			num2 = (num3 = Mathf.PI * 2f / 9f);
 		}
 		if (sourceBones.TryGetValue("left_leg", out var value3))
 		{
@@ -4352,8 +4352,8 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 				SourcePoseOffset(bone2, new Vector3(x, num4, 0f));
 			}
 			SourcePoseRotation("head", new Vector3(0f, 0f, num4 * 0.4f));
-			SourcePoseAngle("left_leg", 2, -MathF.PI / 9f);
-			SourcePoseAngle("right_leg", 2, MathF.PI / 9f);
+			SourcePoseAngle("left_leg", 2, -Mathf.PI / 9f);
+			SourcePoseAngle("right_leg", 2, Mathf.PI / 9f);
 		}
 		else
 		{
@@ -4371,27 +4371,27 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 
 	private void WildAllayPose(MinecraftEntityWorld.Actor a, float age, float alpha, float walk, float amount)
 	{
-		float num = Mathf.Cos(age * 20f * (MathF.PI / 180f) + walk) * MathF.PI * 0.15f + amount;
-		float num2 = age * 9f * (MathF.PI / 180f);
+		float num = Mathf.Cos(age * 20f * (Mathf.PI / 180f) + walk) * Mathf.PI * 0.15f + amount;
+		float num2 = age * 9f * (Mathf.PI / 180f);
 		float num3 = Mathf.Min(amount / 0.3f, 1f);
 		float num4 = Mathf.Lerp(a.wildSitOld, a.wildSitAmount, alpha);
 		if (a.wildDancing)
 		{
-			float f = age * 8f * (MathF.PI / 180f) + amount;
-			SourcePoseAngle("root", 2, Mathf.Cos(f) * 16f * (MathF.PI / 180f));
-			SourcePoseAngle("head", 1, Mathf.Cos(f) * 30f * (MathF.PI / 180f));
-			SourcePoseAngle("head", 2, Mathf.Cos(f) * 14f * (MathF.PI / 180f));
+			float f = age * 8f * (Mathf.PI / 180f) + amount;
+			SourcePoseAngle("root", 2, Mathf.Cos(f) * 16f * (Mathf.PI / 180f));
+			SourcePoseAngle("head", 1, Mathf.Cos(f) * 30f * (Mathf.PI / 180f));
+			SourcePoseAngle("head", 2, Mathf.Cos(f) * 14f * (Mathf.PI / 180f));
 		}
 		SourcePoseAngle("right_wing", 0, 0.43633232f * (1f - num3));
-		SourcePoseAngle("right_wing", 1, -MathF.PI / 4f + num);
+		SourcePoseAngle("right_wing", 1, -Mathf.PI / 4f + num);
 		SourcePoseAngle("left_wing", 0, 0.43633232f * (1f - num3));
-		SourcePoseAngle("left_wing", 1, MathF.PI / 4f - num);
-		SourcePoseAngle("body", 0, num3 * MathF.PI / 4f);
+		SourcePoseAngle("left_wing", 1, Mathf.PI / 4f - num);
+		SourcePoseAngle("body", 0, num3 * Mathf.PI / 4f);
 		SourcePoseOffset("root", Vector3.up * (Mathf.Cos(num2) * 0.25f * (1f - num3)));
-		float x = num4 * Mathf.Lerp(-MathF.PI / 3f, MathF.PI * -13f / 36f, num3);
-		float num5 = 0.43633232f - Mathf.Cos(num2 + 4.712389f) * MathF.PI * 0.075f * (1f - num3) * (1f - num4);
-		SourcePoseRotation("right_arm", new Vector3(x, MathF.PI * 4f / 45f * num4, num5));
-		SourcePoseRotation("left_arm", new Vector3(x, MathF.PI * -4f / 45f * num4, 0f - num5));
+		float x = num4 * Mathf.Lerp(-Mathf.PI / 3f, Mathf.PI * -13f / 36f, num3);
+		float num5 = 0.43633232f - Mathf.Cos(num2 + 4.712389f) * Mathf.PI * 0.075f * (1f - num3) * (1f - num4);
+		SourcePoseRotation("right_arm", new Vector3(x, Mathf.PI * 4f / 45f * num4, num5));
+		SourcePoseRotation("left_arm", new Vector3(x, Mathf.PI * -4f / 45f * num4, 0f - num5));
 	}
 
 	private void WildHeldItem(MinecraftEntityWorld.Actor a, float age)
@@ -4525,7 +4525,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 				}
 			}
 		}
-		SourcePoseRotation("head", new Vector3(pitch, 0f - yaw, 0f) * (MathF.PI / 180f));
+		SourcePoseRotation("head", new Vector3(pitch, 0f - yaw, 0f) * (Mathf.PI / 180f));
 		SourcePoseAngle("left_wing", 2, -0.0873f);
 		SourcePoseAngle("right_wing", 2, 0.0873f);
 		if (sourceBones.TryGetValue("tail", out var value))
@@ -4587,7 +4587,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 				wildBaseRenderer.sharedMaterial = MinecraftEntityModels.Material(text4);
 			}
 		}
-		SourcePoseAngle("head", 1, (0f - Mathf.LerpAngle(a.headYawOld, a.headYaw, num)) * (MathF.PI / 180f));
+		SourcePoseAngle("head", 1, (0f - Mathf.LerpAngle(a.headYawOld, a.headYaw, num)) * (Mathf.PI / 180f));
 		switch (text)
 		{
 		case "bee":
@@ -4693,7 +4693,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 		}
 		BeginSourcePose("creaking");
 		float num = Mathf.Clamp01(age - (float)(a.age - 1));
-		SourcePoseAngle("head", 1, (0f - Mathf.LerpAngle(a.headYawOld, a.headYaw, num)) * (MathF.PI / 180f));
+		SourcePoseAngle("head", 1, (0f - Mathf.LerpAngle(a.headYawOld, a.headYaw, num)) * (Mathf.PI / 180f));
 		if (a.CreakingCanMove)
 		{
 			ApplySourceAnimation("creaking/creaking_walk", (a.walk - a.walkSpeed * (1f - num)) * 0.05f, Mathf.Min(Mathf.Lerp(a.walkSpeedOld, a.walkSpeed, num), 1f));
@@ -4757,25 +4757,25 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 		float num3 = Mathf.Min(1f, Mathf.Lerp(a.walkSpeedOld, a.walkSpeed, num));
 		float num4 = ((a.WildlifeSwingTicks > 0) ? (1f - ((float)a.WildlifeSwingTicks - num) / 6f) : 0f);
 		bool flag = !a.IsBaby || a.WildlifeWeapon == null;
-		float num5 = MinecraftPhysics.Sin(num4 * MathF.PI);
-		float x = (flag ? (-MathF.PI / ((a.HasPlayerTarget || a.TargetEntity != null) ? 1.5f : 2.25f)) : 0f) + num5 * 1.2f - MinecraftPhysics.Sin((1f - (1f - num4) * (1f - num4)) * MathF.PI) * 0.4f;
+		float num5 = MinecraftPhysics.Sin(num4 * Mathf.PI);
+		float x = (flag ? (-Mathf.PI / ((a.HasPlayerTarget || a.TargetEntity != null) ? 1.5f : 2.25f)) : 0f) + num5 * 1.2f - MinecraftPhysics.Sin((1f - (1f - num4) * (1f - num4)) * Mathf.PI) * 0.4f;
 		float num6 = 0.1f - (flag ? num5 : (0f - num5)) * 0.6f;
-		SourcePoseAngle("head", 1, (0f - Mathf.LerpAngle(a.headYawOld, a.headYaw, num)) * (MathF.PI / 180f));
+		SourcePoseAngle("head", 1, (0f - Mathf.LerpAngle(a.headYawOld, a.headYaw, num)) * (Mathf.PI / 180f));
 		SourcePoseRotation("right_arm", new Vector3(x, 0f - num6, 0f));
 		SourcePoseRotation("left_arm", new Vector3(x, num6, 0f));
 		SourcePoseAngle("right_leg", 0, MinecraftPhysics.Cos(num2 * 0.6662f) * 1.4f * num3);
-		SourcePoseAngle("left_leg", 0, MinecraftPhysics.Cos(num2 * 0.6662f + MathF.PI) * 1.4f * num3);
+		SourcePoseAngle("left_leg", 0, MinecraftPhysics.Cos(num2 * 0.6662f + Mathf.PI) * 1.4f * num3);
 		if (a.DrownedThrowing)
 		{
-			SourcePoseRotation("right_arm", new Vector3(-MathF.PI, 0f, 0f));
+			SourcePoseRotation("right_arm", new Vector3(-Mathf.PI, 0f, 0f));
 		}
 		if (a.DrownedSwimming)
 		{
 			float num7 = MinecraftPhysics.Sin(age * 0.1f);
-			SourcePoseRotation("right_arm", new Vector3(MathF.PI * -4f / 5f + 0.35f * num7, 0f, -0.15f));
-			SourcePoseRotation("left_arm", new Vector3(MathF.PI * -4f / 5f - 0.35f * num7, 0f, 0.15f));
+			SourcePoseRotation("right_arm", new Vector3(Mathf.PI * -4f / 5f + 0.35f * num7, 0f, -0.15f));
+			SourcePoseRotation("left_arm", new Vector3(Mathf.PI * -4f / 5f - 0.35f * num7, 0f, 0.15f));
 			SourcePoseAngle("right_leg", 0, MinecraftPhysics.Cos(num2 * 0.6662f) * 1.4f * num3 + 0.55f * num7);
-			SourcePoseAngle("left_leg", 0, MinecraftPhysics.Cos(num2 * 0.6662f + MathF.PI) * 1.4f * num3 - 0.55f * num7);
+			SourcePoseAngle("left_leg", 0, MinecraftPhysics.Cos(num2 * 0.6662f + Mathf.PI) * 1.4f * num3 - 0.55f * num7);
 		}
 		CommitSourcePose();
 		if (overlay)
@@ -4805,9 +4805,9 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 		{
 			if (bone.name.StartsWith("segment") && int.TryParse(bone.name.Substring(7), out var result))
 			{
-				float num = age * 0.9f + (float)result * 0.15f * MathF.PI;
-				float num2 = MinecraftPhysics.Cos(num) * MathF.PI * 0.01f * (float)(1 + Mathf.Abs(result - 2));
-				float num3 = MinecraftPhysics.Sin(num) * MathF.PI * 0.1f * (float)Mathf.Abs(result - 2);
+				float num = age * 0.9f + (float)result * 0.15f * Mathf.PI;
+				float num2 = MinecraftPhysics.Cos(num) * Mathf.PI * 0.01f * (float)(1 + Mathf.Abs(result - 2));
+				float num3 = MinecraftPhysics.Sin(num) * Mathf.PI * 0.1f * (float)Mathf.Abs(result - 2);
 				bone.transform.localPosition = bone.position + Vector3.right * num3 / 16f;
 				bone.transform.localRotation = Quaternion.Euler(0f, (0f - num2) * 57.29578f, 0f);
 			}
@@ -4822,12 +4822,12 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 		}
 		BeginSourcePose("phantom");
 		float num = (float)(((double)a.health.GetInstanceID() * 3.0 + (double)age) * 7.448451 * Math.PI / 180.0 % (Math.PI * 2.0));
-		float num2 = MinecraftPhysics.Cos(num) * 16f * (MathF.PI / 180f);
+		float num2 = MinecraftPhysics.Cos(num) * 16f * (Mathf.PI / 180f);
 		SourcePoseAngle("left_wing_base", 2, num2);
 		SourcePoseAngle("left_wing_tip", 2, num2);
 		SourcePoseAngle("right_wing_base", 2, 0f - num2);
 		SourcePoseAngle("right_wing_tip", 2, 0f - num2);
-		float radians = (0f - (5f + MinecraftPhysics.Cos(num * 2f) * 5f)) * (MathF.PI / 180f);
+		float radians = (0f - (5f + MinecraftPhysics.Cos(num * 2f) * 5f)) * (Mathf.PI / 180f);
 		SourcePoseAngle("tail_base", 0, radians);
 		SourcePoseAngle("tail_tip", 0, radians);
 		CommitSourcePose();
@@ -4885,12 +4885,12 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 		base.transform.localPosition = Vector3.up * 0.5f * x - quaternion * (Vector3.up * 0.5f * x);
 		BeginSourcePose("shulker");
 		float num = Mathf.Lerp(a.ShulkerOpenOld, a.ShulkerOpen, Mathf.Clamp01(age - (float)(a.age - 1)));
-		float num2 = (0.5f + num) * MathF.PI;
+		float num2 = (0.5f + num) * Mathf.PI;
 		float num3 = MinecraftPhysics.Sin(num2);
-		float num4 = ((num2 > MathF.PI) ? (MinecraftPhysics.Sin(age * 0.1f) * 0.7f) : 0f);
+		float num4 = ((num2 > Mathf.PI) ? (MinecraftPhysics.Sin(age * 0.1f) * 0.7f) : 0f);
 		SourcePoseOffset("lid", Vector3.up * (16f + num3 * 8f + num4 - 24f));
-		SourcePoseAngle("lid", 1, (num > 0.3f) ? (Mathf.Pow(-1f + num3, 4f) * MathF.PI * 0.125f) : 0f);
-		SourcePoseAngle("head", 1, (0f - a.headYaw) * (MathF.PI / 180f));
+		SourcePoseAngle("lid", 1, (num > 0.3f) ? (Mathf.Pow(-1f + num3, 4f) * Mathf.PI * 0.125f) : 0f);
+		SourcePoseAngle("head", 1, (0f - a.headYaw) * (Mathf.PI / 180f));
 		CommitSourcePose();
 		if (renderedShulkerColor != a.ShulkerColor)
 		{
@@ -4912,7 +4912,7 @@ public sealed class MinecraftEntityPose : MonoBehaviour
 			float num2 = (a.walk - a.walkSpeed * (1f - num)) * (float)((!a.IsBaby) ? 1 : 3);
 			float num3 = Mathf.Lerp(a.walkSpeedOld, a.walkSpeed, num);
 			BeginSourcePose(a.IsBaby ? "sniffer_baby" : "sniffer");
-			SourcePoseAngle("head", 1, (0f - Mathf.LerpAngle(a.headYawOld, a.headYaw, num)) * (MathF.PI / 180f));
+			SourcePoseAngle("head", 1, (0f - Mathf.LerpAngle(a.headYawOld, a.headYaw, num)) * (Mathf.PI / 180f));
 			ApplySourceAnimation("sniffer/" + ((a.snifferState == "searching") ? "sniffer_sniff_search" : "sniffer_walk"), num2 * 0.05f * 9f, Mathf.Min(num3 * 100f, 1f));
 			string text = ((a.snifferState == "digging") ? "sniffer_dig" : ((a.snifferState == "sniffing") ? "sniffer_longsniff" : ((a.snifferState == "rising") ? "sniffer_stand_up" : ((a.snifferState == "feeling_happy") ? "sniffer_happy" : ((a.snifferState == "scenting") ? "sniffer_sniffsniff" : null)))));
 			if (text != null)

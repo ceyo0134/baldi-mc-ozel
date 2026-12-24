@@ -1,0 +1,48 @@
+Shader "Minecraft/DragonDissolve"
+{
+	Properties
+	{
+		_MainTex ("Texture", 2D) = "white" {}
+		_DissolveMask ("Death mask", 2D) = "white" {}
+		_Remaining ("Remaining body", Range(0,1)) = 1
+	}
+	SubShader
+	{
+		Tags { "Queue"="AlphaTest" "RenderType"="TransparentCutout" "IgnoreProjector"="True" }
+		Cull Off
+		Pass
+		{
+			CGPROGRAM
+			#pragma vertex vert
+			#pragma fragment frag
+			#include "UnityCG.cginc"
+	sampler2D _MainTex;
+	sampler2D _DissolveMask;
+	float _Remaining;
+
+			struct appdata { float4 vertex : POSITION; float2 uv : TEXCOORD0; float3 normal : NORMAL; fixed4 color : COLOR; };
+			struct v2f { float4 pos : SV_POSITION; float2 uv : TEXCOORD0; fixed4 color : COLOR; };
+	// Yaratiklar icin iki yonlu yumusak isik
+	float light(float3 n)
+	{
+		n = normalize(n);
+		return min(1.0, 0.4 + 0.6 * (max(0.0, dot(n, normalize(float3(0.2, 1.0, -0.7)))) + max(0.0, dot(n, normalize(float3(-0.2, 1.0, 0.7))))));
+	}
+
+			v2f vert(appdata v)
+			{
+				v2f o;
+				o.pos = UnityObjectToClipPos(v.vertex);
+				o.uv = v.uv;
+				o.color = fixed4(light(UnityObjectToWorldNormal(v.normal)).xxx, 1);
+				
+				return o;
+			}
+			fixed4 frag(v2f i) : SV_Target
+			{
+				fixed4 c = tex2D(_MainTex, i.uv); clip(c.a - 0.1); clip(_Remaining - tex2D(_DissolveMask, i.uv).a); return fixed4(c.rgb * i.color.rgb, 1);
+			}
+			ENDCG
+		}
+	}
+}

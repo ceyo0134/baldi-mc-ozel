@@ -32,9 +32,9 @@ public class BullyScript : MonoBehaviour
 	}
 	private void FixedUpdate()
 	{
-		Vector3 direction = player.position - transform.position;
+		Vector3 direction = MinecraftNativeNpcClone.PlayerSightDirection(player, transform.position + new Vector3(0f, 4f, 0f), player.position - transform.position);
 		RaycastHit raycastHit;
-		if (Physics.Raycast(transform.position + new Vector3(0f, 4f, 0f), direction, out raycastHit, float.PositiveInfinity, 769, QueryTriggerInteraction.Ignore) & raycastHit.transform.tag == "Player" & (transform.position - player.position).magnitude <= 30f & active)
+		if (Physics.Raycast(transform.position + new Vector3(0f, 4f, 0f), direction, out raycastHit, float.PositiveInfinity, 769, QueryTriggerInteraction.Ignore) && raycastHit.transform.CompareTag("Player") & (transform.position - player.position).magnitude <= 30f & active)
 		{
 			if (!spoken) // If the bully hasn't already spoken
 			{
@@ -58,6 +58,32 @@ public class BullyScript : MonoBehaviour
 	}
 	private void OnTriggerEnter(Collider other)
 	{
+		MinecraftIntegrationManager mc = MinecraftIntegrationManager.Instance;
+		if (mc != null && mc.isMinecraftMode && other.CompareTag("Player"))
+		{
+			if (mc.isCreative || mc.isSpectator)
+			{
+				return;
+			}
+			MinecraftInventory inv = mc.GetComponent<MinecraftInventory>();
+			System.Collections.Generic.List<int> full = new System.Collections.Generic.List<int>();
+			for (int i = 0; i < 36; i++)
+			{
+				if (!inv.GetSlot(i).IsEmpty)
+				{
+					full.Add(i);
+				}
+			}
+			if (full.Count == 0)
+			{
+				audioDevice.PlayOneShot(aud_Denied);
+				return;
+			}
+			inv.Remove(full[Random.Range(0, full.Count)], 1);
+			audioDevice.PlayOneShot(aud_Thanks[Random.Range(0, aud_Thanks.Length)]);
+			Reset();
+			return;
+		}
 		if (other.transform.tag == "Player") // If touching the player
 		{
 			if (gc.item[0] == 0 & gc.item[1] == 0 & gc.item[2] == 0 & gc.item[3] == 0 & gc.item[4] == 0) // If the player has no items

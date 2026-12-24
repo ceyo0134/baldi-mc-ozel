@@ -614,7 +614,7 @@ public sealed class MinecraftBoats : MonoBehaviour
 		float[] array = new float[4] { 0f, 90f, -90f, 180f };
 		foreach (float num3 in array)
 		{
-			float num4 = (num2 + num3) * (MathF.PI / 180f);
+			float num4 = (num2 + num3) * (Mathf.PI / 180f);
 			double num5 = (1.375 * Math.Sqrt(2.0) + num) / 2.0 + 0.01;
 			DVec dVec = boat.position + new DVec(Math.Sin(num4) * num5, 1.5625, Math.Cos(num4) * num5);
 			DBox box = new DBox(dVec + new DVec((0.0 - num) / 2.0, 0.0, (0.0 - num) / 2.0), dVec + new DVec(num / 2.0, y, num / 2.0));
@@ -636,7 +636,7 @@ public sealed class MinecraftBoats : MonoBehaviour
 		{
 			num += 0.2f;
 		}
-		double num2 = yaw * (MathF.PI / 180f);
+		double num2 = yaw * (Mathf.PI / 180f);
 		return new DVec(Math.Sin(num2) * (double)num, raft ? 0.5000000037252903 : 0.1875, Math.Cos(num2) * (double)num);
 	}
 
@@ -668,7 +668,7 @@ public sealed class MinecraftBoats : MonoBehaviour
 				DVec p = boat.position + SeatOffset(boat.IsRaft, num, boat.passengers.Count, Animal(passenger.npc), boat.yaw);
 				if (boat.HasChest)
 				{
-					double num2 = boat.yaw * (MathF.PI / 180f);
+					double num2 = boat.yaw * (Mathf.PI / 180f);
 					p += new DVec(Math.Sin(num2) * 0.15, 0.0, Math.Cos(num2) * 0.15);
 				}
 				if (passenger.player)
@@ -876,7 +876,7 @@ public sealed class MinecraftBoats : MonoBehaviour
 		{
 			num -= 0.005f;
 		}
-		float num2 = boat.yaw * (MathF.PI / 180f);
+		float num2 = boat.yaw * (Mathf.PI / 180f);
 		boat.velocity.x += MinecraftPhysics.Sin(num2) * num;
 		boat.velocity.z += MinecraftPhysics.Cos(num2) * num;
 		boat.paddlingLeft = (input.right && !input.left) || input.forward;
@@ -1111,7 +1111,7 @@ public sealed class MinecraftBoats : MonoBehaviour
 			phase = 0f;
 			return;
 		}
-		if (phase % (MathF.PI * 2f) <= MathF.PI / 4f && (phase + MathF.PI / 8f) % (MathF.PI * 2f) >= MathF.PI / 4f)
+		if (phase % (Mathf.PI * 2f) <= Mathf.PI / 4f && (phase + Mathf.PI / 8f) % (Mathf.PI * 2f) >= Mathf.PI / 4f)
 		{
 			string text = ((boat.status == Status.OnLand) ? "entity.boat.paddle_land" : ((boat.status == Status.InAir) ? null : "entity.boat.paddle_water"));
 			if (text != null)
@@ -1119,7 +1119,7 @@ public sealed class MinecraftBoats : MonoBehaviour
 				MinecraftAudio.PlayAt(text, motor.ToWorld(boat.position), 1f, 0.8f + UnityEngine.Random.value * 0.4f);
 			}
 		}
-		phase += MathF.PI / 8f;
+		phase += Mathf.PI / 8f;
 	}
 
 	private void PickUpPassengers(Boat boat)
@@ -1174,7 +1174,7 @@ public sealed class MinecraftBoats : MonoBehaviour
 		float num = Mathf.LerpAngle(boat.previousYaw, boat.yaw, alpha);
 		float num2 = Mathf.Max(0f, (float)boat.hurtTicks - (1f - alpha));
 		boat.model.transform.localRotation = Quaternion.Euler(0f, num - 90f, 0f) * Quaternion.AngleAxis(Mathf.Sin(num2) * num2 * Mathf.Max(0f, boat.damage - (1f - alpha)) / 10f * (float)boat.hurtDirection, Vector3.right);
-		boat.model.Row(boat.paddlingLeft ? (boat.leftPaddle - (1f - alpha) * MathF.PI / 8f) : 0f, boat.paddlingRight ? (boat.rightPaddle - (1f - alpha) * MathF.PI / 8f) : 0f);
+		boat.model.Row(boat.paddlingLeft ? (boat.leftPaddle - (1f - alpha) * Mathf.PI / 8f) : 0f, boat.paddlingRight ? (boat.rightPaddle - (1f - alpha) * Mathf.PI / 8f) : 0f);
 	}
 
 	private Boat RayBoat(Ray ray, float range)

@@ -111,9 +111,9 @@ public sealed class MinecraftBoatModels : MonoBehaviour
 	{
 		if (!(paddle == null))
 		{
-			float x = Mathf.Lerp(-MathF.PI / 3f, -MathF.PI / 12f, (MinecraftPhysics.Sin(0f - time) + 1f) / 2f);
-			float num = Mathf.Lerp(-MathF.PI / 4f, MathF.PI / 4f, (MinecraftPhysics.Sin(0f - time + 1f) + 1f) / 2f);
-			paddle.localRotation = Rotation(x, right ? (MathF.PI - num) : num, MathF.PI / 16f);
+			float x = Mathf.Lerp(-Mathf.PI / 3f, -Mathf.PI / 12f, (MinecraftPhysics.Sin(0f - time) + 1f) / 2f);
+			float num = Mathf.Lerp(-Mathf.PI / 4f, Mathf.PI / 4f, (MinecraftPhysics.Sin(0f - time + 1f) + 1f) / 2f);
+			paddle.localRotation = Rotation(x, right ? (Mathf.PI - num) : num, Mathf.PI / 16f);
 		}
 	}
 }

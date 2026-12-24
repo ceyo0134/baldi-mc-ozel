@@ -68,7 +68,7 @@ public sealed class MinecraftElderGuardianApparition : MonoBehaviour
 			appearance.localRotation = quaternion;
 			appearance.localScale = Vector3.one * num3;
 			appearance.localPosition = quaternion * new Vector3(0f, 0.56f, -3.5f) * (num3 * motor.unitsPerBlock);
-			material.color = new Color(1f, 1f, 1f, 0.05f + 0.5f * Mathf.Sin(num2 * MathF.PI));
+			material.color = new Color(1f, 1f, 1f, 0.05f + 0.5f * Mathf.Sin(num2 * Mathf.PI));
 		}
 	}
 

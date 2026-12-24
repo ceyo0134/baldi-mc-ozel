@@ -11,6 +11,10 @@ public class PrincipalScript : MonoBehaviour
 	}
 	private void Update()
 	{
+		if (MinecraftDisciplineUnavailable())
+		{
+			return;
+		}
 		if (seesRuleBreak)
 		{
 			timeSeenRuleBreak += 1f * Time.deltaTime;
@@ -34,10 +38,18 @@ public class PrincipalScript : MonoBehaviour
 	}
 	private void FixedUpdate()
 	{
+		if (MinecraftDisciplineUnavailable())
+		{
+			return;
+		}
 		if (!angry) // If the principal isn't angry
 		{
 			aim = player.position - transform.position; // If he sees the player and the player has guilt
-			if (Physics.Raycast(transform.position, aim, out hit, float.PositiveInfinity, 769, QueryTriggerInteraction.Ignore) & hit.transform.tag == "Player" & playerScript.guilt > 0f & !inOffice & !angry)
+			if (MinecraftActive && MinecraftPlayer.minecraftController.Simulation != null)
+			{
+				aim += Vector3.up * (float)MinecraftPlayer.minecraftController.Simulation.Height * MinecraftPlayer.minecraftController.unitsPerBlock * 0.5f;
+			}
+			if (Physics.Raycast(transform.position, aim, out hit, float.PositiveInfinity, 769, QueryTriggerInteraction.Ignore) && hit.transform.CompareTag("Player") & playerScript.guilt > 0f & !inOffice & !angry)
 			{
 				seesRuleBreak = true;
 			}
@@ -112,20 +124,42 @@ public class PrincipalScript : MonoBehaviour
 		{
 			audioQueue.QueueAudio(audNoEscaping);
 		}
+		else if (playerScript.guiltType == "bullying" && MinecraftActive)
+		{
+			audioQueue.QueueAudio(audNoBullying);
+			playerScript.GetComponent<MinecraftSchoolDiscipline>()?.RecordWarning(this);
+		}
 	}
 	private void OnTriggerStay(Collider other)
 	{
+		if (MinecraftDisciplineUnavailable())
+		{
+			return;
+		}
 		if (other.name == "Office Trigger")
 		{
 			inOffice = true;
 		}
-		if (other.tag == "Player" & angry)
+		if (other.tag == "Player" & angry & !(MinecraftActive && (MinecraftPlayer.isCreative || MinecraftPlayer.isSpectator)))
 		{
 			inOffice = true;
 			playerScript.principalBugFixer = 0;
 			agent.Warp(principalDetentionPoint.position); //Teleport the principal to Principal_DetentionPoint
 			agent.isStopped = true; //Stop the principal from moving
-			other.transform.position = new Vector3(playerDetentionPoint.position.x, 4f, playerDetentionPoint.position.z); // Teleport the player to Player_DetentionPoint
+			if (MinecraftActive)
+			{
+				MinecraftPlayer.minecraftController.Teleport(new Vector3(playerDetentionPoint.position.x, 0f, playerDetentionPoint.position.z));
+				playerScript.DeactivateJumpRope();
+				MinecraftPlayer.minecraftCamera.GetComponent<MinecraftCamera>()?.SnapToTarget();
+				if (playerScript.guiltType == "bullying")
+				{
+					playerScript.GetComponent<MinecraftSchoolDiscipline>()?.RecordDetention(this);
+				}
+			}
+			else
+			{
+				other.transform.position = new Vector3(playerDetentionPoint.position.x, 4f, playerDetentionPoint.position.z); // Teleport the player to Player_DetentionPoint
+			}
 			audioQueue.QueueAudio(aud_Delay);
 			audioQueue.QueueAudio(audTimes[detentions]); //Play the detention time sound
 			audioQueue.QueueAudio(audDetention);
@@ -198,4 +232,29 @@ public class PrincipalScript : MonoBehaviour
 	private RaycastHit hit;
 	private Vector3 aim;
 	public CharacterController cc;
+	private MinecraftIntegrationManager MinecraftPlayer
+	{
+		get
+		{
+			return playerScript != null ? playerScript.GetComponent<MinecraftIntegrationManager>() : null;
+		}
+	}
+	private bool MinecraftActive
+	{
+		get
+		{
+			return MinecraftPlayer != null && MinecraftPlayer.isMinecraftMode;
+		}
+	}
+	private bool MinecraftDisciplineUnavailable()
+	{
+		if (!MinecraftActive || (MinecraftPlayer.GameController != null && MinecraftPlayer.GameController.spoopMode))
+		{
+			return false;
+		}
+		seesRuleBreak = false;
+		timeSeenRuleBreak = 0f;
+		angry = false;
+		return true;
+	}
 }

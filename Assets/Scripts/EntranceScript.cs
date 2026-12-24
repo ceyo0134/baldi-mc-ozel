@@ -9,10 +9,12 @@ public class EntranceScript : MonoBehaviour
 		{
 			wall.material = map;
 		}
+		MinecraftIntegrationManager.Instance?.minecraftController?.RefreshWorld(transform);
 	}
 	public void Raise()
 	{
 		transform.position = transform.position + new Vector3(0f, 10f, 0f);
+		MinecraftIntegrationManager.Instance?.minecraftController?.RefreshWorld(transform);
 	}
 	public GameControllerScript gc;
 	public Material map;

@@ -126,7 +126,7 @@ public sealed class MinecraftDroppedItem : MonoBehaviour
 		minecraftDroppedItem.world = owner.GetComponent<MinecraftBlockWorld>();
 		minecraftDroppedItem.fluids = owner.GetComponent<MinecraftFluids>();
 		minecraftDroppedItem.stack = item.Clone();
-		minecraftDroppedItem.bobOffset = UnityEngine.Random.value * MathF.PI * 2f;
+		minecraftDroppedItem.bobOffset = UnityEngine.Random.value * Mathf.PI * 2f;
 		minecraftDroppedItem.visuals = new MinecraftDroppedItemVisuals(gameObject.transform, minecraftDroppedItem.stack, minecraftDroppedItem.motor.unitsPerBlock);
 		return minecraftDroppedItem;
 	}
@@ -143,7 +143,7 @@ public sealed class MinecraftDroppedItem : MonoBehaviour
 		minecraftDroppedItem.position = ((minecraftPlayerController.Simulation != null) ? minecraftPlayerController.Simulation.position : minecraftPlayerController.ToBlocks(minecraftPlayerController.transform.position));
 		minecraftDroppedItem.position.y += minecraftPlayerController.EyeHeight - 0.3f;
 		Vector3 direction = minecraftIntegrationManager.minecraftCamera.GetComponent<MinecraftCamera>().InteractionRay().direction;
-		float num = UnityEngine.Random.value * MathF.PI * 2f;
+		float num = UnityEngine.Random.value * Mathf.PI * 2f;
 		float num2 = 0.02f * UnityEngine.Random.value;
 		minecraftDroppedItem.velocity = new DVec((double)(direction.x * 0.3f) + Math.Cos(num) * (double)num2, direction.y * 0.3f + 0.1f + (UnityEngine.Random.value - UnityEngine.Random.value) * 0.1f, (double)(direction.z * 0.3f) + Math.Sin(num) * (double)num2);
 		minecraftDroppedItem.Snap();

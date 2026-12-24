@@ -209,7 +209,7 @@ public static class MinecraftBanner
 
 	public static float ClothAngle(float phase)
 	{
-		return (-0.0125f + 0.01f * Mathf.Cos(MathF.PI * 2f * phase)) * 180f;
+		return (-0.0125f + 0.01f * Mathf.Cos(Mathf.PI * 2f * phase)) * 180f;
 	}
 
 	public static Texture ClothTexture(MinecraftItemStack item)

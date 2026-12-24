@@ -70,8 +70,8 @@ public sealed class MinecraftCrystalBeam : IDisposable
 		float num = (0f - age) * 0.01f;
 		for (int i = 0; i < 8; i++)
 		{
-			float f = (float)i * MathF.PI / 4f;
-			float f2 = (float)(i + 1) * MathF.PI / 4f;
+			float f = (float)i * Mathf.PI / 4f;
+			float f2 = (float)(i + 1) * Mathf.PI / 4f;
 			Vector3 vector = new Vector3(Mathf.Sin(f), Mathf.Cos(f), 0f) * 0.75f * unit;
 			Vector3 vector2 = new Vector3(Mathf.Sin(f2), Mathf.Cos(f2), 0f) * 0.75f * unit;
 			int num2 = i * 4;

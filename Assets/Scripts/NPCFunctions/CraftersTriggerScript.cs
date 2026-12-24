@@ -7,6 +7,7 @@ public class CraftersTriggerScript : MonoBehaviour
 		if (other.tag == "Player")
 		{
 			crafters.GiveLocation(goTarget.position, false);
+			MinecraftNativeNpcClone.ForwardCrafters(goTarget.position, false);
 		}
 	}
 	private void OnTriggerExit(Collider other)
@@ -14,6 +15,7 @@ public class CraftersTriggerScript : MonoBehaviour
 		if (other.tag == "Player")
 		{
 			crafters.GiveLocation(fleeTarget.position, true);
+			MinecraftNativeNpcClone.ForwardCrafters(fleeTarget.position, true);
 		}
 	}
 	public Transform goTarget;

@@ -192,7 +192,7 @@ public sealed class MinecraftFireworkBurst : MonoBehaviour
 
 	private static float Gaussian()
 	{
-		return Mathf.Sqrt(-2f * Mathf.Log(Mathf.Max(1E-07f, UnityEngine.Random.value))) * Mathf.Cos(MathF.PI * 2f * UnityEngine.Random.value);
+		return Mathf.Sqrt(-2f * Mathf.Log(Mathf.Max(1E-07f, UnityEngine.Random.value))) * Mathf.Cos(Mathf.PI * 2f * UnityEngine.Random.value);
 	}
 
 	private void Particle(Explosion e, Vector3 velocity)
@@ -210,11 +210,11 @@ public sealed class MinecraftFireworkBurst : MonoBehaviour
 		{
 			Vector2[] array = ((e.shape == "star") ? star : creeper);
 			Particle(e, new Vector3(array[0].x, array[0].y, 0f) * 0.5f);
-			float num = UnityEngine.Random.value * MathF.PI;
+			float num = UnityEngine.Random.value * Mathf.PI;
 			float num2 = ((e.shape == "creeper") ? 0.034f : 0.34f);
 			for (int i = 0; i < 3; i++)
 			{
-				float f = num + (float)i * MathF.PI * num2;
+				float f = num + (float)i * Mathf.PI * num2;
 				for (int j = 1; j < array.Length; j++)
 				{
 					for (int k = 1; k <= 4; k++)

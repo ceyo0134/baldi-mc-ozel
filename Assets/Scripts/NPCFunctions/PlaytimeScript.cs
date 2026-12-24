@@ -29,9 +29,9 @@ public class PlaytimeScript : MonoBehaviour
 	{
 		if (!ps.jumpRope)
 		{
-			Vector3 direction = player.position - transform.position;
+			Vector3 direction = MinecraftNativeNpcClone.PlayerSightDirection(player, transform.position, player.position - transform.position);
 			RaycastHit raycastHit;
-			if (Physics.Raycast(transform.position, direction, out raycastHit, float.PositiveInfinity, 769, QueryTriggerInteraction.Ignore) & raycastHit.transform.tag == "Player" & (transform.position - player.position).magnitude <= 80f & playCool <= 0f)
+			if (Physics.Raycast(transform.position, direction, out raycastHit, float.PositiveInfinity, 769, QueryTriggerInteraction.Ignore) && raycastHit.transform.CompareTag("Player") & (transform.position - player.position).magnitude <= 80f & playCool <= 0f)
 			{
 				playerSeen = true; //If playtime sees the player, she chases after them
 				TargetPlayer();
