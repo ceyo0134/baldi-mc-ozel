@@ -1,0 +1,285 @@
+{
+  "patterns": [
+    {
+      "id": "minecraft:base",
+      "asset": "base",
+      "translation": "block.minecraft.banner.base"
+    },
+    {
+      "id": "minecraft:border",
+      "asset": "border",
+      "translation": "block.minecraft.banner.border"
+    },
+    {
+      "id": "minecraft:bricks",
+      "asset": "bricks",
+      "translation": "block.minecraft.banner.bricks"
+    },
+    {
+      "id": "minecraft:circle",
+      "asset": "circle",
+      "translation": "block.minecraft.banner.circle"
+    },
+    {
+      "id": "minecraft:creeper",
+      "asset": "creeper",
+      "translation": "block.minecraft.banner.creeper"
+    },
+    {
+      "id": "minecraft:cross",
+      "asset": "cross",
+      "translation": "block.minecraft.banner.cross"
+    },
+    {
+      "id": "minecraft:curly_border",
+      "asset": "curly_border",
+      "translation": "block.minecraft.banner.curly_border"
+    },
+    {
+      "id": "minecraft:diagonal_left",
+      "asset": "diagonal_left",
+      "translation": "block.minecraft.banner.diagonal_left"
+    },
+    {
+      "id": "minecraft:diagonal_right",
+      "asset": "diagonal_right",
+      "translation": "block.minecraft.banner.diagonal_right"
+    },
+    {
+      "id": "minecraft:diagonal_up_left",
+      "asset": "diagonal_up_left",
+      "translation": "block.minecraft.banner.diagonal_up_left"
+    },
+    {
+      "id": "minecraft:diagonal_up_right",
+      "asset": "diagonal_up_right",
+      "translation": "block.minecraft.banner.diagonal_up_right"
+    },
+    {
+      "id": "minecraft:flow",
+      "asset": "flow",
+      "translation": "block.minecraft.banner.flow"
+    },
+    {
+      "id": "minecraft:flower",
+      "asset": "flower",
+      "translation": "block.minecraft.banner.flower"
+    },
+    {
+      "id": "minecraft:globe",
+      "asset": "globe",
+      "translation": "block.minecraft.banner.globe"
+    },
+    {
+      "id": "minecraft:gradient",
+      "asset": "gradient",
+      "translation": "block.minecraft.banner.gradient"
+    },
+    {
+      "id": "minecraft:gradient_up",
+      "asset": "gradient_up",
+      "translation": "block.minecraft.banner.gradient_up"
+    },
+    {
+      "id": "minecraft:guster",
+      "asset": "guster",
+      "translation": "block.minecraft.banner.guster"
+    },
+    {
+      "id": "minecraft:half_horizontal",
+      "asset": "half_horizontal",
+      "translation": "block.minecraft.banner.half_horizontal"
+    },
+    {
+      "id": "minecraft:half_horizontal_bottom",
+      "asset": "half_horizontal_bottom",
+      "translation": "block.minecraft.banner.half_horizontal_bottom"
+    },
+    {
+      "id": "minecraft:half_vertical",
+      "asset": "half_vertical",
+      "translation": "block.minecraft.banner.half_vertical"
+    },
+    {
+      "id": "minecraft:half_vertical_right",
+      "asset": "half_vertical_right",
+      "translation": "block.minecraft.banner.half_vertical_right"
+    },
+    {
+      "id": "minecraft:mojang",
+      "asset": "mojang",
+      "translation": "block.minecraft.banner.mojang"
+    },
+    {
+      "id": "minecraft:piglin",
+      "asset": "piglin",
+      "translation": "block.minecraft.banner.piglin"
+    },
+    {
+      "id": "minecraft:rhombus",
+      "asset": "rhombus",
+      "translation": "block.minecraft.banner.rhombus"
+    },
+    {
+      "id": "minecraft:skull",
+      "asset": "skull",
+      "translation": "block.minecraft.banner.skull"
+    },
+    {
+      "id": "minecraft:small_stripes",
+      "asset": "small_stripes",
+      "translation": "block.minecraft.banner.small_stripes"
+    },
+    {
+      "id": "minecraft:square_bottom_left",
+      "asset": "square_bottom_left",
+      "translation": "block.minecraft.banner.square_bottom_left"
+    },
+    {
+      "id": "minecraft:square_bottom_right",
+      "asset": "square_bottom_right",
+      "translation": "block.minecraft.banner.square_bottom_right"
+    },
+    {
+      "id": "minecraft:square_top_left",
+      "asset": "square_top_left",
+      "translation": "block.minecraft.banner.square_top_left"
+    },
+    {
+      "id": "minecraft:square_top_right",
+      "asset": "square_top_right",
+      "translation": "block.minecraft.banner.square_top_right"
+    },
+    {
+      "id": "minecraft:straight_cross",
+      "asset": "straight_cross",
+      "translation": "block.minecraft.banner.straight_cross"
+    },
+    {
+      "id": "minecraft:stripe_bottom",
+      "asset": "stripe_bottom",
+      "translation": "block.minecraft.banner.stripe_bottom"
+    },
+    {
+      "id": "minecraft:stripe_center",
+      "asset": "stripe_center",
+      "translation": "block.minecraft.banner.stripe_center"
+    },
+    {
+      "id": "minecraft:stripe_downleft",
+      "asset": "stripe_downleft",
+      "translation": "block.minecraft.banner.stripe_downleft"
+    },
+    {
+      "id": "minecraft:stripe_downright",
+      "asset": "stripe_downright",
+      "translation": "block.minecraft.banner.stripe_downright"
+    },
+    {
+      "id": "minecraft:stripe_left",
+      "asset": "stripe_left",
+      "translation": "block.minecraft.banner.stripe_left"
+    },
+    {
+      "id": "minecraft:stripe_middle",
+      "asset": "stripe_middle",
+      "translation": "block.minecraft.banner.stripe_middle"
+    },
+    {
+      "id": "minecraft:stripe_right",
+      "asset": "stripe_right",
+      "translation": "block.minecraft.banner.stripe_right"
+    },
+    {
+      "id": "minecraft:stripe_top",
+      "asset": "stripe_top",
+      "translation": "block.minecraft.banner.stripe_top"
+    },
+    {
+      "id": "minecraft:triangle_bottom",
+      "asset": "triangle_bottom",
+      "translation": "block.minecraft.banner.triangle_bottom"
+    },
+    {
+      "id": "minecraft:triangle_top",
+      "asset": "triangle_top",
+      "translation": "block.minecraft.banner.triangle_top"
+    },
+    {
+      "id": "minecraft:triangles_bottom",
+      "asset": "triangles_bottom",
+      "translation": "block.minecraft.banner.triangles_bottom"
+    },
+    {
+      "id": "minecraft:triangles_top",
+      "asset": "triangles_top",
+      "translation": "block.minecraft.banner.triangles_top"
+    }
+  ],
+  "colors": [
+    {
+      "id": "white",
+      "rgb": 16383998
+    },
+    {
+      "id": "orange",
+      "rgb": 16351261
+    },
+    {
+      "id": "magenta",
+      "rgb": 13061821
+    },
+    {
+      "id": "light_blue",
+      "rgb": 3847130
+    },
+    {
+      "id": "yellow",
+      "rgb": 16701501
+    },
+    {
+      "id": "lime",
+      "rgb": 8439583
+    },
+    {
+      "id": "pink",
+      "rgb": 15961002
+    },
+    {
+      "id": "gray",
+      "rgb": 4673362
+    },
+    {
+      "id": "light_gray",
+      "rgb": 10329495
+    },
+    {
+      "id": "cyan",
+      "rgb": 1481884
+    },
+    {
+      "id": "purple",
+      "rgb": 8991416
+    },
+    {
+      "id": "blue",
+      "rgb": 3949738
+    },
+    {
+      "id": "brown",
+      "rgb": 8606770
+    },
+    {
+      "id": "green",
+      "rgb": 6192150
+    },
+    {
+      "id": "red",
+      "rgb": 11546150
+    },
+    {
+      "id": "black",
+      "rgb": 1908001
+    }
+  ]
+}

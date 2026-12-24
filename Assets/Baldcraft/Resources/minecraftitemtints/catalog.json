@@ -1,0 +1,501 @@
+{
+  "models": [
+    {
+      "id": "item/potion",
+      "layers": [
+        {
+          "texture": "item_potion_overlay",
+          "tint": "potion",
+          "color": -13083194
+        },
+        {
+          "texture": "item_potion",
+          "tint": "constant",
+          "color": -1
+        }
+      ]
+    },
+    {
+      "id": "item/splash_potion",
+      "layers": [
+        {
+          "texture": "item_potion_overlay",
+          "tint": "potion",
+          "color": -13083194
+        },
+        {
+          "texture": "item_splash_potion",
+          "tint": "constant",
+          "color": -1
+        }
+      ]
+    },
+    {
+      "id": "item/lingering_potion",
+      "layers": [
+        {
+          "texture": "item_potion_overlay",
+          "tint": "potion",
+          "color": -13083194
+        },
+        {
+          "texture": "item_lingering_potion",
+          "tint": "constant",
+          "color": -1
+        }
+      ]
+    },
+    {
+      "id": "item/tipped_arrow",
+      "layers": [
+        {
+          "texture": "item_tipped_arrow_head",
+          "tint": "potion",
+          "color": -13083194
+        },
+        {
+          "texture": "item_tipped_arrow_base",
+          "tint": "constant",
+          "color": -1
+        }
+      ]
+    },
+    {
+      "id": "item/leather_helmet",
+      "layers": [
+        {
+          "texture": "item_leather_helmet",
+          "tint": "dye",
+          "color": -6265536
+        },
+        {
+          "texture": "item_leather_helmet_overlay",
+          "tint": "constant",
+          "color": -1
+        }
+      ]
+    },
+    {
+      "id": "item/leather_chestplate",
+      "layers": [
+        {
+          "texture": "item_leather_chestplate",
+          "tint": "dye",
+          "color": -6265536
+        },
+        {
+          "texture": "item_leather_chestplate_overlay",
+          "tint": "constant",
+          "color": -1
+        }
+      ]
+    },
+    {
+      "id": "item/leather_leggings",
+      "layers": [
+        {
+          "texture": "item_leather_leggings",
+          "tint": "dye",
+          "color": -6265536
+        },
+        {
+          "texture": "item_leather_leggings_overlay",
+          "tint": "constant",
+          "color": -1
+        }
+      ]
+    },
+    {
+      "id": "item/leather_boots",
+      "layers": [
+        {
+          "texture": "item_leather_boots",
+          "tint": "dye",
+          "color": -6265536
+        },
+        {
+          "texture": "item_leather_boots_overlay",
+          "tint": "constant",
+          "color": -1
+        }
+      ]
+    },
+    {
+      "id": "item/leather_horse_armor",
+      "layers": [
+        {
+          "texture": "item_leather_horse_armor",
+          "tint": "dye",
+          "color": -6265536
+        },
+        {
+          "texture": "item_leather_horse_armor_overlay",
+          "tint": "constant",
+          "color": -1
+        }
+      ]
+    },
+    {
+      "id": "item/wolf_armor",
+      "layers": [
+        {
+          "texture": "item_wolf_armor",
+          "tint": "constant",
+          "color": -1
+        }
+      ]
+    },
+    {
+      "id": "item/wolf_armor_dyed",
+      "layers": [
+        {
+          "texture": "item_wolf_armor",
+          "tint": "constant",
+          "color": -1
+        },
+        {
+          "texture": "item_wolf_armor_overlay",
+          "tint": "dye",
+          "color": 0
+        }
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "minecraft:speed",
+      "color": 3402751
+    },
+    {
+      "id": "minecraft:slowness",
+      "color": 9154528
+    },
+    {
+      "id": "minecraft:haste",
+      "color": 14270531
+    },
+    {
+      "id": "minecraft:mining_fatigue",
+      "color": 4866583
+    },
+    {
+      "id": "minecraft:strength",
+      "color": 16762624
+    },
+    {
+      "id": "minecraft:instant_health",
+      "color": 16262179
+    },
+    {
+      "id": "minecraft:instant_damage",
+      "color": 11101546
+    },
+    {
+      "id": "minecraft:jump_boost",
+      "color": 16646020
+    },
+    {
+      "id": "minecraft:nausea",
+      "color": 5578058
+    },
+    {
+      "id": "minecraft:regeneration",
+      "color": 13458603
+    },
+    {
+      "id": "minecraft:resistance",
+      "color": 9520880
+    },
+    {
+      "id": "minecraft:fire_resistance",
+      "color": 16750848
+    },
+    {
+      "id": "minecraft:water_breathing",
+      "color": 10017472
+    },
+    {
+      "id": "minecraft:invisibility",
+      "color": 16185078
+    },
+    {
+      "id": "minecraft:blindness",
+      "color": 2039587
+    },
+    {
+      "id": "minecraft:night_vision",
+      "color": 12779366
+    },
+    {
+      "id": "minecraft:hunger",
+      "color": 5797459
+    },
+    {
+      "id": "minecraft:weakness",
+      "color": 4738376
+    },
+    {
+      "id": "minecraft:poison",
+      "color": 8889187
+    },
+    {
+      "id": "minecraft:wither",
+      "color": 7561558
+    },
+    {
+      "id": "minecraft:health_boost",
+      "color": 16284963
+    },
+    {
+      "id": "minecraft:absorption",
+      "color": 2445989
+    },
+    {
+      "id": "minecraft:saturation",
+      "color": 16262179
+    },
+    {
+      "id": "minecraft:glowing",
+      "color": 9740385
+    },
+    {
+      "id": "minecraft:levitation",
+      "color": 13565951
+    },
+    {
+      "id": "minecraft:luck",
+      "color": 5882118
+    },
+    {
+      "id": "minecraft:unluck",
+      "color": 12624973
+    },
+    {
+      "id": "minecraft:slow_falling",
+      "color": 15978425
+    },
+    {
+      "id": "minecraft:conduit_power",
+      "color": 1950417
+    },
+    {
+      "id": "minecraft:dolphins_grace",
+      "color": 8954814
+    },
+    {
+      "id": "minecraft:bad_omen",
+      "color": 745784
+    },
+    {
+      "id": "minecraft:hero_of_the_village",
+      "color": 4521796
+    },
+    {
+      "id": "minecraft:darkness",
+      "color": 2696993
+    },
+    {
+      "id": "minecraft:trial_omen",
+      "color": 1484454
+    },
+    {
+      "id": "minecraft:raid_omen",
+      "color": 14565464
+    },
+    {
+      "id": "minecraft:wind_charged",
+      "color": 12438015
+    },
+    {
+      "id": "minecraft:weaving",
+      "color": 7891290
+    },
+    {
+      "id": "minecraft:oozing",
+      "color": 10092451
+    },
+    {
+      "id": "minecraft:infested",
+      "color": 9214860
+    },
+    {
+      "id": "minecraft:breath_of_the_nautilus",
+      "color": 65518
+    }
+  ],
+  "patterns": [
+    {
+      "id": "minecraft:base",
+      "texture": "entity_shield_base"
+    },
+    {
+      "id": "minecraft:border",
+      "texture": "entity_shield_border"
+    },
+    {
+      "id": "minecraft:bricks",
+      "texture": "entity_shield_bricks"
+    },
+    {
+      "id": "minecraft:circle",
+      "texture": "entity_shield_circle"
+    },
+    {
+      "id": "minecraft:creeper",
+      "texture": "entity_shield_creeper"
+    },
+    {
+      "id": "minecraft:cross",
+      "texture": "entity_shield_cross"
+    },
+    {
+      "id": "minecraft:curly_border",
+      "texture": "entity_shield_curly_border"
+    },
+    {
+      "id": "minecraft:diagonal_left",
+      "texture": "entity_shield_diagonal_left"
+    },
+    {
+      "id": "minecraft:diagonal_right",
+      "texture": "entity_shield_diagonal_right"
+    },
+    {
+      "id": "minecraft:diagonal_up_left",
+      "texture": "entity_shield_diagonal_up_left"
+    },
+    {
+      "id": "minecraft:diagonal_up_right",
+      "texture": "entity_shield_diagonal_up_right"
+    },
+    {
+      "id": "minecraft:flow",
+      "texture": "entity_shield_flow"
+    },
+    {
+      "id": "minecraft:flower",
+      "texture": "entity_shield_flower"
+    },
+    {
+      "id": "minecraft:globe",
+      "texture": "entity_shield_globe"
+    },
+    {
+      "id": "minecraft:gradient",
+      "texture": "entity_shield_gradient"
+    },
+    {
+      "id": "minecraft:gradient_up",
+      "texture": "entity_shield_gradient_up"
+    },
+    {
+      "id": "minecraft:guster",
+      "texture": "entity_shield_guster"
+    },
+    {
+      "id": "minecraft:half_horizontal",
+      "texture": "entity_shield_half_horizontal"
+    },
+    {
+      "id": "minecraft:half_horizontal_bottom",
+      "texture": "entity_shield_half_horizontal_bottom"
+    },
+    {
+      "id": "minecraft:half_vertical",
+      "texture": "entity_shield_half_vertical"
+    },
+    {
+      "id": "minecraft:half_vertical_right",
+      "texture": "entity_shield_half_vertical_right"
+    },
+    {
+      "id": "minecraft:mojang",
+      "texture": "entity_shield_mojang"
+    },
+    {
+      "id": "minecraft:piglin",
+      "texture": "entity_shield_piglin"
+    },
+    {
+      "id": "minecraft:rhombus",
+      "texture": "entity_shield_rhombus"
+    },
+    {
+      "id": "minecraft:skull",
+      "texture": "entity_shield_skull"
+    },
+    {
+      "id": "minecraft:small_stripes",
+      "texture": "entity_shield_small_stripes"
+    },
+    {
+      "id": "minecraft:square_bottom_left",
+      "texture": "entity_shield_square_bottom_left"
+    },
+    {
+      "id": "minecraft:square_bottom_right",
+      "texture": "entity_shield_square_bottom_right"
+    },
+    {
+      "id": "minecraft:square_top_left",
+      "texture": "entity_shield_square_top_left"
+    },
+    {
+      "id": "minecraft:square_top_right",
+      "texture": "entity_shield_square_top_right"
+    },
+    {
+      "id": "minecraft:straight_cross",
+      "texture": "entity_shield_straight_cross"
+    },
+    {
+      "id": "minecraft:stripe_bottom",
+      "texture": "entity_shield_stripe_bottom"
+    },
+    {
+      "id": "minecraft:stripe_center",
+      "texture": "entity_shield_stripe_center"
+    },
+    {
+      "id": "minecraft:stripe_downleft",
+      "texture": "entity_shield_stripe_downleft"
+    },
+    {
+      "id": "minecraft:stripe_downright",
+      "texture": "entity_shield_stripe_downright"
+    },
+    {
+      "id": "minecraft:stripe_left",
+      "texture": "entity_shield_stripe_left"
+    },
+    {
+      "id": "minecraft:stripe_middle",
+      "texture": "entity_shield_stripe_middle"
+    },
+    {
+      "id": "minecraft:stripe_right",
+      "texture": "entity_shield_stripe_right"
+    },
+    {
+      "id": "minecraft:stripe_top",
+      "texture": "entity_shield_stripe_top"
+    },
+    {
+      "id": "minecraft:triangle_bottom",
+      "texture": "entity_shield_triangle_bottom"
+    },
+    {
+      "id": "minecraft:triangle_top",
+      "texture": "entity_shield_triangle_top"
+    },
+    {
+      "id": "minecraft:triangles_bottom",
+      "texture": "entity_shield_triangles_bottom"
+    },
+    {
+      "id": "minecraft:triangles_top",
+      "texture": "entity_shield_triangles_top"
+    }
+  ],
+  "effectSourceSha256": "4cece5383928ada59a6ca124775c44709d2344bab7893c43207a1256ee214940"
+}

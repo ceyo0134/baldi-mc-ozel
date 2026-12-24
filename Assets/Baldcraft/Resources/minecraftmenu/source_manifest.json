@@ -1,0 +1,265 @@
+{
+  "version": "26.3",
+  "files": [
+    {
+      "source": "minecraft/textures/gui/title/background/panorama_0.png",
+      "output": "panorama_0.png",
+      "asset_index": "34",
+      "sha1": "479ad40b906b87eab6d9eaa66f273226988dc2b2",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "source": "minecraft/textures/gui/title/background/panorama_1.png",
+      "output": "panorama_1.png",
+      "asset_index": "34",
+      "sha1": "6a84d4afab797aaf9f6ad283ebcd5899493c5c64",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "source": "minecraft/textures/gui/title/background/panorama_2.png",
+      "output": "panorama_2.png",
+      "asset_index": "34",
+      "sha1": "a9368ad23ea1b7517cc2fdf5b3d73cec45a045db",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "source": "minecraft/textures/gui/title/background/panorama_3.png",
+      "output": "panorama_3.png",
+      "asset_index": "34",
+      "sha1": "4e260704b88f2cd57fbc05abcd1a4264df733f91",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "source": "minecraft/textures/gui/title/background/panorama_4.png",
+      "output": "panorama_4.png",
+      "asset_index": "34",
+      "sha1": "17229c85a056fa9e97e9b025fd76e1e081b36317",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "source": "minecraft/textures/gui/title/background/panorama_5.png",
+      "output": "panorama_5.png",
+      "asset_index": "34",
+      "sha1": "61331fc97f54d2f7500cdbb14d16bc1244539272",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "source": "minecraft/textures/gui/title/background/panorama_overlay.png",
+      "output": "panorama_overlay.png",
+      "asset_index": "34",
+      "sha1": "9dd32387135eefa7ab95996d52a5ca4cec8a3b30",
+      "dimensions": [
+        1,
+        1
+      ]
+    },
+    {
+      "source": "minecraft/textures/gui/title/minecraft.png",
+      "output": "minecraft.png",
+      "asset_index": "34",
+      "sha1": null,
+      "dimensions": [
+        1024,
+        256
+      ]
+    },
+    {
+      "source": "minecraft/textures/gui/title/minceraft.png",
+      "output": "minceraft.png",
+      "asset_index": "34",
+      "sha1": null,
+      "dimensions": [
+        1024,
+        256
+      ]
+    },
+    {
+      "source": "minecraft/textures/gui/title/edition.png",
+      "output": "edition.png",
+      "asset_index": "34",
+      "sha1": null,
+      "dimensions": [
+        512,
+        64
+      ]
+    },
+    {
+      "source": "minecraft/textures/gui/sprites/widget/button.png",
+      "output": "button.png",
+      "asset_index": "34",
+      "sha1": null,
+      "dimensions": [
+        200,
+        20
+      ]
+    },
+    {
+      "source": "minecraft/textures/gui/sprites/widget/button_highlighted.png",
+      "output": "button_highlighted.png",
+      "asset_index": "34",
+      "sha1": null,
+      "dimensions": [
+        200,
+        20
+      ]
+    },
+    {
+      "source": "minecraft/textures/gui/sprites/widget/button_disabled.png",
+      "output": "button_disabled.png",
+      "asset_index": "34",
+      "sha1": null,
+      "dimensions": [
+        200,
+        20
+      ]
+    },
+    {
+      "source": "minecraft/textures/gui/sprites/widget/slider.png",
+      "output": "slider.png",
+      "asset_index": "34",
+      "sha1": null,
+      "dimensions": [
+        200,
+        20
+      ]
+    },
+    {
+      "source": "minecraft/textures/gui/sprites/widget/slider_highlighted.png",
+      "output": "slider_highlighted.png",
+      "asset_index": "34",
+      "sha1": null,
+      "dimensions": [
+        200,
+        20
+      ]
+    },
+    {
+      "source": "minecraft/textures/gui/sprites/widget/slider_handle.png",
+      "output": "slider_handle.png",
+      "asset_index": "34",
+      "sha1": null,
+      "dimensions": [
+        8,
+        20
+      ]
+    },
+    {
+      "source": "minecraft/textures/gui/sprites/widget/slider_handle_highlighted.png",
+      "output": "slider_handle_highlighted.png",
+      "asset_index": "34",
+      "sha1": null,
+      "dimensions": [
+        8,
+        20
+      ]
+    },
+    {
+      "source": "minecraft/textures/gui/sprites/widget/scroller.png",
+      "output": "scroller.png",
+      "asset_index": "34",
+      "sha1": null,
+      "dimensions": [
+        6,
+        32
+      ]
+    },
+    {
+      "source": "minecraft/textures/gui/sprites/widget/scroller_background.png",
+      "output": "scroller_background.png",
+      "asset_index": "34",
+      "sha1": null,
+      "dimensions": [
+        6,
+        32
+      ]
+    },
+    {
+      "source": "minecraft/textures/gui/sprites/icon/language.png",
+      "output": "language.png",
+      "asset_index": "34",
+      "sha1": null,
+      "dimensions": [
+        15,
+        15
+      ]
+    },
+    {
+      "source": "minecraft/textures/gui/sprites/icon/accessibility.png",
+      "output": "accessibility.png",
+      "asset_index": "34",
+      "sha1": null,
+      "dimensions": [
+        15,
+        15
+      ]
+    },
+    {
+      "source": "minecraft/textures/gui/sprites/friends/friends.png",
+      "output": "friends.png",
+      "asset_index": "34",
+      "sha1": null,
+      "dimensions": [
+        16,
+        16
+      ]
+    },
+    {
+      "source": "minecraft/textures/gui/menu_background.png",
+      "output": "menu_background.png",
+      "asset_index": "34",
+      "sha1": null,
+      "dimensions": [
+        16,
+        16
+      ]
+    },
+    {
+      "source": "minecraft/textures/gui/menu_list_background.png",
+      "output": "menu_list_background.png",
+      "asset_index": "34",
+      "sha1": null,
+      "dimensions": [
+        16,
+        16
+      ]
+    },
+    {
+      "source": "minecraft/texts/splashes.txt",
+      "output": "splashes.txt",
+      "asset_index": "34",
+      "sha1": null,
+      "dimensions": null
+    },
+    {
+      "source": "minecraft/lang/en_us.json",
+      "output": "language_en_us.json",
+      "asset_index": "34",
+      "sha1": null,
+      "dimensions": null
+    },
+    {
+      "source": "minecraft/sounds/random/click_stereo.ogg",
+      "output": "click.ogg",
+      "asset_index": "34",
+      "sha1": "f0ca66561f832bf2f60b393837297c2692367cd5"
+    }
+  ]
+}

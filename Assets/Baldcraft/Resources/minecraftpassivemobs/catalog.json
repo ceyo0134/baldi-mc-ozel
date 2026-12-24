@@ -1,0 +1,1694 @@
+{
+  "groups": [
+    {
+      "name": "buying",
+      "count": 2,
+      "entries": [
+        {
+          "id": "minecraft:wandering_trader/water_bottle_emerald",
+          "want": {
+            "id": "minecraft:potion",
+            "count": 1,
+            "components": [
+              {
+                "key": "minecraft:potion_contents",
+                "value": "{\"potion\":\"minecraft:water\"}"
+              }
+            ]
+          },
+          "give": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 2,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/water_bucket_emerald",
+          "want": {
+            "id": "minecraft:water_bucket",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:emerald",
+            "count": 2,
+            "components": []
+          },
+          "maxUses": 2,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/milk_bucket_emerald",
+          "want": {
+            "id": "minecraft:milk_bucket",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:emerald",
+            "count": 2,
+            "components": []
+          },
+          "maxUses": 2,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/fermented_spider_eye_emerald",
+          "want": {
+            "id": "minecraft:fermented_spider_eye",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:emerald",
+            "count": 3,
+            "components": []
+          },
+          "maxUses": 2,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/baked_potato_emerald",
+          "want": {
+            "id": "minecraft:baked_potato",
+            "count": 4,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 2,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/hay_block_emerald",
+          "want": {
+            "id": "minecraft:hay_block",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 2,
+          "enchantMin": 0,
+          "enchantMax": 0
+        }
+      ]
+    },
+    {
+      "name": "uncommon",
+      "count": 2,
+      "entries": [
+        {
+          "id": "minecraft:wandering_trader/emerald_packed_ice",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:packed_ice",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 6,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_blue_ice",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 6,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:blue_ice",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 6,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_gunpowder",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:gunpowder",
+            "count": 4,
+            "components": []
+          },
+          "maxUses": 2,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_podzol",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 3,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:podzol",
+            "count": 3,
+            "components": []
+          },
+          "maxUses": 6,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_acacia_log",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:acacia_log",
+            "count": 8,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_birch_log",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:birch_log",
+            "count": 8,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_dark_oak_log",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:dark_oak_log",
+            "count": 8,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_jungle_log",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:jungle_log",
+            "count": 8,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_oak_log",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:oak_log",
+            "count": 8,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_spruce_log",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:spruce_log",
+            "count": 8,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_cherry_log",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:cherry_log",
+            "count": 8,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_mangrove_log",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:mangrove_log",
+            "count": 8,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_pale_oak_log",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:pale_oak_log",
+            "count": 8,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_poplar_log",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:poplar_log",
+            "count": 8,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_enchanted_iron_pickaxe",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:iron_pickaxe",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 1,
+          "enchantMin": 5,
+          "enchantMax": 19
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_long_invisibility_potion",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 5,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:potion",
+            "count": 1,
+            "components": [
+              {
+                "key": "minecraft:potion_contents",
+                "value": "{\"potion\":\"minecraft:long_invisibility\"}"
+              }
+            ]
+          },
+          "maxUses": 1,
+          "enchantMin": 0,
+          "enchantMax": 0
+        }
+      ]
+    },
+    {
+      "name": "common",
+      "count": 5,
+      "entries": [
+        {
+          "id": "minecraft:wandering_trader/emerald_white_dye",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:white_dye",
+            "count": 3,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_orange_dye",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:orange_dye",
+            "count": 3,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_magenta_dye",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:magenta_dye",
+            "count": 3,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_light_blue_dye",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:light_blue_dye",
+            "count": 3,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_yellow_dye",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:yellow_dye",
+            "count": 3,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_lime_dye",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:lime_dye",
+            "count": 3,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_pink_dye",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:pink_dye",
+            "count": 3,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_gray_dye",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:gray_dye",
+            "count": 3,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_light_gray_dye",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:light_gray_dye",
+            "count": 3,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_cyan_dye",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:cyan_dye",
+            "count": 3,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_purple_dye",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:purple_dye",
+            "count": 3,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_blue_dye",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:blue_dye",
+            "count": 3,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_brown_dye",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:brown_dye",
+            "count": 3,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_green_dye",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:green_dye",
+            "count": 3,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_red_dye",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:red_dye",
+            "count": 3,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_black_dye",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:black_dye",
+            "count": 3,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_fish_bucket",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 3,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:tropical_fish_bucket",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_pufferfish_bucket",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 3,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:pufferfish_bucket",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_sea_pickle",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 2,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:sea_pickle",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 5,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_slime_ball",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 4,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:slime_ball",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 5,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_glowstone",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 2,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:glowstone",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 5,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_nautilus_shell",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 5,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:nautilus_shell",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 5,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_fern",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:fern",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_sugar_cane",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:sugar_cane",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 8,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_pumpkin",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:pumpkin",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_kelp",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 3,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:kelp",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_cactus",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 3,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:cactus",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 8,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_dandelion",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:dandelion",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_poppy",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:poppy",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_blue_orchid",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:blue_orchid",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 8,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_allium",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:allium",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_azure_bluet",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:azure_bluet",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_red_tulip",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:red_tulip",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_orange_tulip",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:orange_tulip",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_white_tulip",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:white_tulip",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_pink_tulip",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:pink_tulip",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_oxeye_daisy",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:oxeye_daisy",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_cornflower",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:cornflower",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_lily_of_the_valley",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:lily_of_the_valley",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 7,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_open_eyeblossom",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:open_eyeblossom",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 7,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_wheat_seeds",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:wheat_seeds",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_beetroot_seeds",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:beetroot_seeds",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_pumpkin_seeds",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:pumpkin_seeds",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_melon_seeds",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:melon_seeds",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_acacia_sapling",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 5,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:acacia_sapling",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 8,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_birch_sapling",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 5,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:birch_sapling",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 8,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_dark_oak_sapling",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 5,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:dark_oak_sapling",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 8,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_jungle_sapling",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 5,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:jungle_sapling",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 8,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_oak_sapling",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 5,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:oak_sapling",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 8,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_spruce_sapling",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 5,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:spruce_sapling",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 8,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_cherry_sapling",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 5,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:cherry_sapling",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 8,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_pale_oak_sapling",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 5,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:pale_oak_sapling",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 8,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_mangrove_propagule",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 5,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:mangrove_propagule",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 8,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_poplar_sapling",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 5,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:poplar_sapling",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 8,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_brain_coral_block",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 3,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:brain_coral_block",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 8,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_bubble_coral_block",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 3,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:bubble_coral_block",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 8,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_fire_coral_block",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 3,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:fire_coral_block",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 8,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_horn_coral_block",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 3,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:horn_coral_block",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 8,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_tube_coral_block",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 3,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:tube_coral_block",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 8,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_vine",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:vine",
+            "count": 3,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_pale_hanging_moss",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:pale_hanging_moss",
+            "count": 3,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_brown_mushroom",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:brown_mushroom",
+            "count": 3,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_red_mushroom",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:red_mushroom",
+            "count": 3,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_lily_pad",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:lily_pad",
+            "count": 5,
+            "components": []
+          },
+          "maxUses": 2,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_small_dripleaf",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:small_dripleaf",
+            "count": 2,
+            "components": []
+          },
+          "maxUses": 5,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_sand",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:sand",
+            "count": 8,
+            "components": []
+          },
+          "maxUses": 8,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_red_sand",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:red_sand",
+            "count": 4,
+            "components": []
+          },
+          "maxUses": 6,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_pointed_dripstone",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:pointed_dripstone",
+            "count": 2,
+            "components": []
+          },
+          "maxUses": 5,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_sulfur_spike",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:sulfur_spike",
+            "count": 2,
+            "components": []
+          },
+          "maxUses": 5,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_rooted_dirt",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:rooted_dirt",
+            "count": 2,
+            "components": []
+          },
+          "maxUses": 5,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_moss_block",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:moss_block",
+            "count": 2,
+            "components": []
+          },
+          "maxUses": 5,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_pale_moss_block",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:pale_moss_block",
+            "count": 2,
+            "components": []
+          },
+          "maxUses": 5,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_wildflowers",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:wildflowers",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_dry_tall_grass",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:tall_dry_grass",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_firefly_bush",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 3,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:firefly_bush",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_golden_dandelion",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 2,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:golden_dandelion",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_name_tag",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:name_tag",
+            "count": 1,
+            "components": []
+          },
+          "maxUses": 5,
+          "enchantMin": 0,
+          "enchantMax": 0
+        },
+        {
+          "id": "minecraft:wandering_trader/emerald_shelf_mushroom",
+          "want": {
+            "id": "minecraft:emerald",
+            "count": 1,
+            "components": []
+          },
+          "give": {
+            "id": "minecraft:shelf_mushroom",
+            "count": 3,
+            "components": []
+          },
+          "maxUses": 12,
+          "enchantMin": 0,
+          "enchantMax": 0
+        }
+      ]
+    }
+  ],
+  "flowers": [
+    {
+      "id": "minecraft:dandelion",
+      "effects": "[{\"id\":\"minecraft:saturation\",\"duration\":7}]"
+    },
+    {
+      "id": "minecraft:golden_dandelion",
+      "effects": "[{\"id\":\"minecraft:saturation\",\"duration\":7}]"
+    },
+    {
+      "id": "minecraft:torchflower",
+      "effects": "[{\"id\":\"minecraft:night_vision\",\"duration\":100}]"
+    },
+    {
+      "id": "minecraft:poppy",
+      "effects": "[{\"id\":\"minecraft:night_vision\",\"duration\":100}]"
+    },
+    {
+      "id": "minecraft:blue_orchid",
+      "effects": "[{\"id\":\"minecraft:saturation\",\"duration\":7}]"
+    },
+    {
+      "id": "minecraft:allium",
+      "effects": "[{\"id\":\"minecraft:fire_resistance\",\"duration\":60}]"
+    },
+    {
+      "id": "minecraft:azure_bluet",
+      "effects": "[{\"id\":\"minecraft:blindness\",\"duration\":220}]"
+    },
+    {
+      "id": "minecraft:red_tulip",
+      "effects": "[{\"id\":\"minecraft:weakness\",\"duration\":140}]"
+    },
+    {
+      "id": "minecraft:orange_tulip",
+      "effects": "[{\"id\":\"minecraft:weakness\",\"duration\":140}]"
+    },
+    {
+      "id": "minecraft:white_tulip",
+      "effects": "[{\"id\":\"minecraft:weakness\",\"duration\":140}]"
+    },
+    {
+      "id": "minecraft:pink_tulip",
+      "effects": "[{\"id\":\"minecraft:weakness\",\"duration\":140}]"
+    },
+    {
+      "id": "minecraft:oxeye_daisy",
+      "effects": "[{\"id\":\"minecraft:regeneration\",\"duration\":140}]"
+    },
+    {
+      "id": "minecraft:cornflower",
+      "effects": "[{\"id\":\"minecraft:jump_boost\",\"duration\":100}]"
+    },
+    {
+      "id": "minecraft:wither_rose",
+      "effects": "[{\"id\":\"minecraft:wither\",\"duration\":140}]"
+    },
+    {
+      "id": "minecraft:lily_of_the_valley",
+      "effects": "[{\"id\":\"minecraft:poison\",\"duration\":220}]"
+    }
+  ]
+}

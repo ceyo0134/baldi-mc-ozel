@@ -1,0 +1,1190 @@
+[
+  {
+    "path": "villager_trade\\smith\\1\\coal_emerald.json",
+    "sha256": "b2f1406922fbba6473ee47c74a1f2403a39fe5d1d8ff431c6fd1bda1d16552fa"
+  },
+  {
+    "path": "villager_trade\\armorer\\1\\emerald_iron_leggings.json",
+    "sha256": "11ae1e227afdb99ded92948c1e2ff66fca62dc82bea609e614518ab21bab5334"
+  },
+  {
+    "path": "villager_trade\\armorer\\1\\emerald_iron_boots.json",
+    "sha256": "1935205adad1af961f10c4809fead83b56be37be25376babba73b18a573f4ede"
+  },
+  {
+    "path": "villager_trade\\armorer\\1\\emerald_iron_helmet.json",
+    "sha256": "17ff5a3a28f55851da546844d5a71c8226441ee2fe41f959b497d803502f6e7e"
+  },
+  {
+    "path": "villager_trade\\armorer\\1\\emerald_iron_chestplate.json",
+    "sha256": "3b968c9eb8c34d12268a71350e4a97642caa6e3bbf5694c8e8ad529a94409f96"
+  },
+  {
+    "path": "villager_trade\\smith\\2\\iron_ingot_emerald.json",
+    "sha256": "561bc0ab7443dacec55c09bf9f7b935de010c0ab76150fbb4d0e0e1967b35cd3"
+  },
+  {
+    "path": "villager_trade\\smith\\2\\emerald_bell.json",
+    "sha256": "73ba17c34d18f132c82aeb87b1b2bcd80089ff6c02b30d1a54243eb7d82ed996"
+  },
+  {
+    "path": "villager_trade\\armorer\\2\\emerald_chainmail_boots.json",
+    "sha256": "9e9a96442042af221091833da3369b944adcf2e2af1d4c792712bac214f62a10"
+  },
+  {
+    "path": "villager_trade\\armorer\\2\\emerald_chainmail_leggings.json",
+    "sha256": "eb527112ce2fa2d1c1507d78741180ce6115d74b237792dc1aa9e74902c114a4"
+  },
+  {
+    "path": "villager_trade\\armorer\\3\\lava_bucket_emerald.json",
+    "sha256": "a307d1f814486b6f4a145f3b3bd3e96cdf4f1db793d312d3334c07696ee8b03a"
+  },
+  {
+    "path": "villager_trade\\armorer\\3\\emerald_chainmail_helmet.json",
+    "sha256": "44889dddbe2264e46aaba92045d784b3f70d628a556d738c377d38c4b580eb93"
+  },
+  {
+    "path": "villager_trade\\armorer\\3\\emerald_chainmail_chestplate.json",
+    "sha256": "999d87603dc9596d191dd02faab1191686b1e1b84bd78d431de27059e05a8283"
+  },
+  {
+    "path": "villager_trade\\armorer\\3\\emerald_shield.json",
+    "sha256": "d9075c2462c0d83cd7b08d2d2095c7b1016f48238d80e2db570f4a707355d3c4"
+  },
+  {
+    "path": "villager_trade\\armorer\\3\\diamond_emerald.json",
+    "sha256": "4f3d370906e72b358bb9aabf5ec9c1eba1c577a64cf4078cb1abd642428b0cee"
+  },
+  {
+    "path": "villager_trade\\armorer\\4\\emerald_enchanted_diamond_leggings.json",
+    "sha256": "8b041f58dc0d1c133a7db6c29eedbdd82d77242e487c3aaeb14494bca2eae054"
+  },
+  {
+    "path": "villager_trade\\armorer\\4\\emerald_enchanted_diamond_boots.json",
+    "sha256": "5770aa03a0674c2dfc61ea8875314c693cc3f0bcb9a95c132ee0c1f2a4dbcbb9"
+  },
+  {
+    "path": "villager_trade\\armorer\\5\\emerald_enchanted_diamond_helmet.json",
+    "sha256": "bbbc3506aa118380296246e1a7bb645853eca355739b79ac45bd3d04108c0f9f"
+  },
+  {
+    "path": "villager_trade\\armorer\\5\\emerald_enchanted_diamond_chestplate.json",
+    "sha256": "330f5602b107c301e75d341700629998bab8116e5c0cc9680d3ca57d4ee8ba5b"
+  },
+  {
+    "path": "villager_trade\\butcher\\1\\chicken_emerald.json",
+    "sha256": "3ead696eff53162c7222db094fb39b6b8cdedb583ff3e76029e83d93e2c4d705"
+  },
+  {
+    "path": "villager_trade\\butcher\\1\\porkchop_emerald.json",
+    "sha256": "ca0b818ebfa3b26a75ad25934885f4c22540abe11b9c105abb402cd2e709c231"
+  },
+  {
+    "path": "villager_trade\\butcher\\1\\rabbit_emerald.json",
+    "sha256": "59a6fecb2d65caec09be471943272fd7ab9064ba620bd8daf8a6f19ee6504ab9"
+  },
+  {
+    "path": "villager_trade\\butcher\\1\\emerald_rabbit_stew.json",
+    "sha256": "9d631d72b69cb385575d302213f7dc7dfdd2d1b7faf0beaac8df6c82e96590ec"
+  },
+  {
+    "path": "villager_trade\\butcher\\2\\coal_emerald.json",
+    "sha256": "b2f1406922fbba6473ee47c74a1f2403a39fe5d1d8ff431c6fd1bda1d16552fa"
+  },
+  {
+    "path": "villager_trade\\butcher\\2\\emerald_cooked_porkchop.json",
+    "sha256": "a99a60ef4951648d8cbe47c0642644cff107bc9b17b5061a92b0cd0d3c52d8ce"
+  },
+  {
+    "path": "villager_trade\\butcher\\2\\emerald_cooked_chicken.json",
+    "sha256": "f6e4d1a2a325e5c0414e7b48476d8f72d698f40f1ef380c2a9b860acd385c844"
+  },
+  {
+    "path": "villager_trade\\butcher\\3\\mutton_emerald.json",
+    "sha256": "f924a1b54cbaac9382526d24c5f28f856001581aeb99056d8feb2c152623f1bf"
+  },
+  {
+    "path": "villager_trade\\butcher\\3\\beef_emerald.json",
+    "sha256": "b6ba09209f480c5b05c81633deea4138ff0005c607ac41a1c16ae5aa8f2c2823"
+  },
+  {
+    "path": "villager_trade\\butcher\\4\\dried_kelp_block_emerald.json",
+    "sha256": "e985d94f0e697fcead544660e17299e42c43572da15fb712c617277348368f93"
+  },
+  {
+    "path": "villager_trade\\butcher\\5\\sweet_berries_emerald.json",
+    "sha256": "d77642eb0a6cc91591acdab2c20cbc0df1837dd7322ea4dc0e30ebc06ebb2cc2"
+  },
+  {
+    "path": "villager_trade\\cartographer\\1\\paper_emerald.json",
+    "sha256": "5968fbe42710fa2ceefdd1b3172e9baa5befb0fe73fc818d2eb45dd03871bbea"
+  },
+  {
+    "path": "villager_trade\\cartographer\\1\\emerald_map.json",
+    "sha256": "50d76f110a0618b49e913b4b65ee853852aa977c01b990717f03d365eb0d1797"
+  },
+  {
+    "path": "villager_trade\\cartographer\\2\\glass_pane_emerald.json",
+    "sha256": "5f49725b2a9720b18ee84196d0b43a5c95ba136ad9f2064c7b750e5a2920c020"
+  },
+  {
+    "path": "villager_trade\\cartographer\\2\\emerald_and_compass_village_taiga_map.json",
+    "sha256": "5e857e73ddf17fa35709a4da512af1d69b15f2177a20ff4bcbd478bc1ac2d3e4"
+  },
+  {
+    "path": "villager_trade\\cartographer\\2\\emerald_and_compass_explorer_swamp_map.json",
+    "sha256": "1efc9503235df91db250fb961334e8ce3fd25c8575b4d84e5306e93d191481e7"
+  },
+  {
+    "path": "villager_trade\\cartographer\\2\\emerald_and_compass_village_snowy_map.json",
+    "sha256": "8014728a23ddc531f29b05e9a7a693e4015bddc247cdb85c9c34efbf6095a884"
+  },
+  {
+    "path": "villager_trade\\cartographer\\2\\emerald_and_compass_village_savanna_map.json",
+    "sha256": "2673a9ccc9bde2b19b74da289d14c02e89ea826c1320568e7b6d414f5dc7e7a7"
+  },
+  {
+    "path": "villager_trade\\cartographer\\2\\emerald_and_compass_village_plains_map.json",
+    "sha256": "14463029ed1ef9321a10ee47d81b0eb30c3cdc6638684ba7067fbc434a141652"
+  },
+  {
+    "path": "villager_trade\\cartographer\\2\\emerald_and_compass_explorer_jungle_map.json",
+    "sha256": "ee752535448a1f65e315cf5ab3a3136411b0b02b1c0266393ade8cae84ae3b10"
+  },
+  {
+    "path": "villager_trade\\cartographer\\2\\emerald_and_compass_village_desert_map.json",
+    "sha256": "8a8e3067d77f00194248d97668645b4b34d2147bf2f93265f9c5e46e5ef8902b"
+  },
+  {
+    "path": "villager_trade\\cartographer\\3\\compass_emerald.json",
+    "sha256": "2bf8442f7d07d033eb7f80ec251033a2d5e6ee3fdeb54a9c6a194f8049e4e43f"
+  },
+  {
+    "path": "villager_trade\\cartographer\\3\\emerald_and_compass_ocean_monument_map.json",
+    "sha256": "8c2fe7644f429048dab90f433005147ad35f9bdd67542964266d83cadb0f733e"
+  },
+  {
+    "path": "villager_trade\\cartographer\\3\\emerald_and_compass_buried_trial_chambers_map.json",
+    "sha256": "33816932ef2d2f812e5f0ca36bfafdd766d853b2a3512b18d2c3f7ad4e7565c1"
+  },
+  {
+    "path": "villager_trade\\cartographer\\4\\emerald_item_frame.json",
+    "sha256": "8ecd9b7963f311c1b2bf8aca4907b02f29c68856ce2f82a3fdc0aa0e3eb94bbb"
+  },
+  {
+    "path": "villager_trade\\cartographer\\4\\emerald_white_banner.json",
+    "sha256": "55f3d02cd1c9d450a49e5ae10bf668ccc89e549f47196031289ba094300fa70a"
+  },
+  {
+    "path": "villager_trade\\cartographer\\4\\emerald_orange_banner.json",
+    "sha256": "708a9215714f917ac86e5b8036c1dbae707578f607d625fd9190dbeb41b37760"
+  },
+  {
+    "path": "villager_trade\\cartographer\\4\\emerald_magenta_banner.json",
+    "sha256": "e739f6a827589410be8636b6d350accc90071b677579196fdbedf7e289425eeb"
+  },
+  {
+    "path": "villager_trade\\cartographer\\4\\emerald_blue_banner.json",
+    "sha256": "a3fa89b96797e7ea4b12cca36d9437759c4c21951493c0cb7765253fd1a700e3"
+  },
+  {
+    "path": "villager_trade\\cartographer\\4\\emerald_light_blue_banner.json",
+    "sha256": "bbe9f04303a9d6b2667f8a80b21989008534c42909a88aed638e9041b3798001"
+  },
+  {
+    "path": "villager_trade\\cartographer\\4\\emerald_yellow_banner.json",
+    "sha256": "5d40c42e8c6a68117a559e76dc8c066920b2bc2947e8c5e959d55480800c08da"
+  },
+  {
+    "path": "villager_trade\\cartographer\\4\\emerald_lime_banner.json",
+    "sha256": "031946ef2a5e70bb16dc7370cd18f4c6b69dc19d8d753b49454416432fbcd572"
+  },
+  {
+    "path": "villager_trade\\cartographer\\4\\emerald_pink_banner.json",
+    "sha256": "757d6ac167b9f53fdb24eaff5d429d455e58f0f3ce264691283d2adbe6b295b9"
+  },
+  {
+    "path": "villager_trade\\cartographer\\4\\emerald_gray_banner.json",
+    "sha256": "1ec5e1e4fb61a66b79e2c95e9fa71333da2f613787d4c7e71f2e8d646d616537"
+  },
+  {
+    "path": "villager_trade\\cartographer\\4\\emerald_cyan_banner.json",
+    "sha256": "47b6fc95310608b5a95e2e37151676d2541083d98ee1d013e8e08c5706362e47"
+  },
+  {
+    "path": "villager_trade\\cartographer\\4\\emerald_purple_banner.json",
+    "sha256": "1ae8745225227843375555157dba809ac53dde00aa46054e2f8e262fed23d79a"
+  },
+  {
+    "path": "villager_trade\\cartographer\\4\\emerald_brown_banner.json",
+    "sha256": "d25500dae2aeee11f762517c28167969d48aec3c8c2df413e222554abb0b06b7"
+  },
+  {
+    "path": "villager_trade\\cartographer\\4\\emerald_green_banner.json",
+    "sha256": "34c7fe1c520e8d79831d602f888fa26851fca56f6fe0b4ee16f26f3b5a0a0552"
+  },
+  {
+    "path": "villager_trade\\cartographer\\4\\emerald_red_banner.json",
+    "sha256": "9394e49986c8a4487809d14350038a95754cdae2a018f872574087ef8446f8a9"
+  },
+  {
+    "path": "villager_trade\\cartographer\\4\\emerald_black_banner.json",
+    "sha256": "550c18b59178c6054c9e694e46197298aafb1c7313ff394ac0e804c9e9f80a31"
+  },
+  {
+    "path": "villager_trade\\cartographer\\5\\emerald_globe_banner_pattern.json",
+    "sha256": "9d4f5c824ad49c5ea830025e4dfa3ba9892adcc02f7d8b2fda3c4eb6932521fd"
+  },
+  {
+    "path": "villager_trade\\cartographer\\5\\emerald_and_compass_woodland_mansion_map.json",
+    "sha256": "0f7c3d97d725304a892978403a7cccc7233fc81c7806f967651c2a546d480d16"
+  },
+  {
+    "path": "villager_trade\\cleric\\1\\rotten_flesh_emerald.json",
+    "sha256": "130f9f1799d2349bf2a857fb5d9073a463c6e8025e4f19d84890259316d38fe4"
+  },
+  {
+    "path": "villager_trade\\cleric\\1\\emerald_redstone.json",
+    "sha256": "87fa3e3aeb56dc8cee853ba5339f53fefdcae9b0ff0ae365bf7c33555fbb7d08"
+  },
+  {
+    "path": "villager_trade\\cleric\\2\\gold_ingot_emerald.json",
+    "sha256": "a9699ffcfe177598cf3bd58e76ac95c566864f722bbb0f1cf4b39cc45bb9380c"
+  },
+  {
+    "path": "villager_trade\\cleric\\2\\emerald_lapis_lazuli.json",
+    "sha256": "1112176e521d6a39fa082f0c72122eb98358273153146e8399255edb568ea44b"
+  },
+  {
+    "path": "villager_trade\\cleric\\3\\rabbit_foot_emerald.json",
+    "sha256": "312475727c57650841c6ff89acf0840e85667d499bd39026c735544ab092759c"
+  },
+  {
+    "path": "villager_trade\\cleric\\3\\emerald_glowstone.json",
+    "sha256": "a7072df15e913171ae0613e8d7f632760699801aa1e49a46d793c69305e2698c"
+  },
+  {
+    "path": "villager_trade\\cleric\\4\\turtle_scute_emerald.json",
+    "sha256": "d7d3565a217638f9a7caac966b5bcf5cce17cd505f60a6625f1c0eb753e9e553"
+  },
+  {
+    "path": "villager_trade\\cleric\\4\\glass_bottle_emerald.json",
+    "sha256": "7a6febee2d0f348125cf9a0043feefda0c05b578caaf7bc1daf89047e63a36d3"
+  },
+  {
+    "path": "villager_trade\\cleric\\4\\emerald_ender_pearl.json",
+    "sha256": "f1eea6d7e53001b57cd7420da277014a661e4f53db9dcd916c2f1f322dd5e46b"
+  },
+  {
+    "path": "villager_trade\\cleric\\5\\nether_wart_emerald.json",
+    "sha256": "edc18559ee3cc6c7b7c3b4fbef925c95704431ae0013e7f06912a5808d084b96"
+  },
+  {
+    "path": "villager_trade\\cleric\\5\\emerald_experience_bottle.json",
+    "sha256": "b028d35fcfd9f4579c0c0ba0dda509f9f33869482a1096941fb3bac22732c6db"
+  },
+  {
+    "path": "villager_trade\\farmer\\1\\wheat_emerald.json",
+    "sha256": "7fe3157145642679f12522abc349c1cd6456600787cbe8e2e69412ac4dbc0c1d"
+  },
+  {
+    "path": "villager_trade\\farmer\\1\\potato_emerald.json",
+    "sha256": "23013f197c906893b484361d60a16a81ffd290d47871965b6ee0a0d2e7b87f8d"
+  },
+  {
+    "path": "villager_trade\\farmer\\1\\carrot_emerald.json",
+    "sha256": "41b97bc6cce99e7c51606a8ae55e3c7902c4155e078dd38de21a72a3eacaa659"
+  },
+  {
+    "path": "villager_trade\\farmer\\1\\beetroot_emerald.json",
+    "sha256": "8b6a2394476ae462556c0d2ae2c1f11d02c370dab4b7c43648273f09705b061c"
+  },
+  {
+    "path": "villager_trade\\farmer\\1\\emerald_bread.json",
+    "sha256": "7d9f81522f877b0428c9689f700de817ec4fd984d38405498c515963af72c85d"
+  },
+  {
+    "path": "villager_trade\\farmer\\2\\pumpkin_emerald.json",
+    "sha256": "8acc409bd43a061ce9f3dc806c4ccd79359b7d588c20a419d669ffec701acaa9"
+  },
+  {
+    "path": "villager_trade\\farmer\\2\\emerald_pumpkin_pie.json",
+    "sha256": "ac640399c46bc262bec52723c3262470f70783b3aaabd4420ac53a064ab826b7"
+  },
+  {
+    "path": "villager_trade\\farmer\\2\\emerald_apple.json",
+    "sha256": "6b1de9780f5c7bc59b73d7556fbaf4d84e6885550add5672f66183925a605d98"
+  },
+  {
+    "path": "villager_trade\\farmer\\3\\emerald_cookie.json",
+    "sha256": "841597e2d271755867a04d22a3d8a1cde24c030fd51be5df7d852defde75669d"
+  },
+  {
+    "path": "villager_trade\\farmer\\3\\melon_emerald.json",
+    "sha256": "30b461aecd1d3c7dd3958b73da462ae5a95c5cab1a85837a784977ac1f134047"
+  },
+  {
+    "path": "villager_trade\\farmer\\4\\emerald_cake.json",
+    "sha256": "a09048376d209417afa2af34b880b02dc4e9e149e64adf6ecc2658c7f76da8cd"
+  },
+  {
+    "path": "villager_trade\\farmer\\4\\emerald_suspicious_stew.json",
+    "sha256": "debe2dc0a282d46f12a85e7484fc881e62074bc0512f9d19754af15c21655c96"
+  },
+  {
+    "path": "villager_trade\\farmer\\5\\emerald_golden_carrot.json",
+    "sha256": "4404159505646eb6bf6904e0c18ead6eabbca1e9cc6e3b5cdf00d02cabdb6b5d"
+  },
+  {
+    "path": "villager_trade\\farmer\\5\\emerald_glistening_melon_slice.json",
+    "sha256": "b7dd6a0e17dafd98c1cd96747f3fbe7861bfe02e090e42d15238e1c3f5330a3a"
+  },
+  {
+    "path": "villager_trade\\fisherman\\1\\string_emerald.json",
+    "sha256": "80dbcb243a74a44720574582622d214607c5eb5191e11a80b0d707e8e61e2cbf"
+  },
+  {
+    "path": "villager_trade\\fisherman\\1\\coal_emerald.json",
+    "sha256": "f37b1336424b96ab24a98f6abd697b7d8fc5b88c0cfcf7ba146120384354c70d"
+  },
+  {
+    "path": "villager_trade\\fisherman\\1\\raw_cod_and_emerald_cooked_cod.json",
+    "sha256": "049770ffec8b13863897c0811371f4d7b74ebeee1b208977eca62a426ad7cb3b"
+  },
+  {
+    "path": "villager_trade\\fisherman\\1\\emerald_cod_bucket.json",
+    "sha256": "a97844585d2c410eafb668770f7db4b3b0c1e0f12e4a037b75d9fc600f82f197"
+  },
+  {
+    "path": "villager_trade\\fisherman\\2\\cod_emerald.json",
+    "sha256": "2e5add36744ab886485aa309c1eecc5c4fd57858cff1e822b8f4ae1ffbad74ad"
+  },
+  {
+    "path": "villager_trade\\fisherman\\2\\salmon_and_emerald_cooked_salmon.json",
+    "sha256": "dd5af5b46f2b8be9139decf496f22c437fdbf8b1406dc86c7874fcbe62156c43"
+  },
+  {
+    "path": "villager_trade\\fisherman\\2\\emerald_campfire.json",
+    "sha256": "7ee134ec6538f4dda812e491586f943b766d82696f5fdf4fb66e8f70334112b0"
+  },
+  {
+    "path": "villager_trade\\fisherman\\3\\salmon_emerald.json",
+    "sha256": "b6f9c45176adec894b9a98cc77ad89e339e85ac68348d1d0a46c0be5cda22911"
+  },
+  {
+    "path": "villager_trade\\fisherman\\3\\emerald_enchanted_fishing_rod.json",
+    "sha256": "44d6d08e63c87c4e2752ad3dea56f7a7e40469d7f83af688c41c8ae13fbe4551"
+  },
+  {
+    "path": "villager_trade\\fisherman\\4\\tropical_fish_emerald.json",
+    "sha256": "e4ed375b7a9f59b64ea06b2f21d58ce1722145c4c7561f98fa4b55285e892012"
+  },
+  {
+    "path": "villager_trade\\fisherman\\5\\pufferfish_emerald.json",
+    "sha256": "41722b3e4498fe28454f1bc6dc66587fa055aeb313c21401d84cc5b9e973164c"
+  },
+  {
+    "path": "villager_trade\\fisherman\\5\\oak_boat_emerald.json",
+    "sha256": "d814faf208820b0a5999b23881b9faa3ce62144ed2ce3870f4ebc0e282bf8f56"
+  },
+  {
+    "path": "villager_trade\\fisherman\\5\\spruce_boat_emerald.json",
+    "sha256": "167759f90c8eea51c856b357fe940539b640c313048ee5030444c7e6023ac207"
+  },
+  {
+    "path": "villager_trade\\fisherman\\5\\jungle_boat_emerald.json",
+    "sha256": "3395b8974ff41fed06feab37da7a9f5e4ab98eb2c9eaeee086ec31e311a647f4"
+  },
+  {
+    "path": "villager_trade\\fisherman\\5\\acacia_boat_emerald.json",
+    "sha256": "aac6fe7ce8b294beffec9c49f375b835a987c9960c936ef2124e8548e24c02ec"
+  },
+  {
+    "path": "villager_trade\\fisherman\\5\\dark_oak_boat_emerald.json",
+    "sha256": "c976d0a689970fcdf6fa8743c424a5f926a4321506ca32346dfbae1636eaa1e4"
+  },
+  {
+    "path": "villager_trade\\fletcher\\1\\stick_emerald.json",
+    "sha256": "a4606af0ac860fd1cc4ad0a1a447cec781443789cd87eef559ea4297851b5736"
+  },
+  {
+    "path": "villager_trade\\fletcher\\1\\emerald_arrow.json",
+    "sha256": "0885ee618729fb0517d16a615a127acf54315d19df2fe70556942cda1cc22037"
+  },
+  {
+    "path": "villager_trade\\fletcher\\1\\gravel_and_emerald_flint.json",
+    "sha256": "2cdbfff8e11840d232eb58650a7591c3229efb6b347e70b44aff4265b59886b9"
+  },
+  {
+    "path": "villager_trade\\fletcher\\2\\flint_emerald.json",
+    "sha256": "9f4656a05bf9f92bc0bf64396f10aa634404ff1eea4166d31cfb757bccf7d2f1"
+  },
+  {
+    "path": "villager_trade\\fletcher\\2\\emerald_bow.json",
+    "sha256": "eb531094422d8334c9c064f60eb4213e66472351ac9cf96716d017ccc48d8f29"
+  },
+  {
+    "path": "villager_trade\\fletcher\\3\\string_emerald.json",
+    "sha256": "1fc966784b32d8ccb4ae0f2871e5bc93012c69f42987eee71ce8466ae83d2b70"
+  },
+  {
+    "path": "villager_trade\\fletcher\\3\\emerald_crossbow.json",
+    "sha256": "512722efde8a35cb6ea17a2521dbbe85f5f717cb702268bc440cea3081aff856"
+  },
+  {
+    "path": "villager_trade\\fletcher\\4\\feather_emerald.json",
+    "sha256": "d9aa0417dfcbb0e32ae1e3d2dd1f475e3735a74ad83ef295ad018608a74a01dd"
+  },
+  {
+    "path": "villager_trade\\fletcher\\4\\emerald_enchanted_bow.json",
+    "sha256": "18a6f8e8ef6602910d5984a2802f8ed852949c04ce62351ea7a6ba48c9877096"
+  },
+  {
+    "path": "villager_trade\\fletcher\\5\\tripwire_hook_emerald.json",
+    "sha256": "a44bee91f1c995e23e3a154e10e0c411dbf907b408464b68095b1ea7b7fa7906"
+  },
+  {
+    "path": "villager_trade\\fletcher\\5\\emerald_enchanted_crossbow.json",
+    "sha256": "79ef65bbe8a4112f5dffeb054c6ee6816257f85a476b7775c984a3645c9e21d9"
+  },
+  {
+    "path": "villager_trade\\fletcher\\5\\arrow_and_emerald_tipped_arrow.json",
+    "sha256": "03eec928209c3583d3185be8866eaabbdcd078c76193a58acdfc7880e66ac9c7"
+  },
+  {
+    "path": "villager_trade\\leatherworker\\1\\leather_emerald.json",
+    "sha256": "1730ce1d031d226d63db72f3c2a7f4432238429e333fa20072a538e2e9638913"
+  },
+  {
+    "path": "villager_trade\\leatherworker\\1\\emerald_dyed_leather_leggings.json",
+    "sha256": "61d974c1f31f0a506c1a8e1402175f2f01be9f76e3f46bb92a00d21cb75c30e0"
+  },
+  {
+    "path": "villager_trade\\leatherworker\\1\\emerald_dyed_leather_chestplate.json",
+    "sha256": "355147cea0c81a9a69af8d885fe548fb3dace1984ef18ca02f91b7a32b1e6148"
+  },
+  {
+    "path": "villager_trade\\leatherworker\\2\\flint_emerald.json",
+    "sha256": "9f4656a05bf9f92bc0bf64396f10aa634404ff1eea4166d31cfb757bccf7d2f1"
+  },
+  {
+    "path": "villager_trade\\leatherworker\\2\\emerald_dyed_leather_helmet.json",
+    "sha256": "e40a0b6ad86ea8f999d3229250de628f8dd2cdd9bc98ff093826705ecf95897c"
+  },
+  {
+    "path": "villager_trade\\leatherworker\\2\\emerald_dyed_leather_boots.json",
+    "sha256": "a1fa6fd6f70382da745db446aebb3f22331fd3b6936a28836db84e1995055e15"
+  },
+  {
+    "path": "villager_trade\\leatherworker\\3\\rabbit_hide_emerald.json",
+    "sha256": "f9715e17da3e267ebb4ef3cb56b21e2af51e65bba4fc596c0e2da83bda151ce9"
+  },
+  {
+    "path": "villager_trade\\leatherworker\\3\\emerald_dyed_leather_chestplate.json",
+    "sha256": "355147cea0c81a9a69af8d885fe548fb3dace1984ef18ca02f91b7a32b1e6148"
+  },
+  {
+    "path": "villager_trade\\leatherworker\\4\\turtle_scute_emerald.json",
+    "sha256": "d7d3565a217638f9a7caac966b5bcf5cce17cd505f60a6625f1c0eb753e9e553"
+  },
+  {
+    "path": "villager_trade\\leatherworker\\4\\emerald_dyed_leather_horse_armor.json",
+    "sha256": "23320e215d7683a9194cf66a8a225d73ed2c667fb7638b98dfe801438b2aca79"
+  },
+  {
+    "path": "villager_trade\\leatherworker\\5\\emerald_saddle.json",
+    "sha256": "73043b4db6a8f01ea3ae2e83de16979e88c11bd0ede983d688cade7408e56fbe"
+  },
+  {
+    "path": "villager_trade\\leatherworker\\5\\emerald_dyed_leather_helmet.json",
+    "sha256": "e40a0b6ad86ea8f999d3229250de628f8dd2cdd9bc98ff093826705ecf95897c"
+  },
+  {
+    "path": "villager_trade\\librarian\\1\\paper_emerald.json",
+    "sha256": "64d16d9e1542c6840b51947894164d0a787064ddf2d57b41ee7d7ad09e59d5ab"
+  },
+  {
+    "path": "villager_trade\\librarian\\1\\emerald_and_book_enchanted_book.json",
+    "sha256": "b70f94f9db164a916fe002b7878b001d534d957288a829a8443f9b27e5f3ecda"
+  },
+  {
+    "path": "villager_trade\\librarian\\1\\emerald_bookshelf.json",
+    "sha256": "bd5de50a21b5c8b0dfe660dee1d8b7c0bff900e32245d3a3b01b2c750beef964"
+  },
+  {
+    "path": "villager_trade\\librarian\\2\\book_emerald.json",
+    "sha256": "a7ec6666a6ad92a73fd59b456a88651a4e1392a294e2a30e5e7bef204034cdbf"
+  },
+  {
+    "path": "villager_trade\\librarian\\2\\emerald_and_book_enchanted_book.json",
+    "sha256": "86d74e642daa9e253cd466a375142f280b281a08835d5c447c7490fdabc8b2f2"
+  },
+  {
+    "path": "villager_trade\\librarian\\2\\emerald_lantern.json",
+    "sha256": "5b57ac7cfa6e315cc9a7fc7fe9e7cf949d7b2263c2c2e182f685a56cd70b4471"
+  },
+  {
+    "path": "villager_trade\\librarian\\3\\ink_sac_emerald.json",
+    "sha256": "29219146c5b5e2a71577f12c924918f06b62f89eab9e17ff5fd27b240e49313a"
+  },
+  {
+    "path": "villager_trade\\librarian\\3\\emerald_and_book_enchanted_book.json",
+    "sha256": "341e5cbb194d1b2db1abc42b781c753876c19a508bdd25ae4606702642960677"
+  },
+  {
+    "path": "villager_trade\\librarian\\3\\emerald_glass.json",
+    "sha256": "9b0875d408583cd4f7473dc72ea51f1da13e1d849fecdf85d458ed4fc6df190f"
+  },
+  {
+    "path": "villager_trade\\librarian\\4\\writable_book_emerald.json",
+    "sha256": "0ebaecfd6467d729ee976a80b57586ef07b73871d537fe838e52677fe88e1897"
+  },
+  {
+    "path": "villager_trade\\librarian\\4\\emerald_book_and_enchanted_book.json",
+    "sha256": "72be33c21406b08c1d3fa50cf30ced7f6d0147a0e1bc9c62df2918b4b9e9e074"
+  },
+  {
+    "path": "villager_trade\\librarian\\4\\emerald_clock.json",
+    "sha256": "82043de0b6c66e13057b2a564deeca07f36bc14457e6aadb1333a14803931342"
+  },
+  {
+    "path": "villager_trade\\librarian\\4\\emerald_compass.json",
+    "sha256": "23ba88f302a7b6004bf6022450d6d1a2a0bb26798d41233be6b59419a1b01c9c"
+  },
+  {
+    "path": "villager_trade\\librarian\\5\\emerald_yellow_candle.json",
+    "sha256": "f4dc10f61b9cd68a7f6662f2edd5eadd203c914f20f5bec0e80b8f2a39daf0e5"
+  },
+  {
+    "path": "villager_trade\\librarian\\5\\emerald_red_candle.json",
+    "sha256": "85c8b5d657df0a4f15424569510045255df486ac13ecb3a090f18ee68822747a"
+  },
+  {
+    "path": "villager_trade\\mason\\1\\clay_ball_emerald.json",
+    "sha256": "4eaea618805d46f31f7c643f1e6429a0f05caf6af2bd00a2bd39f294dc3deb12"
+  },
+  {
+    "path": "villager_trade\\mason\\1\\emerald_brick.json",
+    "sha256": "39822eb4673444b46b0ab42d01d2435a78fc81c13d5b8ed59056716063ec0f59"
+  },
+  {
+    "path": "villager_trade\\mason\\2\\stone_emerald.json",
+    "sha256": "16d5cade2af0a5ebcfadb08dab30d372ed9ea5a7ea6019892976776f396a71d8"
+  },
+  {
+    "path": "villager_trade\\mason\\2\\emerald_chiseled_stone_bricks.json",
+    "sha256": "b4cfd19e63ab5719c0b83caefff56da51b2355bbb227a5186b787e5b5d7b7a21"
+  },
+  {
+    "path": "villager_trade\\mason\\3\\granite_emerald.json",
+    "sha256": "b62fb6ab2e6b81874636bfe5acad9deed787bf305b057da0bf17cf5713b43852"
+  },
+  {
+    "path": "villager_trade\\mason\\3\\andesite_emerald.json",
+    "sha256": "fcdbca9106aff54529a79decceb4661a98d4e938733ae2099ec6a91ea1688714"
+  },
+  {
+    "path": "villager_trade\\mason\\3\\diorite_emerald.json",
+    "sha256": "01db0f54559130b1e7aaca17ef3ed133aad91c77840ee8ec37c3c2b78532ccff"
+  },
+  {
+    "path": "villager_trade\\mason\\3\\emerald_dripstone_block.json",
+    "sha256": "5f362ca31a921fabb137436dcc03a107d605ffd0c778a886d0b848baa6e65263"
+  },
+  {
+    "path": "villager_trade\\mason\\3\\emerald_polished_andesite.json",
+    "sha256": "c5db3e96341ba1ffa7d65630db7e0dbdb83f79efe24452408707984654dfd720"
+  },
+  {
+    "path": "villager_trade\\mason\\3\\emerald_polished_diorite.json",
+    "sha256": "d68615a13ff4b24a6c96c2566ee842323005c3510081db9d7adda1b63cc72929"
+  },
+  {
+    "path": "villager_trade\\mason\\3\\emerald_polished_granite.json",
+    "sha256": "637af8d57bd0daefc08ccd4134f25289201140360c49bfac972db62df9baa840"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\quartz_emerald.json",
+    "sha256": "69cd0db2516e3a92c8d0e9ab8a253aff6398c7b679793beeeb22a1a5380661cc"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_white_terracotta.json",
+    "sha256": "4a7e687a67d8d12bd2edc5a568f74182b8588053fa68a9b10dadbb26cbbb3048"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_orange_terracotta.json",
+    "sha256": "764be1a73ca2c5a2ee38d4b7d7f5e8deba82540f695fe54c330a2bb42c2dfa80"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_magenta_terracotta.json",
+    "sha256": "fd298463fd60fdb3863c08c19d89a2b58779331025f66b77c2ecc1ed95e4c34a"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_light_blue_terracotta.json",
+    "sha256": "2fbd0aad90fe43d7c7d8c03b8ff2c023b4efff439848aa2bce4b735f824497a4"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_yellow_terracotta.json",
+    "sha256": "14de43d20166edda4296a2b93fc8ab7f23cfab11b111d949b7021c99219dbc16"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_lime_terracotta.json",
+    "sha256": "92cedc43df62d6ff28e9fc5a1d6d9fc4c11f846adf6d2b8a49941dda69b74177"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_pink_terracotta.json",
+    "sha256": "8201ec0000d98bb4d7bae3b879cc46c71f078ee09adfc5e0ae6334d33b4bdd66"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_gray_terracotta.json",
+    "sha256": "c43cf19136244f06f09fb4fcac85e80c4fcf05b992e9089ffee5beb0ddc793c1"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_light_gray_terracotta.json",
+    "sha256": "8edc5e302cc8e8a43d4073156a07cf16bea0396b8515bf2fb2ef282727c4832a"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_cyan_terracotta.json",
+    "sha256": "af3227de61f0b755f3da58bdd2021f54e24e839b71fa7f18a70aaa1660e82224"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_purple_terracotta.json",
+    "sha256": "728622f23462edebc0914316d51c8f9f49fd4b54f3dbbbfc6cee0166f3df4a97"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_blue_terracotta.json",
+    "sha256": "9a7b142ddf23ebcea75fea2d21b3b2e319e59fac09c2122316e955aa7763669a"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_brown_terracotta.json",
+    "sha256": "811be8c79d11911d0250b90cbf6ad26429651c2d7ef73b11de4c769d08519449"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_green_terracotta.json",
+    "sha256": "c87538c6bc3b7e64effc08f8bcf48d10f6fdfdba2ee55288e094a2211c9cc67a"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_red_terracotta.json",
+    "sha256": "dcbb7df5e4cc42ba4fd3289b6c838fc4d97136f08c016cb61f0d1c2fc32098d2"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_black_terracotta.json",
+    "sha256": "459a60d69916666d79c84fce32233c4a03f840d2970566e480aaf2403a9899e6"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_white_glazed_terracotta.json",
+    "sha256": "2fdfd50f4ffb2028f4a59249f33302272da759817759355e4b0828e81b2c3222"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_orange_glazed_terracotta.json",
+    "sha256": "5637e472174db46954e06e810ed1d7732f7c43b732a4d5d168ea26558d3c6581"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_magenta_glazed_terracotta.json",
+    "sha256": "36c0e11e5a2bf38506b84bcbdceaa2eceaa4db5e979b555670a547491b6843c2"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_light_blue_glazed_terracotta.json",
+    "sha256": "e717010e0c44f38239bc75ce00aa9daeae37a4812e032d1e3e1adc2f68c9e4e0"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_yellow_glazed_terracotta.json",
+    "sha256": "5c608bdfb371b00dce6ac5ba84c796bb6f1c8bec25b0d1ffe845cd664f5298ad"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_lime_glazed_terracotta.json",
+    "sha256": "3688506206edaa4f95937fbd5b5a2e739f2a3a6938c1bd23dc24ac3f705a8d1e"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_pink_glazed_terracotta.json",
+    "sha256": "db7c4052bf1c4fe4808e9c22fc12c8b129c103c7970e957f9c5ea07a6cbaccb7"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_gray_glazed_terracotta.json",
+    "sha256": "8da6f026664d045947e79a329750f13eb9e74a8f2ba7ca2569d54a5d6e6f728a"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_light_gray_glazed_terracotta.json",
+    "sha256": "e55b8e97a0c8b95d62aed2f13cf0e8da32df8034c41cb01889c258dd3c8e20ad"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_cyan_glazed_terracotta.json",
+    "sha256": "f20932ee5cea4d780ee64d6dfe4ebc6e9fcf3f0ef5efb0a9180b0c6dfc9ca4f0"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_purple_glazed_terracotta.json",
+    "sha256": "7371d24b5b353fc0863840285082b178e86624fe84ece6066aa6028f96c94931"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_blue_glazed_terracotta.json",
+    "sha256": "63b8705a510e32c92029f94ae01ddc3de58c9f094f76252055d5933607fb5e09"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_brown_glazed_terracotta.json",
+    "sha256": "ecf8790dd84eb9127a46c96fc3b3e6afb96c1c0a9e457e0908d5f21ca7fbc1d0"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_green_glazed_terracotta.json",
+    "sha256": "3372d5ff7fd790ceb5dce9a00813fcd70963f97203cb2e9fd78e724aed4c9f47"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_red_glazed_terracotta.json",
+    "sha256": "7db789beae231ed68c8623a5c6733be885bf5ac37ac5cc74a0253965d98421b8"
+  },
+  {
+    "path": "villager_trade\\mason\\4\\emerald_black_glazed_terracotta.json",
+    "sha256": "66b86a28d83b407ae5a9423a9cc973f4ae47c95d4c7c76c11ee582737880a8cd"
+  },
+  {
+    "path": "villager_trade\\mason\\5\\emerald_quartz_pillar.json",
+    "sha256": "3fd77dabdb4211a2098058a15c944c7c15913e60d4c005d9f724fd4d8371ca7b"
+  },
+  {
+    "path": "villager_trade\\mason\\5\\emerald_quartz_block.json",
+    "sha256": "8f2c65ec8e5d6f4582f87de4e9ece03377e3862be54b4ac46758619592500f34"
+  },
+  {
+    "path": "villager_trade\\shepherd\\1\\white_wool_emerald.json",
+    "sha256": "11b5d76ad4ce55e549efc4440e504d45f0a568801728cc3c0cb962383c346514"
+  },
+  {
+    "path": "villager_trade\\shepherd\\1\\brown_wool_emerald.json",
+    "sha256": "63ac30648c1b314067f6a6f334e3c3090bdc26b75cabb5cc9920219e8d7bbeaa"
+  },
+  {
+    "path": "villager_trade\\shepherd\\1\\gray_wool_emerald.json",
+    "sha256": "3fe1cc9ac2cca253d5568a9df9546c1599073bcfb4466897532eb4a1cb86ff9f"
+  },
+  {
+    "path": "villager_trade\\shepherd\\1\\black_wool_emerald.json",
+    "sha256": "ced71aad227ef90341cdaf4010eb2d4d5bbd65a9268b0dc73ebb7242eb8140c5"
+  },
+  {
+    "path": "villager_trade\\shepherd\\1\\emerald_shears.json",
+    "sha256": "4318ca83a0da5099ca8a945f1513543a9ae14c58d084dbb0aac36d2529fb091c"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\white_dye_emerald.json",
+    "sha256": "6826c24fc5ae139a0ace5b51b5de130debdc364840d9c1970d496f37c2b76893"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\gray_dye_emerald.json",
+    "sha256": "71e6dd9d0355f2f1203490af3d7e92aefe0eaf39b37d9d3dad2b0d626f016261"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\black_dye_emerald.json",
+    "sha256": "1201e58648116af4e0f60371de53509d74aa604fd2d0df0fc0822b4c0dbc6ca9"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\light_blue_dye_emerald.json",
+    "sha256": "c18e6e04f65d53786b3aa85f7cda3eeb9f266811f86d525a6302db84fccf247f"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\lime_dye_emerald.json",
+    "sha256": "c6047711c46ad5ad4f2acd6bed07a88e0367ae346b869bbaa2dab7f14543e13b"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_white_wool.json",
+    "sha256": "72b4c64def305e4e234a11d48c9d35eeed986b5f43f5afcb951b099e10a81d0c"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_orange_wool.json",
+    "sha256": "be8c4001beacbed18339d512b3271fd024fe783e47fb6e1dd1f76b348306ced6"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_magenta_wool.json",
+    "sha256": "7410e05499d76b25fe0257e9d5b477b357bdee9a417894b4597f8e88daea588d"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_light_blue_wool.json",
+    "sha256": "689b946e571cc17bc85edae2b846809b59685adcbcd03ca5e11e450165ae4e2b"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_yellow_wool.json",
+    "sha256": "3c578ce28b902b45eef27fb59001ee0a93e51dc5af06224657df115cf4431e14"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_lime_wool.json",
+    "sha256": "ed9ebaa0953091329c4db73315862ee580c9ad417d55be268075b8a7086870a9"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_pink_wool.json",
+    "sha256": "256824e646f04530817de32ccf60e8b9cdb755ad133c1b5f4fbbf5d9454e8aa8"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_gray_wool.json",
+    "sha256": "d5b2bfb1a665352a7650634d83cef368b40b3d44cc345a45c1b2d91d34c86edc"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_light_gray_wool.json",
+    "sha256": "fd06529ed9d99d49b51e90bf8ef031b2677d5a5a346a3522ef4984a32c0abfa0"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_cyan_wool.json",
+    "sha256": "afb4158794720432d63175be3c85290bab28861385b3cbf409a9fbd3f322e9fc"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_purple_wool.json",
+    "sha256": "6d2a324207fca63c9dd3dcbf8111211a79ee62a49a180387bd39480237dfe402"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_blue_wool.json",
+    "sha256": "0bcbdfe588fb9247a6dfb20d8db40084850e6694bdd1d3b1bd501dbb63d4fe1f"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_brown_wool.json",
+    "sha256": "34ed4bf3b75bfaa92c3beda94164fdd61b0e67f564da52b34eeca67459410108"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_green_wool.json",
+    "sha256": "e6ce01bd37ea89b302bedc3af30b741b49d9733a3a0c08fe2e939ba8ade70182"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_red_wool.json",
+    "sha256": "01e89cdb527e50f7823449683551cefc99720d4a9f53488d42031951b242eaf7"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_black_wool.json",
+    "sha256": "bf419424f180ed7be0f9e1d7f15160514783e1b20e937980686ae37ae3dd1ec6"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_white_carpet.json",
+    "sha256": "56f126897f59ff6611421881efc43fe375c01dfef16157341c972a016fed51f3"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_orange_carpet.json",
+    "sha256": "a58adb50df18ad8bfd130d9516e929d751d70bb5cf35bc035b7df31fd2fff932"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_magenta_carpet.json",
+    "sha256": "2fd86e719feb29842762c6e19c72f691ec3bfeafc201fc9095ecf44a7da45519"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_light_blue_carpet.json",
+    "sha256": "54f0f94f32769b4603d6d0e4657d72400d24ce75f67f5dcea258ee272c15cacc"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_yellow_carpet.json",
+    "sha256": "fe2014ba7c58a48c2f68cf41bf292d2cfd626ffa4cc30d205627ed717be79024"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_lime_carpet.json",
+    "sha256": "3993ced4f07bb2bf5ad1a3d52e48201ad549e644f3151b2ad90ab3cb041e4c32"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_pink_carpet.json",
+    "sha256": "598432bc4eee3fa8ab09a2b9b4b04a79fd0d693533010f09d2932bdb5f0c87f5"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_gray_carpet.json",
+    "sha256": "376b4d9987fe42a84f17906b4421eef8ea452ffdfac93a5ee3d7a93b1713d94a"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_light_gray_carpet.json",
+    "sha256": "da441a4cba7b346c5359fdc9e91890b105f12951c2c1ec9356068ef20a75eded"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_cyan_carpet.json",
+    "sha256": "68d346bca471ceb48a6014b8fed6bb1e7002a5d6e1159ec4f081afb087db87fd"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_purple_carpet.json",
+    "sha256": "063e5753088216ab48bdba531a944df07debe3b7688bf3c318aa8dcfa5252211"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_blue_carpet.json",
+    "sha256": "e6666455f2a7fb6cb10c6f6375a54490850fa6c582aff0f9af8b071b0e305d4d"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_brown_carpet.json",
+    "sha256": "250bf79b456e269462859d2632773f8bfd2b4499cc1f02c1ccf0e4e75a6e1748"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_green_carpet.json",
+    "sha256": "7e5c8913782a7c52a24c7d41b425b8cc44f05bc3661ee0f5fc628f341e7d571a"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_red_carpet.json",
+    "sha256": "4204d581515df15bd382cd4cf9dce56874dd04d246ab00813355f2f0ee39928e"
+  },
+  {
+    "path": "villager_trade\\shepherd\\2\\emerald_black_carpet.json",
+    "sha256": "9d4aac1f6c6fc3c6510d273af342ca975117d09bec42a7157a853ca8574bc002"
+  },
+  {
+    "path": "villager_trade\\shepherd\\3\\yellow_dye_emerald.json",
+    "sha256": "27d9c48edc4477032300a133f8155407b6af65aeedba9f2c728f366c9d76e2cb"
+  },
+  {
+    "path": "villager_trade\\shepherd\\3\\light_gray_dye_emerald.json",
+    "sha256": "120526f27a551cd5c62921ffa2ff0b630b2edc46c8a16cb875a627ccb4d54f32"
+  },
+  {
+    "path": "villager_trade\\shepherd\\3\\orange_dye_emerald.json",
+    "sha256": "95642d22d6bf7922f95ca31449a1ace6df22196d75bce554a9507f917a7263ac"
+  },
+  {
+    "path": "villager_trade\\shepherd\\3\\red_dye_emerald.json",
+    "sha256": "1a5b9531becdd44cd74c746f12e84a3665bcafd27f3360b8d00f1a9e9cdfde4c"
+  },
+  {
+    "path": "villager_trade\\shepherd\\3\\pink_dye_emerald.json",
+    "sha256": "524d60260c9dbb221f74f3a0b743c2850e12a5c553aac2462820ce7f38a4241f"
+  },
+  {
+    "path": "villager_trade\\shepherd\\3\\emerald_white_bed.json",
+    "sha256": "176ff73eebac3f5e866b53b06202a19aa0d49985971d5b74dd310ed84a3504c1"
+  },
+  {
+    "path": "villager_trade\\shepherd\\3\\emerald_orange_bed.json",
+    "sha256": "663f0b8444c91bd9b8ab002527c753dfde8611353ff242d54574ff645ca16c64"
+  },
+  {
+    "path": "villager_trade\\shepherd\\3\\emerald_magenta_bed.json",
+    "sha256": "49d64f5a54b1950372bd4a56f0aacb9b77da75ef1cba2b732b97489199be68e0"
+  },
+  {
+    "path": "villager_trade\\shepherd\\3\\emerald_light_blue_bed.json",
+    "sha256": "f3b5606c945a8c6d4c64b1c6aed7edcba7e497bed0036644bfff5a025d646709"
+  },
+  {
+    "path": "villager_trade\\shepherd\\3\\emerald_yellow_bed.json",
+    "sha256": "78cda6eb13478d1d1acbd8a2f133fcabe4e60456dee003c0b5c94734f795affe"
+  },
+  {
+    "path": "villager_trade\\shepherd\\3\\emerald_lime_bed.json",
+    "sha256": "fb5d9326d24827e780d035d92aa973a17625e783454e16618934ba13e64402f9"
+  },
+  {
+    "path": "villager_trade\\shepherd\\3\\emerald_pink_bed.json",
+    "sha256": "50be012637315a9e89485c609f66d9aa039b4d2557cc79e046463cf0fe79d9e9"
+  },
+  {
+    "path": "villager_trade\\shepherd\\3\\emerald_gray_bed.json",
+    "sha256": "462fdd7aadb2851d478f0dadf6cffbec29c5bdedc0231bbce93aed4029282d77"
+  },
+  {
+    "path": "villager_trade\\shepherd\\3\\emerald_light_gray_bed.json",
+    "sha256": "b83b093420c6c149361ff5ef5af6ba215df9f99bb0d3beb1ae7833fcd71683c1"
+  },
+  {
+    "path": "villager_trade\\shepherd\\3\\emerald_cyan_bed.json",
+    "sha256": "eb960aca7c83816c23348177115cde88faf3b49b450139ff7387f4c73276b4f9"
+  },
+  {
+    "path": "villager_trade\\shepherd\\3\\emerald_purple_bed.json",
+    "sha256": "f080b206969b83436a195f744589e3ca5ea833863116899938f37f1aa6fbfb88"
+  },
+  {
+    "path": "villager_trade\\shepherd\\3\\emerald_blue_bed.json",
+    "sha256": "2e0351d83e205be7ff89345f86e0acfd95d46ee904a9130f87626759c6229a62"
+  },
+  {
+    "path": "villager_trade\\shepherd\\3\\emerald_brown_bed.json",
+    "sha256": "92a373dc5c943b03157181c95bf57bebb5c959eac9863d637867859aedeea91e"
+  },
+  {
+    "path": "villager_trade\\shepherd\\3\\emerald_green_bed.json",
+    "sha256": "2254bbd8d7e0645b25a811cadf16c34af9aa1da2f6fa12b78ce431aab4c9d900"
+  },
+  {
+    "path": "villager_trade\\shepherd\\3\\emerald_red_bed.json",
+    "sha256": "d3328f0e4659e19ab5fc231983824f5f9da35eb7b5f8460593f9c46233a14f1d"
+  },
+  {
+    "path": "villager_trade\\shepherd\\3\\emerald_black_bed.json",
+    "sha256": "55557a61fa07a13fea152d416ba61243c524138ed6b8ca2d7687c7edcf061785"
+  },
+  {
+    "path": "villager_trade\\shepherd\\4\\brown_dye_emerald.json",
+    "sha256": "62e4262333d97b4d17c425451d55f6104e7d664ecb00e4d97a45ccb5e639c4b7"
+  },
+  {
+    "path": "villager_trade\\shepherd\\4\\purple_dye_emerald.json",
+    "sha256": "d7dfad091c0a6c00585adc841b560fdb0738ed4e6b211fe84cb45149af3f13cb"
+  },
+  {
+    "path": "villager_trade\\shepherd\\4\\blue_dye_emerald.json",
+    "sha256": "56e1d1146b21b928aa5f027ced3623461f5e1ba054798eb86fcfb54142695a0f"
+  },
+  {
+    "path": "villager_trade\\shepherd\\4\\green_dye_emerald.json",
+    "sha256": "b8b43b6d6c5e80f1819b5b9b474f89cadd65f70cf9114bbedb20f29c2c2bf4f9"
+  },
+  {
+    "path": "villager_trade\\shepherd\\4\\magenta_dye_emerald.json",
+    "sha256": "2cf014d4683780f826e6c9b2d1e11971d2a4219805cca167a465014e0e545e02"
+  },
+  {
+    "path": "villager_trade\\shepherd\\4\\cyan_dye_emerald.json",
+    "sha256": "67001cbac3f52b62816a49c2f289a099bb797afd34e07844de2ebb3c4327ae36"
+  },
+  {
+    "path": "villager_trade\\shepherd\\4\\emerald_white_banner.json",
+    "sha256": "aa005da1839f6b3dabe601201e6edec6959f28462d3588e35cd1d0fe766e92b8"
+  },
+  {
+    "path": "villager_trade\\shepherd\\4\\emerald_orange_banner.json",
+    "sha256": "762c214223f8a309d33cfdd82484c24d37f860533071ff4bdbe5490f64cea30a"
+  },
+  {
+    "path": "villager_trade\\shepherd\\4\\emerald_magenta_banner.json",
+    "sha256": "7a8082b628da40d38b7f21ae19b4e1cf0b00f38a131b48e1b89c2090a300dc64"
+  },
+  {
+    "path": "villager_trade\\shepherd\\4\\emerald_light_blue_banner.json",
+    "sha256": "21af7f2f5fce790d685a7bb6650fb4b5c9dbf0c749a7c67609f77ad8b00e5203"
+  },
+  {
+    "path": "villager_trade\\shepherd\\4\\emerald_yellow_banner.json",
+    "sha256": "a97b5f91ccdc5579a058fc92d5c8414d51aca9bcf595b558b56656f8c998853f"
+  },
+  {
+    "path": "villager_trade\\shepherd\\4\\emerald_lime_banner.json",
+    "sha256": "c250b52e4818b6435f78b5d472ef3247dc3d8d205f04feb3df2fe248e9bab1fd"
+  },
+  {
+    "path": "villager_trade\\shepherd\\4\\emerald_pink_banner.json",
+    "sha256": "5b75683b04393809a68b645c337ff32edf51932a5cd45248b459db68ab6d5e82"
+  },
+  {
+    "path": "villager_trade\\shepherd\\4\\emerald_gray_banner.json",
+    "sha256": "71362439e61583f24e054a83fc8408e8bdd3cec94bb6e1b0ba716948b9cd395e"
+  },
+  {
+    "path": "villager_trade\\shepherd\\4\\emerald_light_gray_banner.json",
+    "sha256": "6cad357d7ad05ee78fbfa6fc857543f24753a5cf758a20cdea887edd86fbc3d5"
+  },
+  {
+    "path": "villager_trade\\shepherd\\4\\emerald_cyan_banner.json",
+    "sha256": "b7770ce4c873261abb76be5940498929dd30cbe922dde5ead0b3f8afc9ece7a7"
+  },
+  {
+    "path": "villager_trade\\shepherd\\4\\emerald_purple_banner.json",
+    "sha256": "d31b56e468ffaa6660b745881a315a1d9a98744caf63a6f0125417aff62fef7b"
+  },
+  {
+    "path": "villager_trade\\shepherd\\4\\emerald_blue_banner.json",
+    "sha256": "52dae9f513ad5bd128e75cd255f981a467a49a18de6fed3618df5a81ec104159"
+  },
+  {
+    "path": "villager_trade\\shepherd\\4\\emerald_brown_banner.json",
+    "sha256": "bba7ca41880f5ab83c87dc903dc700f31e0258c0f73a8a3072f646d12eb95cb7"
+  },
+  {
+    "path": "villager_trade\\shepherd\\4\\emerald_green_banner.json",
+    "sha256": "edf20db30025209c63c966b4063649e9a13eda3e1a53faac31a2068d3f367e0a"
+  },
+  {
+    "path": "villager_trade\\shepherd\\4\\emerald_red_banner.json",
+    "sha256": "673e8a278743341fa3bc04e51cb2165c238a124ea6e3cd2dc974eadc289a5d1d"
+  },
+  {
+    "path": "villager_trade\\shepherd\\4\\emerald_black_banner.json",
+    "sha256": "2f58f95ce39a12298a22ede61a4d7d3364392c8a4b6e7f5e45a746f559f7ceb9"
+  },
+  {
+    "path": "villager_trade\\shepherd\\5\\emerald_painting.json",
+    "sha256": "00960da3bfce7ea80ce67b8376d04e0dd5b7e12a46a7c490cecbcf8a1caa253e"
+  },
+  {
+    "path": "villager_trade\\smith\\1\\coal_emerald.json",
+    "sha256": "b2f1406922fbba6473ee47c74a1f2403a39fe5d1d8ff431c6fd1bda1d16552fa"
+  },
+  {
+    "path": "villager_trade\\toolsmith\\1\\emerald_stone_axe.json",
+    "sha256": "16847ada7bc73e258572d0aabf7be58355e1b3cf0f1fdca475998536e779cc23"
+  },
+  {
+    "path": "villager_trade\\toolsmith\\1\\emerald_stone_shovel.json",
+    "sha256": "f45de175b043696b8cf1411257a5d875c96c0afe8bb64cc061fee6359f7601aa"
+  },
+  {
+    "path": "villager_trade\\toolsmith\\1\\emerald_stone_pickaxe.json",
+    "sha256": "fc2b89d91d71f2b73ae2d39b77036e778d77ad178d7aad75aeda8ddf272d55b4"
+  },
+  {
+    "path": "villager_trade\\toolsmith\\1\\emerald_stone_hoe.json",
+    "sha256": "e985d9ffcd52eac7fd426dedccf175dbe4cb0a1deb0a479beb2186dad2bff5be"
+  },
+  {
+    "path": "villager_trade\\smith\\2\\iron_ingot_emerald.json",
+    "sha256": "561bc0ab7443dacec55c09bf9f7b935de010c0ab76150fbb4d0e0e1967b35cd3"
+  },
+  {
+    "path": "villager_trade\\smith\\2\\emerald_bell.json",
+    "sha256": "73ba17c34d18f132c82aeb87b1b2bcd80089ff6c02b30d1a54243eb7d82ed996"
+  },
+  {
+    "path": "villager_trade\\toolsmith\\3\\flint_emerald.json",
+    "sha256": "f7b0d78280b01cf3d3d27c246ac92cd3bf9f5bfcc22248384ae6bf6066777ed0"
+  },
+  {
+    "path": "villager_trade\\toolsmith\\3\\emerald_enchanted_iron_axe.json",
+    "sha256": "3f4c8c3d2fd1ba1e2477131a30ff6299e533219af83055788f44b6d73bf85e84"
+  },
+  {
+    "path": "villager_trade\\toolsmith\\3\\emerald_enchanted_iron_shovel.json",
+    "sha256": "ece2b496a3617d15919b683beb7954b9a01719134a71687e69c9a96d730d110a"
+  },
+  {
+    "path": "villager_trade\\toolsmith\\3\\emerald_enchanted_iron_pickaxe.json",
+    "sha256": "2f7f2cdda25fe94c8045c8aec86715e4bc17584e73dc8e967ca527b6bcb1bd3e"
+  },
+  {
+    "path": "villager_trade\\toolsmith\\3\\emerald_diamond_hoe.json",
+    "sha256": "1044f9db6d20aa238d8a36c869f7f9782d82d55ec1d7a8ae8a190d9207446671"
+  },
+  {
+    "path": "villager_trade\\toolsmith\\4\\emerald_enchanted_diamond_axe.json",
+    "sha256": "9b67acdd1234d4922d2fdc0e07c2446ef41642e6ffa5105244c0f3518b3d1bdf"
+  },
+  {
+    "path": "villager_trade\\toolsmith\\4\\emerald_enchanted_diamond_shovel.json",
+    "sha256": "ac50ae9cae6e065b0bc125ed1e72d019cc04500230a13bc47642ffa3aad6ef99"
+  },
+  {
+    "path": "villager_trade\\toolsmith\\4\\diamond_emerald.json",
+    "sha256": "2c0975388db262ed9149ff8d33b460247626e827f5a183c654d670a08b049311"
+  },
+  {
+    "path": "villager_trade\\toolsmith\\5\\emerald_enchanted_diamond_pickaxe.json",
+    "sha256": "967ee63289bd9f7ca304a00d96ce034040ee614872097329fac58ae71739c4d7"
+  },
+  {
+    "path": "villager_trade\\smith\\1\\coal_emerald.json",
+    "sha256": "b2f1406922fbba6473ee47c74a1f2403a39fe5d1d8ff431c6fd1bda1d16552fa"
+  },
+  {
+    "path": "villager_trade\\weaponsmith\\1\\emerald_iron_axe.json",
+    "sha256": "45574a6ebdd3ce4ba7580d76b091e06a98ac4f2b5c0c27606e7da49cac263256"
+  },
+  {
+    "path": "villager_trade\\weaponsmith\\1\\emerald_enchanted_iron_sword.json",
+    "sha256": "806aaf21e5c69c9c1352c4f874d70c22777853692b7989ffa5d7609e41756ff0"
+  },
+  {
+    "path": "villager_trade\\smith\\2\\iron_ingot_emerald.json",
+    "sha256": "561bc0ab7443dacec55c09bf9f7b935de010c0ab76150fbb4d0e0e1967b35cd3"
+  },
+  {
+    "path": "villager_trade\\smith\\2\\emerald_bell.json",
+    "sha256": "73ba17c34d18f132c82aeb87b1b2bcd80089ff6c02b30d1a54243eb7d82ed996"
+  },
+  {
+    "path": "villager_trade\\weaponsmith\\3\\flint_emerald.json",
+    "sha256": "8380c42ec375c31558b75a85b2706658041026d4f545ca46b0149ab022fe9aa4"
+  },
+  {
+    "path": "villager_trade\\weaponsmith\\4\\emerald_enchanted_diamond_axe.json",
+    "sha256": "9b67acdd1234d4922d2fdc0e07c2446ef41642e6ffa5105244c0f3518b3d1bdf"
+  },
+  {
+    "path": "villager_trade\\weaponsmith\\4\\diamond_emerald.json",
+    "sha256": "2c0975388db262ed9149ff8d33b460247626e827f5a183c654d670a08b049311"
+  },
+  {
+    "path": "villager_trade\\weaponsmith\\5\\emerald_enchanted_diamond_sword.json",
+    "sha256": "c4cc4e68b13e44b793ca0e83f277138b94e792ae222d4c690928942e9798f6fe"
+  }
+]

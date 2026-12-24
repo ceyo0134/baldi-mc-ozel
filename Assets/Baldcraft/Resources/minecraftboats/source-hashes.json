@@ -1,0 +1,140 @@
+{
+  "version": "26.3",
+  "method": "Executed decompiled BoatModel/RaftModel construction methods with shared recording builders",
+  "models": 4,
+  "textures": 22,
+  "sources": [
+    {
+      "path": "net/minecraft/client/model/object/boat/BoatModel.java",
+      "sha256": "d0bf3889807c824ede148469ba76384b1a9239dc7ed11d171ef90ea9974dbac3"
+    },
+    {
+      "path": "net/minecraft/client/model/object/boat/RaftModel.java",
+      "sha256": "84943da3971e6830a469b14d0791cd4ba89b4061086b4bebb38fd6a5ffd83835"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/boat/acacia.png",
+      "sha256": "ba0c0720f6993575ce379bfa4c3229d7b85ec73c6f38d96ffec37d1770cfd558"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/boat/bamboo.png",
+      "sha256": "fe50c6320feabac8614fe08f1a02cf10da216f58d6fc51ffd62004d97a10e8d7"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/boat/birch.png",
+      "sha256": "90e112de4e107a4fb2c2de3926e8872751c3d50edd60618c40bb380d6593207e"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/boat/cherry.png",
+      "sha256": "1621592f4cb165cdc7c1c1bb3ff16ccc294db7a26edd8563504165da092db02e"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/boat/dark_oak.png",
+      "sha256": "ed6fd2067aae3454e7b7349fbaeecc5d51c1c02ba64a6f23c251ea41e9e9df3f"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/boat/jungle.png",
+      "sha256": "d86ca4c35b124e72eb5cf1dab925a2626e15f8bc72d98fa4ce2a7436fbb0b9d0"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/boat/mangrove.png",
+      "sha256": "8c3375e7018b72fd3131a48f8a8922e47152d7a1799f46fcb96c1fefa74f0814"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/boat/oak.png",
+      "sha256": "784673132d846fd5fe9f89d9cc5a8e4e9475611826fc69407ee4f21c9a969253"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/boat/pale_oak.png",
+      "sha256": "48f28affb2b81863cec5abbbb7a0bd01bd2ad80f38e31306f37bf72b1be5b7e5"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/boat/poplar.png",
+      "sha256": "fd25f39bbc121fc08c120c3cf22f6dadcce8dd9de6e934a91040408575d6f167"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/boat/spruce.png",
+      "sha256": "43bd4ed4789f1645dfb3f7aa32ee61b0ac3d9e94e8c575a4213f787c8943eb6e"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/chest_boat/acacia.png",
+      "sha256": "5c1d45ccd33b05113ce33c2a1647fb1be084762f29f2cecd3895d75a0e34db0d"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/chest_boat/bamboo.png",
+      "sha256": "694cc738b84d94b68de51b7317230cb39920e82102f42e785cb1fd2e464bc4b6"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/chest_boat/birch.png",
+      "sha256": "1173a6d59de7bcbf1731c8d1002329fee62c64133bf1518757dc498087aa3cea"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/chest_boat/cherry.png",
+      "sha256": "4c9380f7267212ddc7e2f8365631cb074c3caa1362c771b3306bee993b3bf38f"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/chest_boat/dark_oak.png",
+      "sha256": "a75f3190593639443893ef6cfcf184806c0179e002743afffed6be1fcaee16cf"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/chest_boat/jungle.png",
+      "sha256": "05c69e7f31f035edb49c908fc4c325c1f25241c4ee96684173d6bc2f266ff5ed"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/chest_boat/mangrove.png",
+      "sha256": "a26a625082fa43dad43d8796c32ba3e80c7c6700277030a56f4176c9f1afb693"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/chest_boat/oak.png",
+      "sha256": "83ec5ce1098be728b173ba464b6934fbbece3b9d4a9a6fafd5389c4ab546a96e"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/chest_boat/pale_oak.png",
+      "sha256": "fe2dc53d7168a7ad83dbb076d47c4017e182c26465d52e5111dbe8a944e757b3"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/chest_boat/poplar.png",
+      "sha256": "1db1ee8500c12ce4bf7e5a99f02a9735357ab26a05c33b1d0fc08ffd9d48bcf4"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/chest_boat/spruce.png",
+      "sha256": "d9a5e787be2935ade6b21fb81d8955a4100772d8868e19c0899baed1d9ff6bd1"
+    },
+    {
+      "path": "net/minecraft/world/entity/vehicle/boat/AbstractBoat.java",
+      "sha256": "bb16233f2d951916fcb1dc9fb63e9c3443d83393c356dc0e972df7bba4de820a"
+    },
+    {
+      "path": "net/minecraft/world/entity/vehicle/boat/Boat.java",
+      "sha256": "96a5e0a43d8f0e70c15056b1bde9a33e694f27f98cbafad83f8f0371ff13285b"
+    },
+    {
+      "path": "net/minecraft/world/entity/vehicle/boat/Raft.java",
+      "sha256": "7a8a7ee1265072bc2bb92c11f1f5275d5f45ffd8b461d335224705b7e36a81fd"
+    },
+    {
+      "path": "net/minecraft/world/entity/vehicle/VehicleEntity.java",
+      "sha256": "207940799f1c08d8870bec10f9392a248c0de7d786b11132e1d8519860726d87"
+    },
+    {
+      "path": "net/minecraft/world/item/BoatItem.java",
+      "sha256": "655330ad36dd62c9568cba0c78f06de704c750b89b23a09c2c4e3d37b8c476fc"
+    },
+    {
+      "path": "net/minecraft/world/entity/EntityTypes.java",
+      "sha256": "ba1ff068b2d534c95a95a876de811f7feaec14df80d5a143f02d52936cc7909b"
+    },
+    {
+      "path": "net/minecraft/client/model/object/boat/AbstractBoatModel.java",
+      "sha256": "2b8b46bfaacd537ea778adc86ea8ccfff5e29433f4abdefc2728bd00d2d7d0e1"
+    },
+    {
+      "path": "net/minecraft/client/renderer/entity/AbstractBoatRenderer.java",
+      "sha256": "7844869b9f66285f78e51399b01c282cd68a792cb3b4d223f505a275b7c01f7e"
+    },
+    {
+      "path": "data/minecraft/tags/entity_type/cannot_be_pushed_onto_boats.json",
+      "sha256": "a7df5aa3aaa5515720c4f326947573173ebb33cebf359d8fa426e491d8256655"
+    }
+  ]
+}

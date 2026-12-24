@@ -1,0 +1,965 @@
+{
+  "version": "26.3",
+  "method": "Executed decompiled model construction methods with recording builder stubs",
+  "sources": [
+    {
+      "path": "net/minecraft/client/model/animal/golem/CopperGolemModel.java",
+      "sha256": "50a78e3fa84134e183c2214ffe326ee025c214bc0b654b435b05819e2fd7af3b"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/slime/SmallSulfurCubeModel.java",
+      "sha256": "7f55daf06f3d27acfec9b88a6f6560530941312ead7abb50460f9025c6f4ae5d"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/slime/SulfurCubeModel.java",
+      "sha256": "4338a3d196ea9f21df4659eeeb7f12f271914e5bd2c66cbaaa806ab8138adb13"
+    },
+    {
+      "path": "net/minecraft/client/model/object/projectile/ShulkerBulletModel.java",
+      "sha256": "84d7cd36f24fb876501c19ddcaafd76e769f2c035daae09d18c5d772c8b06cc1"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/camel/CamelSaddleModel.java",
+      "sha256": "bf85473dbfae878c059794a966671ca429d3df2319ad2bad717d7cf933764cc0"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/nautilus/NautilusSaddleModel.java",
+      "sha256": "f2951647b77ec82e78edd9bb3a652791d021987adeb996c5724d25c37ddb324b"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/nautilus/NautilusArmorModel.java",
+      "sha256": "986d5c2ba6b443cc2bfd7c61e7284201816fe2cb69e65409c8948cb5364cfd8e"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/bee/BeeStingerModel.java",
+      "sha256": "784ad631039fcdb1aaf8d901881aeaa9247f1769fb0d39ebc3586c51bdbd1b2e"
+    },
+    {
+      "path": "net/minecraft/client/model/player/PlayerModel.java",
+      "sha256": "ed9e8c877e580400c7b0074a184cacef4a3ccab88418cab01336e71678f9a9d1"
+    },
+    {
+      "path": "net/minecraft/client/model/effects/EvokerFangsModel.java",
+      "sha256": "74181b364ba6d8b2300529781d525b4aba82d0e30421e15e82ce21ec1d893355"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/allay/AllayModel.java",
+      "sha256": "0ca752dff0b90dc90839efe2893ba9fe3322deafa3f9b0521243e9560a0e65f6"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/armadillo/AdultArmadilloModel.java",
+      "sha256": "dabb1759aa4b7bb5c967081bb8b8afded7e7983add76ac41013217a377ff01a1"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/armadillo/BabyArmadilloModel.java",
+      "sha256": "1f87a430d90573f83c06ac25ef1593df20e3ce3a27f57d76e51a9e8e51723540"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/axolotl/AdultAxolotlModel.java",
+      "sha256": "5ecc1594fc84ea14abc45266ff5079b6a4e6e8aeecfed2ea43d9e5691ac7aca2"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/axolotl/BabyAxolotlModel.java",
+      "sha256": "b89700a43351395484f98ceb6e37375a3ef3da3cf5f913d3db861d8583fa9043"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/bee/AdultBeeModel.java",
+      "sha256": "29c13d89a6d57c0cdb815e865bf48a75bbbd2b16c2f5febdc21f4344164f63b2"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/bee/BabyBeeModel.java",
+      "sha256": "9a48ccb27a7d55cdf6312388c33a4bb97710a7b9238833e2ae4c4ef71b1d042d"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/camel/AdultCamelModel.java",
+      "sha256": "e731cde54ac70512674b125e8dc518c2ce9e355047255ac68fb4e8992c865d4a"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/camel/BabyCamelModel.java",
+      "sha256": "86b8f5f1ce0cc4415ad3d27bcc667faf6e164371663d248fc4e861200f26e8bf"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/dolphin/BabyDolphinModel.java",
+      "sha256": "d0ec466b824e786dedd0dc1c25d62ec340568e13799131330c155cc3a01fbe8f"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/dolphin/DolphinModel.java",
+      "sha256": "365789e9132435ff7c8e4426b6f8ab8205c697f5d267c033092146fc87f160aa"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/equine/AbstractEquineModel.java",
+      "sha256": "2efda34efc8d8b5797c11c099da31778624b270499514ccfc4f5acca3a754c86"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/equine/BabyDonkeyModel.java",
+      "sha256": "55d3eae767754b8dd9628fdc6b4baab5a85af24b883e98dad32ebfb0bb8a27e6"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/equine/BabyHorseModel.java",
+      "sha256": "a746db6477ca5a1150ebab92ccb6fa6e8b6f9581a6f8f7d8c56b625ad0e8c346"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/equine/DonkeyModel.java",
+      "sha256": "ab814d502dc6a0ea05b40e40a78ed66499e9443d198f90dcae4e09aa6d3bff49"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/equine/EquineSaddleModel.java",
+      "sha256": "3f1e5fbf6f407bd7576d2d3212be267cc424740e6edca29b55b1b22bcff3cd24"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/fox/AdultFoxModel.java",
+      "sha256": "5cdc99603e7ac0511f093bfee6996bb94995abdfaf31bd67e0b307ef32786141"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/fox/BabyFoxModel.java",
+      "sha256": "3ef4e8fe4372fe9b8cd21713da66d947e997d1bd74ebe2827400d1a497c3e91e"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/frog/FrogModel.java",
+      "sha256": "f334a1edfe0ec2d21dd46352692036bfb33108e83539fdee9452f6a492d0cb64"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/frog/TadpoleModel.java",
+      "sha256": "5a35cd163150cf743d566ba94cbafba4be4620cfbe7a3869f64e1f09d5d2553e"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/nautilus/NautilusModel.java",
+      "sha256": "9169edd710b63d622b26d0970c6bb18cc0f1bafb47524aad4320207166581616"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/panda/BabyPandaModel.java",
+      "sha256": "df09a1b9bf5cfb44f9f706d4902996ac934c403a4352a19ebe7183e95b68b800"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/panda/PandaModel.java",
+      "sha256": "9fb0b9f22f7802e32b840cfc7065939550833df3058a32a33a76bc5573fc1a90"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/parrot/ParrotModel.java",
+      "sha256": "75972b998562719c2105ff4b2bbb045291fec671bcb5643bd4e5d003050b9e05"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/polarbear/BabyPolarBearModel.java",
+      "sha256": "2c5d2f813eefa8ae31e2c2584fedc85f0131318c64d29c32200df03fac96231a"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/polarbear/PolarBearModel.java",
+      "sha256": "f341047c4117b5c7095f750a1fd2a1fcbb7c952eab2ca4b67a98a3f6bb4ea43d"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/sniffer/SnifferModel.java",
+      "sha256": "a5d377b0302419a69e41af496c152a7515a247490044509bf760eb5b17b84f38"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/sniffer/SniffletModel.java",
+      "sha256": "d308cb37ae6c5bbb8e35d7b50f4384357ae3aa5e76f75771437e5fe747742e62"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/turtle/AdultTurtleModel.java",
+      "sha256": "ec241db7f63e82b10246eceee8f7327df7752e913367d9f3a3dd05467ad610b4"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/turtle/BabyTurtleModel.java",
+      "sha256": "daff027c688613f70fa0e4ed88b523dc8cddedc3de252d2d1cecb26b807fea71"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/breeze/BreezeModel.java",
+      "sha256": "a96b11dd3cbb0b69a2a2f3f01d8b8ef12b16e40d10b30d0b70ce9458e0ddd081"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/creaking/CreakingModel.java",
+      "sha256": "1b88756ab828ff5c8afad4590b36c0f80b55c3f72a8b43292306613376e3b7ae"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/nautilus/ZombieNautilusCoralModel.java",
+      "sha256": "8bb7b3c9f45675b8198067488be70246985182e45c3276aa9396acd0f41ed03c"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/phantom/PhantomModel.java",
+      "sha256": "3dc19ddb6d8e3f2290e62e53209bc71d9ed7b7e4d43d2939becbbcb1d50843f5"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/piglin/AdultPiglinModel.java",
+      "sha256": "427146c6bdf4ad88b3cba94da1dcd3518b1b5bd921ff1cf4ef43ad6515832d60"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/piglin/AdultZombifiedPiglinModel.java",
+      "sha256": "1071840e263579eb87721f268fdf8c2b4ec26fd5854180e90ef79a39f7492027"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/piglin/BabyPiglinModel.java",
+      "sha256": "f1dc79158ae8bbb41fb22ce9d58f698593288c195a8495a759683fcd0c6a23db"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/piglin/BabyZombifiedPiglinModel.java",
+      "sha256": "847d774b6666bb0304cd6555373834a53ea74932f338fbabce0426f1a3c85ac9"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/ravager/RavagerModel.java",
+      "sha256": "c9f57f947a0af38fe8d5a8d6eb954106b07a6b4eda9e9a7150be19d68fc86de0"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/shulker/ShulkerModel.java",
+      "sha256": "bc579fbd08635f1039fd02ca224f5fb582bcadb5f0d181db8b530cace9f7621c"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/strider/AdultStriderModel.java",
+      "sha256": "4c77f7d8cc71721f471b3596a0c64434efdada7f4563581e48aa1c5968cfb52c"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/strider/BabyStriderModel.java",
+      "sha256": "1eadf6c629cb6533748e2d1443870a7413ef1029c738f6ae2f5772dc8b322232"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/vex/VexModel.java",
+      "sha256": "19f40f2b98869061215ac5be86fc7096a6d48e269ddc9fe02fbb3c0b1e87bda6"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/zombie/BabyDrownedModel.java",
+      "sha256": "46f95446e51edb4ab6a33a59511f8f6c35ca25f9edf0dad3d1569bc962761487"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/zombie/DrownedModel.java",
+      "sha256": "3a0fa870ef3975424227cfda7150fee8c9204c91df2f156ef9eddfbd46c8f087"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/wolf/AdultWolfModel.java",
+      "sha256": "1d0b38ef63081173432ee075a7d54bdca408f3843a737d063953b6ad211d3446"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/wolf/BabyWolfModel.java",
+      "sha256": "90e101a3fa71cf77d899041db242d8c03f028990d21695397a2642c865960484"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/feline/AdultFelineModel.java",
+      "sha256": "a39ba29b38e2c3e71378c45ab7c8e5d434dd1cbb9326140eca524fd32a89a79b"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/feline/BabyFelineModel.java",
+      "sha256": "df3d5a10b50fc33e92c013532c254ddf25f9ac98548ea45b27b79d37ce916f0a"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/rabbit/AdultRabbitModel.java",
+      "sha256": "5cb1c3bb7d79ea69fc78234eb95992de4973a9a7c8d925e37db7a082be83112e"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/rabbit/BabyRabbitModel.java",
+      "sha256": "811043c53fb9dc36e5a0a6f901f70393ffb4e62e25fc79633b32241602f6cf16"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/fish/CodModel.java",
+      "sha256": "358f28ee34aa750db969a7b591ea6cb4f09599fb011740639d01d5e2e81eca68"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/fish/SalmonModel.java",
+      "sha256": "4fe6d22afa5eeb1430561cc0d6f1bec6f1f2a218fa8c53595752266a378d3ad5"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/fish/TropicalFishSmallModel.java",
+      "sha256": "4dade315e8ecc1877c2b9bd95756384a693c5ba8515906ff614a5a076eaded6e"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/fish/TropicalFishLargeModel.java",
+      "sha256": "638205d997d10b7c5c6741b2aaa15b22a84a12c341a49453e22b6c1db0c5afd8"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/fish/PufferfishSmallModel.java",
+      "sha256": "40c59a5dd192e06cd7330b5ebeb9d9fad36944c4eee33bf5df0709a04429a798"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/fish/PufferfishMidModel.java",
+      "sha256": "3682d0d949b2c6d0b444e5b130d18aae1c618b7218c8c7e6e1f812cc0e0d3a1c"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/fish/PufferfishBigModel.java",
+      "sha256": "39e313eb99c6de02d8930b42f374bdd41798dbe84075031696ced456b615b31a"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/squid/SquidModel.java",
+      "sha256": "af85cc54b123bf40d228954cdc73e4c9bd5a02c886311211ba4f326d7bfba1f8"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/squid/BabySquidModel.java",
+      "sha256": "b30ddf4af6b60f36a1bd24a48bf0ae805455f0810084163d5df196c96cb34807"
+    },
+    {
+      "path": "net/minecraft/client/model/ambient/BatModel.java",
+      "sha256": "11e49a335e415fdc858ee17488eb213903bf3e32d633a5fa590176308dd7c037"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/silverfish/SilverfishModel.java",
+      "sha256": "059bf0cd7460f3458f73a3aa07452df38209729b2b466b990020a5d50a0e7b7e"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/skeleton/BoggedModel.java",
+      "sha256": "465bcd2397510c6b6667c24408edd7e080cb367491b2e42569d06503d2e068db"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/illager/IllagerModel.java",
+      "sha256": "21c5d6f3c8046426cd1ddd5d7a9bfd7b8de760dac111c806c8a030078bfd0562"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/hoglin/HoglinModel.java",
+      "sha256": "14ec5dae34c645ab0fab1eee8341d0f7d0f7abdeb68dc91142d0916ac02968a3"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/hoglin/BabyHoglinModel.java",
+      "sha256": "a866a0846c98e2f9f3522935ea819ed8e28dd7b9fb17db0a130ae0e3ec318d10"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/guardian/GuardianModel.java",
+      "sha256": "decee832ae5ff6b99031fa38d8d1f7fea993f3bd6e7f43b306c9dc0744efe52f"
+    },
+    {
+      "path": "net/minecraft/client/model/object/leash/LeashKnotModel.java",
+      "sha256": "c0e2e0389c5a98eb57d524380d11ab5cb1b3508a2c4826488076c9be1c02cd23"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/llama/LlamaModel.java",
+      "sha256": "cdc46ab20fdc64cc24f866c0603d1f796c32d39418166f5f38c4b75800b1663a"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/llama/BabyLlamaModel.java",
+      "sha256": "1b58324308cd89e6f1eb4968f4ca127647096142015549676f2326f9d2e4e500"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/llama/LlamaSpitModel.java",
+      "sha256": "460023b7bd93aade2afa8945b5c307eaadf00646270d7516dabc502fa0c2fd04"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/goat/GoatModel.java",
+      "sha256": "139a4ff067b9c3abdd059b0f5725be3496416e3abbbcd9193604c8d2e6aa82ba"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/goat/BabyGoatModel.java",
+      "sha256": "04380609258a327a3a4503a82a4b889d2d09cf38cacffd6055b2438fcbc13674"
+    },
+    {
+      "path": "net/minecraft/client/model/object/skull/SkullModel.java",
+      "sha256": "a6c420bb22dea54fa5ac0bc4265a9387b7397b9c09339a91c56daed4ad289d87"
+    },
+    {
+      "path": "net/minecraft/client/model/object/skull/DragonHeadModel.java",
+      "sha256": "90ba73aaaf95db8a79d0dd7a1a2b32d75b5a2418e69b985918537d11b8212428"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/piglin/AbstractPiglinModel.java",
+      "sha256": "cfcf982307048050167a7c36e08fd5cdcdf64af72ef0ca51d48188d55429ed4c"
+    },
+    {
+      "path": "net/minecraft/client/model/object/skull/PiglinHeadModel.java",
+      "sha256": "7a172f4a5df94a3eb6a1301f2700a23a84d18d3fda360410599f748afc5b727b"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/slime/SlimeModel.java",
+      "sha256": "31778482b697bbc4b4ed72112e22ac900c07ac45d028de4459aadc8bb5c22083"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/slime/MagmaCubeModel.java",
+      "sha256": "9d048fe0aa2276b4cfb49df23a80f64ae74902786169b21b48c71d17cd66d1c5"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/blaze/BlazeModel.java",
+      "sha256": "aedc440479d83f99be3935f02f65f0f827d27667acffb27f50223f48fbe3f3d2"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/golem/SnowGolemModel.java",
+      "sha256": "e4a89f58d5505708ef852902e98579a491db944e230b6074e5b1c0734c905082"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/wither/WitherBossModel.java",
+      "sha256": "5a891f5f01053faef46f0608046b4868b8408c2c5c7d06766a95d0c156caf851"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/dragon/EnderDragonModel.java",
+      "sha256": "d061784e2a0810e732c21546c1d9df1b3d9764a8b52872d4d88613e75005e69c"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/witch/WitchModel.java",
+      "sha256": "8b584c69a73da265330e33b4ffca02a861fd8030fe947a26ca4f2eaf50c81d20"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/zombie/ZombieVillagerModel.java",
+      "sha256": "1d48fee0fb9d839adc51a843473edeff30b97e7ef573be60a12c8c90e4d9ce92"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/zombie/BabyZombieVillagerModel.java",
+      "sha256": "d012c0722ebad35e0cc1b61caa5dea57af4fd229cd7bc6a91221282f65c9f44a"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/spider/SpiderModel.java",
+      "sha256": "221632f0c1d62265159fac44013017d3083d5f2c3513462ede3ac3c4f717f633"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/endermite/EndermiteModel.java",
+      "sha256": "59ec6ce4b85cdbac7f84108e5c0b01615bfb874e5f577de320d4ba9a199d7c1c"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/warden/WardenModel.java",
+      "sha256": "fb0b4385dffc51c46993c1111eeaa0b8e9decaf62afafb90af310d3235d5a764"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/golem/IronGolemModel.java",
+      "sha256": "8bba44f827b1c2640af312acd9f64523041b912d95b3426b92b0162446980cab"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/enderman/EndermanModel.java",
+      "sha256": "60690f279aa44910635ae8f64426536ae7917fa0b76ca293cf0de5089885577f"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/ghast/GhastModel.java",
+      "sha256": "1df6c890fa1af4e57342b6058adb95629eeddcb20fc6010c9a56bc3c79ce2358"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/ghast/HappyGhastModel.java",
+      "sha256": "efc338e268e40b036a038769c245c37e5d496c74bcc1c96b2970489ed3577c44"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/ghast/HappyGhastHarnessModel.java",
+      "sha256": "dde221214428f99dfb6370af3bd92adfa71415c760ba43e9b85f60aad82afc9e"
+    },
+    {
+      "path": "net/minecraft/client/model/HumanoidModel.java",
+      "sha256": "5f30d4c2af41ab08ba5be3fc8f4ca0522e47f9ea6739a5afc98cd5af3d5de899"
+    },
+    {
+      "path": "net/minecraft/client/model/QuadrupedModel.java",
+      "sha256": "f535057983013763e24a4ed376af729171f677e1a03bf79f8db6b742f60d2e57"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/creeper/CreeperModel.java",
+      "sha256": "9623890c108709032bd4bebd0d8ff30f4d964b43795b31079b231bc0c88155ba"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/skeleton/SkeletonModel.java",
+      "sha256": "3adbe2af57075b03e72b17ebbff973005a1ad206bc834a9cfea13addeb461f32"
+    },
+    {
+      "path": "net/minecraft/client/model/npc/VillagerModel.java",
+      "sha256": "ea2774c62537cb628f41a5e8e08587ba3267f555c396b577f71bfe02a38d1f2c"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/cow/CowModel.java",
+      "sha256": "beffc93b017785c04540b2d8b54a82e3f25b4a53b882c3bd1a30989c508e758d"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/pig/PigModel.java",
+      "sha256": "66df02bab669368101fe2ba48a69da1dcb4071e8b0489759241afdaad6a2c85e"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/sheep/SheepModel.java",
+      "sha256": "bb3128515a8867002fb5d3629091410f1b5cb7c9fc8681b6e1fd63642da82cc1"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/sheep/SheepFurModel.java",
+      "sha256": "8ccb86318e01ef0e687546ad0faac3ef02baffcd5fdd57db424773da77461ec8"
+    },
+    {
+      "path": "net/minecraft/client/model/object/cart/MinecartModel.java",
+      "sha256": "ee3e7545006ee71c8dbf8dbe01987eb56f5ac5499ccd87f2696a50e346587434"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/chicken/AdultChickenModel.java",
+      "sha256": "4ddbe79dff9268b4eedf9e3b5c5baf48531010c08d4dd1d4043467fad1e9c3ba"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/chicken/BabyChickenModel.java",
+      "sha256": "47314b30541d39c4f64fcd224a63c1c45c005db006d427ddb0776b5b96f38cc4"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/chicken/ColdChickenModel.java",
+      "sha256": "57396a9d31edb77f415902c9be0fbf825ca57b969e6915b4d241cd42c7691761"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/cow/BabyCowModel.java",
+      "sha256": "c036704747df15571fa7fb0fdfb547b54c1fdabc0688bc4ae4103a09baaac05c"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/pig/BabyPigModel.java",
+      "sha256": "32224a64e7c88bdbfac923700fa8909306303aad84357ca30d738e685ea6e187"
+    },
+    {
+      "path": "net/minecraft/client/model/animal/sheep/BabySheepModel.java",
+      "sha256": "b23052df3e994a8835307202f67a2b3a638808677e38f1dd5090b2113d89004b"
+    },
+    {
+      "path": "net/minecraft/client/model/monster/zombie/BabyZombieModel.java",
+      "sha256": "e17b36c5fc8f315467d0990dcb18b204393163be680818ce116d08808e84aec0"
+    },
+    {
+      "path": "net/minecraft/client/model/npc/BabyVillagerModel.java",
+      "sha256": "85c88a136fc7d41a6991ed55c10f748d7202e665218652680e5d0f35768a162b"
+    },
+    {
+      "path": "net/minecraft/client/model/geom/ModelPart.java",
+      "sha256": "e68bdf7f54f65400fabf7a21ad1560dd4393359a60cac744f7ee60f7b992b9e4"
+    },
+    {
+      "path": "net/minecraft/client/model/geom/LayerDefinitions.java",
+      "sha256": "9d3dd0d84694fa047056df9ba51cc72d70909fa6d882d713042258e1f6e533a5"
+    },
+    {
+      "path": "net/minecraft/server/commands/SummonCommand.java",
+      "sha256": "e46f0690da4e360a93059d59288f35e51928bc758d41007e1954405c24e793eb"
+    },
+    {
+      "path": "net/minecraft/world/entity/EntityTypes.java",
+      "sha256": "ba1ff068b2d534c95a95a876de811f7feaec14df80d5a143f02d52936cc7909b"
+    },
+    {
+      "path": "net/minecraft/world/entity/Mob.java",
+      "sha256": "d81f5441a783ca0c2aafd517fa9f164cc75282938edcc7f57c614ea5acbb470e"
+    },
+    {
+      "path": "net/minecraft/world/entity/LivingEntity.java",
+      "sha256": "3c021e652bd2329733e3d1f78705cc1030c4ac093354e34d17f5deb07b03e83c"
+    },
+    {
+      "path": "net/minecraft/world/entity/monster/Creeper.java",
+      "sha256": "9caa41088b05a90113629ed694a7dbb06fee375f4670b47e3eafcf7b62f7abb4"
+    },
+    {
+      "path": "net/minecraft/world/entity/monster/zombie/Zombie.java",
+      "sha256": "372a0e4eaea7bb3b4cab3751712f77545fc81fe24686abba55e77237bd54008d"
+    },
+    {
+      "path": "net/minecraft/world/entity/monster/skeleton/AbstractSkeleton.java",
+      "sha256": "de685bbd9347cd7b957b827f2bf930b49f682b92b3f4f01944b51cac1c223e20"
+    },
+    {
+      "path": "net/minecraft/world/entity/ai/goal/SwellGoal.java",
+      "sha256": "5587e9814a68a988ce0fe4a180cc2d5414be8d87b81a3ac8fd843698de3f2166"
+    },
+    {
+      "path": "net/minecraft/world/entity/ai/goal/MeleeAttackGoal.java",
+      "sha256": "4f5113e8e17b2758d195ef49bdc887a2182a863954cb045305028e0113a894d2"
+    },
+    {
+      "path": "net/minecraft/world/entity/ai/goal/RangedBowAttackGoal.java",
+      "sha256": "d2be312266cd07c53048a1c3a3a3f3f127018bca83357fff8d32991a690c3373"
+    },
+    {
+      "path": "net/minecraft/world/entity/projectile/Projectile.java",
+      "sha256": "b6e02455c9f1b107303ccd996a73f518fc6af8c8d69f73a3bf31bd7eb45cf423"
+    },
+    {
+      "path": "net/minecraft/world/entity/projectile/arrow/AbstractArrow.java",
+      "sha256": "e47c488ffa12e8770aed98c4d763512c8f5864de0ec94de357c68f9dd822b577"
+    },
+    {
+      "path": "net/minecraft/world/level/block/RailState.java",
+      "sha256": "adf1f32c76bdb270b90fa71d104ff136b7da38e7603855ddbd9be944ffba78d8"
+    },
+    {
+      "path": "net/minecraft/world/level/block/BaseRailBlock.java",
+      "sha256": "88b58087ddebff17ecf9207c5255fc3b4a782f4c76cb6a449ea53009cbab3def"
+    },
+    {
+      "path": "net/minecraft/world/level/block/RailBlock.java",
+      "sha256": "51190fbb592513fd8d6ebb707d58373f9fa283809ff12a6c72edc3078db08189"
+    },
+    {
+      "path": "net/minecraft/world/level/block/PoweredRailBlock.java",
+      "sha256": "976503373f1f88c5709388bff5ed5c5f9d47bb96460dac38c82d61dd76fe9253"
+    },
+    {
+      "path": "net/minecraft/world/level/block/DetectorRailBlock.java",
+      "sha256": "708e2e1f556e3dbe79d13c7b6caa0fab27f1f70c0948cf6281ebd07b006af6f8"
+    },
+    {
+      "path": "net/minecraft/world/entity/vehicle/minecart/AbstractMinecart.java",
+      "sha256": "758ffaf8535c26bd622b0eb5c9822d236f7776483dedf83367765a28f77fff8a"
+    },
+    {
+      "path": "net/minecraft/world/entity/vehicle/minecart/OldMinecartBehavior.java",
+      "sha256": "efb60a894ef4d838aacb323b7c7a8f205450f5e5ef8a5ecd70862c8ed9fd5abc"
+    },
+    {
+      "path": "net/minecraft/world/entity/vehicle/minecart/Minecart.java",
+      "sha256": "75ac70a48864ad9ac8bf6396d49cf3afac51422084e7c9df25494a9f330887f6"
+    },
+    {
+      "path": "net/minecraft/world/entity/vehicle/VehicleEntity.java",
+      "sha256": "207940799f1c08d8870bec10f9392a248c0de7d786b11132e1d8519860726d87"
+    },
+    {
+      "path": "net/minecraft/client/renderer/entity/AbstractMinecartRenderer.java",
+      "sha256": "cf402657e21119aad5a091dcdd6d9c97cb51447706059a97d1628342375cec94"
+    },
+    {
+      "path": "net/minecraft/world/item/MinecartItem.java",
+      "sha256": "c7b40bae720fb86d00cae204cf40f9f3007dd5125bba4cfaed55f6221114447b"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/creeper/creeper.png",
+      "sha256": "e5f1cbe223f6838049e4632b250cad7b70c1d30e9717ad7bfe32912731887283"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/zombie/zombie.png",
+      "sha256": "1b88eea9b63889c2c3399773f887af375defc3aad0e7a375adc84249da54cbbd"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/skeleton/skeleton.png",
+      "sha256": "854dd39acb1d8852db3b9e5d3d2bdc032070e37f421b53661ff48d0c1ddf290a"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/villager/villager.png",
+      "sha256": "ac6a775858c742fecd5dd18e8f99f308701650e770d30da97773daab92b6f5bd"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/villager/type/plains.png",
+      "sha256": "54ea90f039d36436afb94bdb56a4a332746d3390a483db9765e3f651c53b619d"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/cow/cow_temperate.png",
+      "sha256": "5106c2676c70d64b2af4bc0792cb4adfa75cf587d05cc370ee7c6ca01465efdc"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/pig/pig_temperate.png",
+      "sha256": "4e2891d9e7d7ac592c911a43c419e9bc6c91918fad3c45a1e8db2021b5553f0d"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/sheep/sheep.png",
+      "sha256": "5356607cc2b8979f00d2aafd31bdfcbbff792a6eebd6206d44733ad63ad303f9"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/sheep/sheep_wool.png",
+      "sha256": "4f76a7d14c8248288e7ad1bc73ea76bd509c19c828dd02268453406fd59d961c"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/projectiles/arrow.png",
+      "sha256": "4020078eead4776e857ca87090cdfff68261fdfab3c542807685f23007e39f67"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/minecart/minecart.png",
+      "sha256": "eeb180e95bc105628cd20c606123943748653f6da80f008386cae365303a1ede"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/chicken/chicken_temperate.png",
+      "sha256": "80340dc8559bbeaa994728c23ea7df655d8f8e6b462257c7570dd5a8cf57b36b"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/chicken/chicken_temperate_baby.png",
+      "sha256": "2f894da0b092763cc80327dc1c437c304de183a537fbed14f3f3710af7382bf9"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/cow/cow_temperate_baby.png",
+      "sha256": "f6b48672f21b11792aa59968e67e7b62f8f9e039eb13a856b0d6c84f58f9fcb1"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/pig/pig_temperate_baby.png",
+      "sha256": "0f425f23f5aa38d76eccd85412cb28f5f2692aae364da71a66e4f749e379003a"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/sheep/sheep_baby.png",
+      "sha256": "92b3fbd79bb4db299c5c7b6f669fd0bb0519528b0364c572f001e08bb8cb0340"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/sheep/sheep_wool_baby.png",
+      "sha256": "d0e441f198a1598b477ba1cabc29c41599d5533df4c7820df63374e8846a3e51"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/zombie/zombie_baby.png",
+      "sha256": "db6528f97ad1c569a4d871ccd5e8b854f116dbdf9aa8d61b7f428debd46674db"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/villager/villager_baby.png",
+      "sha256": "29cd846e8d997240f25b945ac5bfc0c02f88f9cc700663de3742886b5d89b077"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/villager/baby/plains.png",
+      "sha256": "39dbbe31a19cef1acbd196c6329cf2ddedc825311d6462df066fca354e5097e3"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/chicken/chicken_cold.png",
+      "sha256": "105197488637c8d999f1bbf7b99a88a31aa51da9aed5cc1d94604eb640a19aae"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/chicken/chicken_warm.png",
+      "sha256": "15f8e82ab8534bc52d328ecb6b522202ba914c43e5250bb698f5380a0648a3e3"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/chicken/chicken_cold_baby.png",
+      "sha256": "6957aaa9222a9e9968b8b6d4e0159cb59664a466534f6e4606b0c4e4e87075c7"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/chicken/chicken_warm_baby.png",
+      "sha256": "640ef3e15a169849f8ab904d70dbdfa0f944286e8e3663bb63ad86da23c18b14"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/endermite/endermite.png",
+      "sha256": "6e9d9fcd55bac4656af16733405b8c6c11ad65426331a52de27c483adb2e1b16"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/warden/warden.png",
+      "sha256": "399a48b649b629555749c3c348fb4bd47d0e88ba28a5bda8738725825b40006c"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/iron_golem/iron_golem.png",
+      "sha256": "37b8337e08ce66f82218b332fc6059795389f3d59836cfb3108d458190e20416"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/enderman/enderman.png",
+      "sha256": "ac2a712566f11083a7e7f44ca904088662157144d35e764002be04fc9c34d50c"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/enderman/enderman_eyes.png",
+      "sha256": "f6fc9f458102d8cbe33e2895a725e4348026b02dde9deff460fe657ef79f9674"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/ghast/ghast.png",
+      "sha256": "50bb277c7bd76b95501845b30d4245bd51c8169e86b819edf47627efe104bd4a"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/ghast/ghast_shooting.png",
+      "sha256": "dc8e796a7df956f6cd559ec739c01c4c550776a297b18ba5162614ba7046ac56"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/ghast/happy_ghast.png",
+      "sha256": "fec23a33694cee117d7f63e42dde5d3fcb9a9ba3a08699105dda58cdf3f8ae97"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/ghast/happy_ghast_baby.png",
+      "sha256": "859021621965f9024957eda69519ec4ce50ef8891bcacbff910c1ebf0c8f2e16"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/wither/wither.png",
+      "sha256": "586c375f7baacd8183951c2947238703c62a7666c423e596624fa665e3cb019e"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/wither/wither_invulnerable.png",
+      "sha256": "67d666cfbef7ac6989d34b75d38ceabc3d91b996f776c916096c97709358151e"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/wither/wither_armor.png",
+      "sha256": "60840cba227a57cacdddc337ad93f45e3304da1cebde22dec0346886e5bdda9f"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/enderdragon/dragon.png",
+      "sha256": "6133c12916bb6e4bfdc35389d52e79763d934bae827de90d66fdce2199f9d2f9"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/enderdragon/dragon_eyes.png",
+      "sha256": "0176003b84bd87daca9f39390ff33d7d4b3ccf8d391018c3aeb90e33671a6f4a"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/witch/witch.png",
+      "sha256": "c22f075ec24a49d3b2f108432c098d7d4b52e266b1b6da6aa5de6cda5cf01af4"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/zombie_villager/zombie_villager.png",
+      "sha256": "5a6a0f6f3ebecdbdf25de91714db9de85f9c4cc1946aaf593f5b0acf555f6ee0"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/zombie_villager/zombie_villager_baby.png",
+      "sha256": "1fd91000a5f0b3b909301889af7df5ffc4123c205af281beeabf132d5b2e9d4a"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/zombie_villager/type/plains.png",
+      "sha256": "6704fc6e6028bea4ebcbf767be11acfd62af4b4f84782a4c7dbdde269dc0571f"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/zombie_villager/baby/plains.png",
+      "sha256": "0261937ee04faf084641379edc352d2128d20e8d4adedaccb623339dd157ca76"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/zombie/husk.png",
+      "sha256": "317492552dc374f62fe1e7743fdd20a453e6e22b3816a2f7e14963b36c063621"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/zombie/husk_baby.png",
+      "sha256": "132b5433ac2076c8f2cca08e68d43f6343f26662e7f84b746ff3ce2078588342"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/skeleton/stray.png",
+      "sha256": "d2f050b01ac0eb319d208db00f53081e2b87ce909be0468802d0ad5ba960b0e1"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/skeleton/stray_overlay.png",
+      "sha256": "0014fbd0fda580f5d3bf97c2bfd761f2ff3d07da50a3d52766c74b0ce8c35823"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/spider/spider.png",
+      "sha256": "12771d3524ad137812b2a94d52b6943401c5e0a942baa6946e783e822c46c554"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/spider/cave_spider.png",
+      "sha256": "02386867edcf8af7d4a205360800991ab6be475dc4c80752c9145efb2699a8ac"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/spider/spider_eyes.png",
+      "sha256": "45bc67083660ea8257b65c849dc1bb457be7ec56ad8fe8951adc9cb221f52ecd"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/iron_golem/iron_golem_crackiness_low.png",
+      "sha256": "dc8831ac7e7353c547ff9bcb9791e61da610350ac504b28aca637bda8d9f76e3"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/iron_golem/iron_golem_crackiness_medium.png",
+      "sha256": "9c093768025987dc381b15f82ad831dcb3c7d8f8a23b6e11b9fd2200e1e6b642"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/iron_golem/iron_golem_crackiness_high.png",
+      "sha256": "17c47555e853fee0b8dad387e9bc6997405815bf21bc7d927e8e5c06eb61dc5c"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/warden/warden_bioluminescent_layer.png",
+      "sha256": "7c41de39f822af32f4110af3747c01fbb508724f9282fccc31b20dde22c54e52"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/warden/warden_pulsating_spots_1.png",
+      "sha256": "d795d76c5760e61586d6798a5f35cceaeb7dc50721b12f3530c30e9846f069fd"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/warden/warden_pulsating_spots_2.png",
+      "sha256": "d90d9a1b6fc516e6346b72e3b258bff9f2faffa50efc46a5da66539666cd3d9e"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/warden/warden_heart.png",
+      "sha256": "4cb4c0e3bbcbc8cc57667ce4d451cffd9a4bf3c7ff0e0710833c9614907f5bfe"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/equipment/happy_ghast_body/white_harness.png",
+      "sha256": "0718e991a42718816b65ec55f85f57deea8bc0fa2aba7e834e682117a2623353"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/equipment/happy_ghast_body/orange_harness.png",
+      "sha256": "a4a035b324911ce21da0145a22e70574cc40c62e945ae09cbe6f2a7447dcb6d6"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/equipment/happy_ghast_body/magenta_harness.png",
+      "sha256": "5a15b1cac72e378419b5a734dbe26c74ba1091eb87079eb9a5dfa7cd452d5b05"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/equipment/happy_ghast_body/light_blue_harness.png",
+      "sha256": "38ab04006a2d89645aa41847f678723c8c8a7c0835d33dd5b99ed8ebc715a390"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/equipment/happy_ghast_body/yellow_harness.png",
+      "sha256": "56d2f7b28ae382ca4b4d2e881417b238f9bcd227d5e11fddd1bc748b0fb2336a"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/equipment/happy_ghast_body/lime_harness.png",
+      "sha256": "db3227b47ceb79e378693a7f01788a0af596d60d273bb40f071ad10e3eca60e2"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/equipment/happy_ghast_body/pink_harness.png",
+      "sha256": "953501f33d57afe1f1ffb3a7ee14580b1d83f806ac56c8cc4e9e76e6a964b744"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/equipment/happy_ghast_body/gray_harness.png",
+      "sha256": "36ca2aabde0d825f7f316fc9280e90dadf599531e0b431afc0c51de1fff3b131"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/equipment/happy_ghast_body/light_gray_harness.png",
+      "sha256": "5a73d30a15389897161abf5f6b21d98ed1a69ea3d1be7057b2dde38e10979045"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/equipment/happy_ghast_body/cyan_harness.png",
+      "sha256": "4cd8991a8021ca85ce5ce9302bff3d997c8601238dadf798e0d38d6cf2cea2af"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/equipment/happy_ghast_body/purple_harness.png",
+      "sha256": "358373ee8ef3ff75ab649c788312e1fe2311416ee288809ce3bda054fe80c4b5"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/equipment/happy_ghast_body/blue_harness.png",
+      "sha256": "2161331a7436d008527bb3ae83953a4573ae782aa5d41310cbdba2231d46b6fa"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/equipment/happy_ghast_body/brown_harness.png",
+      "sha256": "386fd2dbf317a2f988d896ba78ccef4ee9fc49633034774c9665de0ebe5e2d38"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/equipment/happy_ghast_body/green_harness.png",
+      "sha256": "6b297171df371225639df67a0f462ca401e038f538dfd9023649023eff991388"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/equipment/happy_ghast_body/red_harness.png",
+      "sha256": "1a43ab5f38d9ef41e7221b237a555f12d76bc3f49415366c5dd747dcee9aa174"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/equipment/happy_ghast_body/black_harness.png",
+      "sha256": "e7ea2524ea6c1cfbadc8d239b1b0ab9304aec9ac2f5bb8a0a472e4cef7c4b6ea"
+    },
+    {
+      "path": "net/minecraft/world/entity/AgeableMob.java",
+      "sha256": "e357122d66d77b83089721312aef7f23d0eaccf6c673835b70fa5d9fca682c76"
+    },
+    {
+      "path": "net/minecraft/world/entity/animal/chicken/Chicken.java",
+      "sha256": "0c0f381441a8526f18e65d59f93c08b0c5f65c756cfb841f0e9c09b4c3cffc4f"
+    },
+    {
+      "path": "net/minecraft/world/entity/animal/cow/Cow.java",
+      "sha256": "adbe46aeead273010a180c44b1ca6b0d2e0ec72019f2de4d69500ceb95226017"
+    },
+    {
+      "path": "net/minecraft/world/entity/animal/pig/Pig.java",
+      "sha256": "95cf54d87a314e17461fc7caab5cf7ff3fcd8bbe73dc29b50f7c1bd358c211ba"
+    },
+    {
+      "path": "net/minecraft/world/entity/animal/sheep/Sheep.java",
+      "sha256": "78df02a3639f23a07cb5704922bc4673d8d636ff83358d5978722fb8b3161bfa"
+    },
+    {
+      "path": "net/minecraft/world/entity/npc/villager/Villager.java",
+      "sha256": "113aca2011a873b4e72231133aea91ae209fee7c976b142597b620df6d78ffbe"
+    },
+    {
+      "path": "net/minecraft/world/entity/projectile/ThrowableProjectile.java",
+      "sha256": "6d8d239364af7e78806908f03c2eda870abc97e95178f69eb67609d24f0a149a"
+    },
+    {
+      "path": "net/minecraft/world/entity/projectile/throwableitemprojectile/ThrowableItemProjectile.java",
+      "sha256": "47d8d3fb9aebfa5a1dc066406079544890dcbc1e9804adeb9855f2a8850665e9"
+    },
+    {
+      "path": "net/minecraft/world/entity/projectile/throwableitemprojectile/ThrownEgg.java",
+      "sha256": "c7742ada6cecafdd42773af47e2a3b180be45bd0df6ce4c79d57b57dee99955a"
+    },
+    {
+      "path": "net/minecraft/world/item/EggItem.java",
+      "sha256": "3cba77bddf6996bb19b9509d835db5e66edd8a46685fef94d092bd4f7105779e"
+    },
+    {
+      "path": "net/minecraft/world/item/SpawnEggItem.java",
+      "sha256": "e1f4528ca3b5207ec07e887be21102dbac770970dd00d38db16ef21c848a6d12"
+    },
+    {
+      "path": "net/minecraft/world/entity/Entity.java",
+      "sha256": "6a2626dbae9fc65f4556e1ca9071991fb3b128b2425514a8e76f8eb1f687f1af"
+    },
+    {
+      "path": "net/minecraft/world/level/CollisionGetter.java",
+      "sha256": "cf104fa8edb66f1fd26a48a037b714fc404f1387f35a48d19894ccb9868c4ef2"
+    },
+    {
+      "path": "net/minecraft/world/entity/projectile/ProjectileUtil.java",
+      "sha256": "1222a1d94d4ef1b082f1a2254897c18088f9e0fc2494af9f10934e8fc3e34bae"
+    },
+    {
+      "path": "net/minecraft/world/entity/animal/Animal.java",
+      "sha256": "0a5e282374983fa8ce5ebf66db2180f8bfd9536b62ea08a72c36c2c470667515"
+    },
+    {
+      "path": "net/minecraft/world/entity/monster/Monster.java",
+      "sha256": "32a23c76b61cc503b5ef4ef296b3ec320376a585d18b982ac3c32a265088636f"
+    },
+    {
+      "path": "net/minecraft/client/model/geom/builders/PartDefinition.java",
+      "sha256": "2e75fd07f9b49a964bcd33881d893ab4718f4a9662656b413f16c8abba0a88e3"
+    },
+    {
+      "path": "data/minecraft/chicken_sound_variant/classic.json",
+      "sha256": "74736bc5a54101f3d54826b51e2cabdef7abde659bbd315732704e6a110398f1"
+    },
+    {
+      "path": "data/minecraft/pig_sound_variant/classic.json",
+      "sha256": "64527390082b832e7e3b98263a1cb93470ce0057317f9bf6e5f984ad14058f6e"
+    }
+  ],
+  "models": 192,
+  "parts": 1661,
+  "textures": 73
+}
