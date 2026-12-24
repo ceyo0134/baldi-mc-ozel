@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ad48d193e975d225bc0433c04771bb9, type: 3}
+  m_Name: logos
+  m_EditorClassIdentifier:
+  studio: {fileID: 2800000, guid: 5bca5f46e1109b44b82b7727e5308438, type: 3}
+  mojang: {fileID: 2800000, guid: 2551938fe2e5aca4ba6532962e2cb259, type: 3}
+  decompile: {fileID: 2800000, guid: 41583627dfeee3d4f9579334b1d62a6b, type: 3}
+  loadingArtwork: {fileID: 2800000, guid: fc5972972c4b72c4ca849e3ddb1b9798, type: 3}
+  loadingWordmarkShader: {fileID: 4800000, guid: 446de7492726f95419d28c768a69890d, type: 3}

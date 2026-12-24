@@ -1,0 +1,6456 @@
+{
+  "blocks": [
+    {
+      "id": "minecraft:acacia_button",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:acacia_door",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:acacia_fence",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:acacia_fence_gate",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:acacia_hanging_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:acacia_leaves",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:acacia_log",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:acacia_planks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:acacia_pressure_plate",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:acacia_sapling",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:acacia_shelf",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:acacia_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:acacia_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:acacia_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:acacia_trapdoor",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:acacia_wall_hanging_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:acacia_wall_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:acacia_wood",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:activator_rail",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:air",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:allium",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:amethyst_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:amethyst_cluster",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:ancient_debris",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:andesite",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:andesite_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:andesite_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:andesite_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:anvil",
+      "reaction": "IMMOVEABLE",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:attached_melon_stem",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:attached_pumpkin_stem",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:azalea",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:azalea_leaves",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:azure_bluet",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:bamboo",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:bamboo_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:bamboo_button",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:bamboo_door",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:bamboo_fence",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:bamboo_fence_gate",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:bamboo_hanging_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:bamboo_mosaic",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:bamboo_mosaic_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:bamboo_mosaic_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:bamboo_planks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:bamboo_pressure_plate",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:bamboo_sapling",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:bamboo_shelf",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:bamboo_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:bamboo_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:bamboo_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:bamboo_trapdoor",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:bamboo_wall_hanging_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:bamboo_wall_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:barrel",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:barrier",
+      "reaction": "IMMOVEABLE",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:basalt",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:beacon",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:bedrock",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:bee_nest",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:beehive",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:beetroots",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:bell",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:big_dripleaf",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:big_dripleaf_stem",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:birch_button",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:birch_door",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:birch_fence",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:birch_fence_gate",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:birch_hanging_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:birch_leaves",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:birch_log",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:birch_planks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:birch_pressure_plate",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:birch_sapling",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:birch_shelf",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:birch_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:birch_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:birch_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:birch_trapdoor",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:birch_wall_hanging_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:birch_wall_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:birch_wood",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:black_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:black_bed",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:black_candle",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:black_candle_cake",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:black_carpet",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:black_concrete",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:black_concrete_powder",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:black_concrete_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:black_concrete_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:black_glazed_terracotta",
+      "reaction": "PUSH",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:black_shulker_box",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:black_stained_glass",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:black_stained_glass_pane",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:black_terracotta",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:black_wall_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:black_wool",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:black_wool_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:black_wool_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:blackstone",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:blackstone_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:blackstone_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:blackstone_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:blast_furnace",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:blue_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:blue_bed",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:blue_candle",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:blue_candle_cake",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:blue_carpet",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:blue_concrete",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:blue_concrete_powder",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:blue_concrete_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:blue_concrete_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:blue_glazed_terracotta",
+      "reaction": "PUSH",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:blue_ice",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:blue_orchid",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:blue_shulker_box",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:blue_stained_glass",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:blue_stained_glass_pane",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:blue_terracotta",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:blue_wall_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:blue_wool",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:blue_wool_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:blue_wool_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:bone_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:bookshelf",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:brain_coral",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:brain_coral_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:brain_coral_fan",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:brain_coral_wall_fan",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:brewing_stand",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:brick_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:brick_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:brick_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:bricks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:brown_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:brown_bed",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:brown_candle",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:brown_candle_cake",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:brown_carpet",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:brown_concrete",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:brown_concrete_powder",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:brown_concrete_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:brown_concrete_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:brown_glazed_terracotta",
+      "reaction": "PUSH",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:brown_mushroom",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:brown_mushroom_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:brown_shulker_box",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:brown_stained_glass",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:brown_stained_glass_pane",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:brown_terracotta",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:brown_wall_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:brown_wool",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:brown_wool_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:brown_wool_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:bubble_column",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:bubble_coral",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:bubble_coral_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:bubble_coral_fan",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:bubble_coral_wall_fan",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:budding_amethyst",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:bush",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cactus",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cactus_flower",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cake",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:calcite",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:calibrated_sculk_sensor",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:campfire",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:candle",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:candle_cake",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:carrots",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cartography_table",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:carved_pumpkin",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cauldron",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cave_air",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cave_vines",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cave_vines_plant",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:chain_command_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:cherry_button",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cherry_door",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cherry_fence",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cherry_fence_gate",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cherry_hanging_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:cherry_leaves",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cherry_log",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cherry_planks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cherry_pressure_plate",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cherry_sapling",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cherry_shelf",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:cherry_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:cherry_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cherry_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cherry_trapdoor",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cherry_wall_hanging_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:cherry_wall_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:cherry_wood",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:chest",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:chipped_anvil",
+      "reaction": "IMMOVEABLE",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:chiseled_bookshelf",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:chiseled_cinnabar",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:chiseled_copper",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:chiseled_deepslate",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:chiseled_nether_bricks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:chiseled_polished_blackstone",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:chiseled_quartz_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:chiseled_red_sandstone",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:chiseled_resin_bricks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:chiseled_sandstone",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:chiseled_stone_bricks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:chiseled_sulfur",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:chiseled_tuff",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:chiseled_tuff_bricks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:chorus_flower",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:chorus_plant",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cinnabar",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cinnabar_brick_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cinnabar_brick_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cinnabar_brick_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cinnabar_bricks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cinnabar_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cinnabar_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cinnabar_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:clay",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:closed_eyeblossom",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:coal_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:coal_ore",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:coarse_dirt",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cobbled_deepslate",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cobbled_deepslate_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cobbled_deepslate_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cobbled_deepslate_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cobblestone",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cobblestone_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cobblestone_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cobblestone_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cobweb",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cocoa",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:command_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:comparator",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:composter",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:conduit",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:copper_bars",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:copper_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:copper_bulb",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:copper_chain",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:copper_chest",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:copper_door",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:copper_golem_statue",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:copper_grate",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:copper_lantern",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:copper_ore",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:copper_torch",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:copper_trapdoor",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:copper_wall_torch",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cornflower",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cracked_deepslate_bricks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cracked_deepslate_tiles",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cracked_nether_bricks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cracked_polished_blackstone_bricks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cracked_stone_bricks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:crafter",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:crafting_table",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:creaking_heart",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:creeper_head",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:creeper_wall_head",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:crimson_button",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:crimson_door",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:crimson_fence",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:crimson_fence_gate",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:crimson_fungus",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:crimson_hanging_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:crimson_hyphae",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:crimson_nylium",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:crimson_planks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:crimson_pressure_plate",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:crimson_roots",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:crimson_shelf",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:crimson_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:crimson_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:crimson_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:crimson_stem",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:crimson_trapdoor",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:crimson_wall_hanging_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:crimson_wall_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:crying_obsidian",
+      "reaction": "IMMOVEABLE",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cut_copper",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cut_copper_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cut_copper_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cut_red_sandstone",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cut_red_sandstone_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cut_sandstone",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cut_sandstone_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cyan_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:cyan_bed",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cyan_candle",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cyan_candle_cake",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cyan_carpet",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cyan_concrete",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cyan_concrete_powder",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cyan_concrete_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cyan_concrete_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cyan_glazed_terracotta",
+      "reaction": "PUSH",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cyan_shulker_box",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:cyan_stained_glass",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cyan_stained_glass_pane",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cyan_terracotta",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cyan_wall_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:cyan_wool",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cyan_wool_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:cyan_wool_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:damaged_anvil",
+      "reaction": "IMMOVEABLE",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dandelion",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dark_oak_button",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dark_oak_door",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dark_oak_fence",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dark_oak_fence_gate",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dark_oak_hanging_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:dark_oak_leaves",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dark_oak_log",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dark_oak_planks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dark_oak_pressure_plate",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dark_oak_sapling",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dark_oak_shelf",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:dark_oak_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:dark_oak_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dark_oak_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dark_oak_trapdoor",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dark_oak_wall_hanging_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:dark_oak_wall_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:dark_oak_wood",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dark_prismarine",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dark_prismarine_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dark_prismarine_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:daylight_detector",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:dead_brain_coral",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dead_brain_coral_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dead_brain_coral_fan",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dead_brain_coral_wall_fan",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dead_bubble_coral",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dead_bubble_coral_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dead_bubble_coral_fan",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dead_bubble_coral_wall_fan",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dead_bush",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dead_fire_coral",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dead_fire_coral_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dead_fire_coral_fan",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dead_fire_coral_wall_fan",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dead_horn_coral",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dead_horn_coral_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dead_horn_coral_fan",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dead_horn_coral_wall_fan",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dead_tube_coral",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dead_tube_coral_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dead_tube_coral_fan",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dead_tube_coral_wall_fan",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:decorated_pot",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:deepslate",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:deepslate_brick_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:deepslate_brick_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:deepslate_brick_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:deepslate_bricks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:deepslate_coal_ore",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:deepslate_copper_ore",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:deepslate_diamond_ore",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:deepslate_emerald_ore",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:deepslate_gold_ore",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:deepslate_iron_ore",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:deepslate_lapis_ore",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:deepslate_redstone_ore",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:deepslate_tile_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:deepslate_tile_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:deepslate_tile_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:deepslate_tiles",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:detector_rail",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:diamond_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:diamond_ore",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:diorite",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:diorite_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:diorite_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:diorite_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dirt",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dirt_path",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dispenser",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:dragon_egg",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dragon_head",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:dragon_wall_head",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:dried_ghast",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dried_kelp_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dripstone_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:dropper",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:emerald_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:emerald_ore",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:enchanting_table",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:end_gateway",
+      "reaction": "IMMOVEABLE",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:end_portal",
+      "reaction": "IMMOVEABLE",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:end_portal_frame",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:end_rod",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:end_stone",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:end_stone_brick_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:end_stone_brick_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:end_stone_brick_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:end_stone_bricks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:ender_chest",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:exposed_chiseled_copper",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:exposed_copper",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:exposed_copper_bars",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:exposed_copper_bulb",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:exposed_copper_chain",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:exposed_copper_chest",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:exposed_copper_door",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:exposed_copper_golem_statue",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:exposed_copper_grate",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:exposed_copper_lantern",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:exposed_copper_trapdoor",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:exposed_cut_copper",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:exposed_cut_copper_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:exposed_cut_copper_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:exposed_lightning_rod",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:farmland",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:fern",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:fire",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:fire_coral",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:fire_coral_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:fire_coral_fan",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:fire_coral_wall_fan",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:firefly_bush",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:fletching_table",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:flower_pot",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:flowering_azalea",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:flowering_azalea_leaves",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:frogspawn",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:frosted_ice",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:furnace",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:gilded_blackstone",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:glass",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:glass_pane",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:glow_lichen",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:glowstone",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:gold_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:gold_ore",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:golden_dandelion",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:granite",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:granite_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:granite_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:granite_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:grass_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:gravel",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:gray_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:gray_bed",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:gray_candle",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:gray_candle_cake",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:gray_carpet",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:gray_concrete",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:gray_concrete_powder",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:gray_concrete_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:gray_concrete_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:gray_glazed_terracotta",
+      "reaction": "PUSH",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:gray_shulker_box",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:gray_stained_glass",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:gray_stained_glass_pane",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:gray_terracotta",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:gray_wall_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:gray_wool",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:gray_wool_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:gray_wool_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:green_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:green_bed",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:green_candle",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:green_candle_cake",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:green_carpet",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:green_concrete",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:green_concrete_powder",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:green_concrete_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:green_concrete_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:green_glazed_terracotta",
+      "reaction": "PUSH",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:green_shulker_box",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:green_stained_glass",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:green_stained_glass_pane",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:green_terracotta",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:green_wall_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:green_wool",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:green_wool_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:green_wool_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:grindstone",
+      "reaction": "IMMOVEABLE",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:hanging_roots",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:hay_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:heavy_core",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:heavy_weighted_pressure_plate",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:honey_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:honeycomb_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:hopper",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:horn_coral",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:horn_coral_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:horn_coral_fan",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:horn_coral_wall_fan",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:ice",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:infested_chiseled_stone_bricks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:infested_cobblestone",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:infested_cracked_stone_bricks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:infested_deepslate",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:infested_mossy_stone_bricks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:infested_stone",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:infested_stone_bricks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:iron_bars",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:iron_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:iron_chain",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:iron_door",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:iron_ore",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:iron_trapdoor",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:jack_o_lantern",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:jigsaw",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:jukebox",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:jungle_button",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:jungle_door",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:jungle_fence",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:jungle_fence_gate",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:jungle_hanging_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:jungle_leaves",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:jungle_log",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:jungle_planks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:jungle_pressure_plate",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:jungle_sapling",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:jungle_shelf",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:jungle_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:jungle_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:jungle_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:jungle_trapdoor",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:jungle_wall_hanging_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:jungle_wall_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:jungle_wood",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:kelp",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:kelp_plant",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:ladder",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:lantern",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:lapis_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:lapis_ore",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:large_amethyst_bud",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:large_fern",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:lava",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:lava_cauldron",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:leaf_litter",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:lectern",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:lever",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_blue_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:light_blue_bed",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_blue_candle",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_blue_candle_cake",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_blue_carpet",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_blue_concrete",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_blue_concrete_powder",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_blue_concrete_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_blue_concrete_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_blue_glazed_terracotta",
+      "reaction": "PUSH",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_blue_shulker_box",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:light_blue_stained_glass",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_blue_stained_glass_pane",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_blue_terracotta",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_blue_wall_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:light_blue_wool",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_blue_wool_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_blue_wool_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_gray_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:light_gray_bed",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_gray_candle",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_gray_candle_cake",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_gray_carpet",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_gray_concrete",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_gray_concrete_powder",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_gray_concrete_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_gray_concrete_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_gray_glazed_terracotta",
+      "reaction": "PUSH",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_gray_shulker_box",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:light_gray_stained_glass",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_gray_stained_glass_pane",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_gray_terracotta",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_gray_wall_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:light_gray_wool",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_gray_wool_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_gray_wool_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:light_weighted_pressure_plate",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:lightning_rod",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:lilac",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:lily_of_the_valley",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:lily_pad",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:lime_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:lime_bed",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:lime_candle",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:lime_candle_cake",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:lime_carpet",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:lime_concrete",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:lime_concrete_powder",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:lime_concrete_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:lime_concrete_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:lime_glazed_terracotta",
+      "reaction": "PUSH",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:lime_shulker_box",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:lime_stained_glass",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:lime_stained_glass_pane",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:lime_terracotta",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:lime_wall_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:lime_wool",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:lime_wool_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:lime_wool_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:lodestone",
+      "reaction": "IMMOVEABLE",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:loom",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:magenta_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:magenta_bed",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:magenta_candle",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:magenta_candle_cake",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:magenta_carpet",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:magenta_concrete",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:magenta_concrete_powder",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:magenta_concrete_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:magenta_concrete_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:magenta_glazed_terracotta",
+      "reaction": "PUSH",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:magenta_shulker_box",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:magenta_stained_glass",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:magenta_stained_glass_pane",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:magenta_terracotta",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:magenta_wall_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:magenta_wool",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:magenta_wool_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:magenta_wool_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:magma_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:mangrove_button",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:mangrove_door",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:mangrove_fence",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:mangrove_fence_gate",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:mangrove_hanging_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:mangrove_leaves",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:mangrove_log",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:mangrove_planks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:mangrove_pressure_plate",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:mangrove_propagule",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:mangrove_roots",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:mangrove_shelf",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:mangrove_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:mangrove_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:mangrove_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:mangrove_trapdoor",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:mangrove_wall_hanging_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:mangrove_wall_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:mangrove_wood",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:medium_amethyst_bud",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:melon",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:melon_stem",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:moss_block",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:moss_carpet",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:mossy_cobblestone",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:mossy_cobblestone_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:mossy_cobblestone_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:mossy_cobblestone_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:mossy_stone_brick_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:mossy_stone_brick_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:mossy_stone_brick_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:mossy_stone_bricks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:moving_piston",
+      "reaction": "IMMOVEABLE",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:mud",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:mud_brick_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:mud_brick_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:mud_brick_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:mud_bricks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:muddy_mangrove_roots",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:mushroom_stem",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:mycelium",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:nether_brick_fence",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:nether_brick_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:nether_brick_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:nether_brick_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:nether_bricks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:nether_gold_ore",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:nether_portal",
+      "reaction": "IMMOVEABLE",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:nether_quartz_ore",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:nether_sprouts",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:nether_wart",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:nether_wart_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:netherite_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:netherrack",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:note_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:oak_button",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:oak_door",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:oak_fence",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:oak_fence_gate",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:oak_hanging_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:oak_leaves",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:oak_log",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:oak_planks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:oak_pressure_plate",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:oak_sapling",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:oak_shelf",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:oak_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:oak_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:oak_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:oak_trapdoor",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:oak_wall_hanging_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:oak_wall_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:oak_wood",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:observer",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:obsidian",
+      "reaction": "IMMOVEABLE",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:ochre_froglight",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:open_eyeblossom",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:orange_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:orange_bed",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:orange_candle",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:orange_candle_cake",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:orange_carpet",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:orange_concrete",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:orange_concrete_powder",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:orange_concrete_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:orange_concrete_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:orange_glazed_terracotta",
+      "reaction": "PUSH",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:orange_poplar_leaves",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:orange_shulker_box",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:orange_stained_glass",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:orange_stained_glass_pane",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:orange_terracotta",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:orange_tulip",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:orange_wall_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:orange_wool",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:orange_wool_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:orange_wool_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:oxeye_daisy",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:oxidized_chiseled_copper",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:oxidized_copper",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:oxidized_copper_bars",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:oxidized_copper_bulb",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:oxidized_copper_chain",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:oxidized_copper_chest",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:oxidized_copper_door",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:oxidized_copper_golem_statue",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:oxidized_copper_grate",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:oxidized_copper_lantern",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:oxidized_copper_trapdoor",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:oxidized_cut_copper",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:oxidized_cut_copper_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:oxidized_cut_copper_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:oxidized_lightning_rod",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:packed_ice",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:packed_mud",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pale_hanging_moss",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pale_moss_block",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pale_moss_carpet",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pale_oak_button",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pale_oak_door",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pale_oak_fence",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pale_oak_fence_gate",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pale_oak_hanging_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:pale_oak_leaves",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pale_oak_log",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pale_oak_planks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pale_oak_pressure_plate",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pale_oak_sapling",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pale_oak_shelf",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:pale_oak_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:pale_oak_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pale_oak_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pale_oak_trapdoor",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pale_oak_wall_hanging_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:pale_oak_wall_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:pale_oak_wood",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pearlescent_froglight",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:peony",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:petrified_oak_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:piglin_head",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:piglin_wall_head",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:pink_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:pink_bed",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pink_candle",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pink_candle_cake",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pink_carpet",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pink_concrete",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pink_concrete_powder",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pink_concrete_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pink_concrete_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pink_glazed_terracotta",
+      "reaction": "PUSH",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pink_petals",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pink_shulker_box",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:pink_stained_glass",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pink_stained_glass_pane",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pink_terracotta",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pink_tulip",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pink_wall_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:pink_wool",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pink_wool_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pink_wool_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:piston",
+      "reaction": "IMMOVEABLE",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:piston_head",
+      "reaction": "IMMOVEABLE",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pitcher_crop",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pitcher_plant",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:player_head",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:player_wall_head",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:podzol",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pointed_dripstone",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_andesite",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_andesite_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_andesite_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_basalt",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_blackstone",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_blackstone_brick_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_blackstone_brick_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_blackstone_brick_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_blackstone_bricks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_blackstone_button",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_blackstone_pressure_plate",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_blackstone_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_blackstone_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_blackstone_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_cinnabar",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_cinnabar_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_cinnabar_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_cinnabar_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_deepslate",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_deepslate_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_deepslate_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_deepslate_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_diorite",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_diorite_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_diorite_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_granite",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_granite_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_granite_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_sulfur",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_sulfur_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_sulfur_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_sulfur_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_tuff",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_tuff_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_tuff_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:polished_tuff_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:poplar_button",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:poplar_door",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:poplar_fence",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:poplar_fence_gate",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:poplar_hanging_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:poplar_log",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:poplar_planks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:poplar_pressure_plate",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:poplar_sapling",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:poplar_shelf",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:poplar_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:poplar_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:poplar_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:poplar_trapdoor",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:poplar_wall_hanging_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:poplar_wall_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:poplar_wood",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:poppy",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potatoes",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potent_sulfur",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:potted_acacia_sapling",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_allium",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_azalea_bush",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_azure_bluet",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_bamboo",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_birch_sapling",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_blue_orchid",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_brown_mushroom",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_cactus",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_cherry_sapling",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_closed_eyeblossom",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_cornflower",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_crimson_fungus",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_crimson_roots",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_dandelion",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_dark_oak_sapling",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_dead_bush",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_fern",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_flowering_azalea_bush",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_golden_dandelion",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_jungle_sapling",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_lily_of_the_valley",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_mangrove_propagule",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_oak_sapling",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_open_eyeblossom",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_orange_tulip",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_oxeye_daisy",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_pale_oak_sapling",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_pink_tulip",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_poplar_sapling",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_poppy",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_red_mushroom",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_red_tulip",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_spruce_sapling",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_torchflower",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_warped_fungus",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_warped_roots",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_white_tulip",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:potted_wither_rose",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:powder_snow",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:powder_snow_cauldron",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:powered_rail",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:prismarine",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:prismarine_brick_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:prismarine_brick_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:prismarine_bricks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:prismarine_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:prismarine_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:prismarine_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pumpkin",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:pumpkin_stem",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:purple_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:purple_bed",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:purple_candle",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:purple_candle_cake",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:purple_carpet",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:purple_concrete",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:purple_concrete_powder",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:purple_concrete_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:purple_concrete_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:purple_glazed_terracotta",
+      "reaction": "PUSH",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:purple_shulker_box",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:purple_stained_glass",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:purple_stained_glass_pane",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:purple_terracotta",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:purple_wall_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:purple_wool",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:purple_wool_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:purple_wool_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:purpur_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:purpur_pillar",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:purpur_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:purpur_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:quartz_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:quartz_bricks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:quartz_pillar",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:quartz_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:quartz_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:rail",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:raw_copper_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:raw_gold_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:raw_iron_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:red_bed",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_candle",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_candle_cake",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_carpet",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_concrete",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_concrete_powder",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_concrete_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_concrete_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_glazed_terracotta",
+      "reaction": "PUSH",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_mushroom",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_mushroom_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_nether_brick_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_nether_brick_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_nether_brick_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_nether_bricks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_poplar_leaves",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_sand",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_sandstone",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_sandstone_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_sandstone_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_sandstone_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_shrub",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_shulker_box",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:red_stained_glass",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_stained_glass_pane",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_terracotta",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_tulip",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_wall_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:red_wool",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_wool_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:red_wool_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:redstone_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:redstone_lamp",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:redstone_ore",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:redstone_torch",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:redstone_wall_torch",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:redstone_wire",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:reinforced_deepslate",
+      "reaction": "IMMOVEABLE",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:repeater",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:repeating_command_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:resin_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:resin_brick_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:resin_brick_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:resin_brick_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:resin_bricks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:resin_clump",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:respawn_anchor",
+      "reaction": "IMMOVEABLE",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:rooted_dirt",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:rose_bush",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:sand",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:sandstone",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:sandstone_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:sandstone_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:sandstone_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:scaffolding",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:sculk",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:sculk_catalyst",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:sculk_sensor",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:sculk_shrieker",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:sculk_vein",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:sea_lantern",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:sea_pickle",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:seagrass",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:shelf_mushroom",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:short_dry_grass",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:short_grass",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:shroomlight",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:shulker_box",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:skeleton_skull",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:skeleton_wall_skull",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:slime_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:small_amethyst_bud",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:small_dripleaf",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:smithing_table",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:smoker",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:smooth_basalt",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:smooth_quartz",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:smooth_quartz_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:smooth_quartz_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:smooth_red_sandstone",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:smooth_red_sandstone_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:smooth_red_sandstone_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:smooth_sandstone",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:smooth_sandstone_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:smooth_sandstone_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:smooth_stone",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:smooth_stone_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:sniffer_egg",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:snow",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:snow_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:soul_campfire",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:soul_fire",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:soul_lantern",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:soul_sand",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:soul_soil",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:soul_torch",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:soul_wall_torch",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:spawner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:sponge",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:spore_blossom",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:spruce_button",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:spruce_door",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:spruce_fence",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:spruce_fence_gate",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:spruce_hanging_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:spruce_leaves",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:spruce_log",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:spruce_planks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:spruce_pressure_plate",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:spruce_sapling",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:spruce_shelf",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:spruce_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:spruce_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:spruce_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:spruce_trapdoor",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:spruce_wall_hanging_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:spruce_wall_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:spruce_wood",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:sticky_piston",
+      "reaction": "IMMOVEABLE",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stone",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stone_brick_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stone_brick_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stone_brick_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stone_bricks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stone_button",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stone_pressure_plate",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stone_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stone_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stonecutter",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:straw_bed",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stripped_acacia_log",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stripped_acacia_wood",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stripped_bamboo_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stripped_birch_log",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stripped_birch_wood",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stripped_cherry_log",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stripped_cherry_wood",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stripped_crimson_hyphae",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stripped_crimson_stem",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stripped_dark_oak_log",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stripped_dark_oak_wood",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stripped_jungle_log",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stripped_jungle_wood",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stripped_mangrove_log",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stripped_mangrove_wood",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stripped_oak_log",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stripped_oak_wood",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stripped_pale_oak_log",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stripped_pale_oak_wood",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stripped_poplar_log",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stripped_poplar_wood",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stripped_spruce_log",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stripped_spruce_wood",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stripped_warped_hyphae",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:stripped_warped_stem",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:structure_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:structure_void",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:sugar_cane",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:sulfur",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:sulfur_brick_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:sulfur_brick_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:sulfur_brick_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:sulfur_bricks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:sulfur_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:sulfur_spike",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:sulfur_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:sulfur_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:sunflower",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:suspicious_gravel",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:suspicious_sand",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:sweet_berry_bush",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:tall_dry_grass",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:tall_grass",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:tall_seagrass",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:target",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:terracotta",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:test_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:test_instance_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:tinted_glass",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:tnt",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:torch",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:torchflower",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:torchflower_crop",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:trapped_chest",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:trial_spawner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:tripwire",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:tripwire_hook",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:tube_coral",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:tube_coral_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:tube_coral_fan",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:tube_coral_wall_fan",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:tuff",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:tuff_brick_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:tuff_brick_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:tuff_brick_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:tuff_bricks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:tuff_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:tuff_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:tuff_wall",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:turtle_egg",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:twisting_vines",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:twisting_vines_plant",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:vault",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:verdant_froglight",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:vine",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:void_air",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:wall_torch",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:warped_button",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:warped_door",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:warped_fence",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:warped_fence_gate",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:warped_fungus",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:warped_hanging_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:warped_hyphae",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:warped_nylium",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:warped_planks",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:warped_pressure_plate",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:warped_roots",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:warped_shelf",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:warped_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:warped_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:warped_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:warped_stem",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:warped_trapdoor",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:warped_wall_hanging_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:warped_wall_sign",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:warped_wart_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:water",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:water_cauldron",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_chiseled_copper",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_copper_bars",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_copper_block",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_copper_bulb",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_copper_chain",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_copper_chest",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:waxed_copper_door",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_copper_golem_statue",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:waxed_copper_grate",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_copper_lantern",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_copper_trapdoor",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_cut_copper",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_cut_copper_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_cut_copper_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_exposed_chiseled_copper",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_exposed_copper",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_exposed_copper_bars",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_exposed_copper_bulb",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_exposed_copper_chain",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_exposed_copper_chest",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:waxed_exposed_copper_door",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_exposed_copper_golem_statue",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:waxed_exposed_copper_grate",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_exposed_copper_lantern",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_exposed_copper_trapdoor",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_exposed_cut_copper",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_exposed_cut_copper_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_exposed_cut_copper_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_exposed_lightning_rod",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_lightning_rod",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_oxidized_chiseled_copper",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_oxidized_copper",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_oxidized_copper_bars",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_oxidized_copper_bulb",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_oxidized_copper_chain",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_oxidized_copper_chest",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:waxed_oxidized_copper_door",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_oxidized_copper_golem_statue",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:waxed_oxidized_copper_grate",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_oxidized_copper_lantern",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_oxidized_copper_trapdoor",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_oxidized_cut_copper",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_oxidized_cut_copper_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_oxidized_cut_copper_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_oxidized_lightning_rod",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_weathered_chiseled_copper",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_weathered_copper",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_weathered_copper_bars",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_weathered_copper_bulb",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_weathered_copper_chain",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_weathered_copper_chest",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:waxed_weathered_copper_door",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_weathered_copper_golem_statue",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:waxed_weathered_copper_grate",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_weathered_copper_lantern",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_weathered_copper_trapdoor",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_weathered_cut_copper",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_weathered_cut_copper_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_weathered_cut_copper_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:waxed_weathered_lightning_rod",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:weathered_chiseled_copper",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:weathered_copper",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:weathered_copper_bars",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:weathered_copper_bulb",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:weathered_copper_chain",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:weathered_copper_chest",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:weathered_copper_door",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:weathered_copper_golem_statue",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:weathered_copper_grate",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:weathered_copper_lantern",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:weathered_copper_trapdoor",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:weathered_cut_copper",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:weathered_cut_copper_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:weathered_cut_copper_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:weathered_lightning_rod",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:weeping_vines",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:weeping_vines_plant",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:wet_sponge",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:wheat",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:white_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:white_bed",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:white_candle",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:white_candle_cake",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:white_carpet",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:white_concrete",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:white_concrete_powder",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:white_concrete_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:white_concrete_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:white_glazed_terracotta",
+      "reaction": "PUSH",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:white_shulker_box",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:white_stained_glass",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:white_stained_glass_pane",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:white_terracotta",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:white_tulip",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:white_wall_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:white_wool",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:white_wool_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:white_wool_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:wildflowers",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:wither_rose",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:wither_skeleton_skull",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:wither_skeleton_wall_skull",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:yellow_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:yellow_bed",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:yellow_candle",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:yellow_candle_cake",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:yellow_carpet",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:yellow_concrete",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:yellow_concrete_powder",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:yellow_concrete_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:yellow_concrete_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:yellow_glazed_terracotta",
+      "reaction": "PUSH",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:yellow_poplar_leaves",
+      "reaction": "POPPED",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:yellow_shulker_box",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:yellow_stained_glass",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:yellow_stained_glass_pane",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:yellow_terracotta",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:yellow_wall_banner",
+      "reaction": "PUSH_PULL",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:yellow_wool",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:yellow_wool_slab",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:yellow_wool_stairs",
+      "reaction": "PUSH_PULL",
+      "blockEntity": false
+    },
+    {
+      "id": "minecraft:zombie_head",
+      "reaction": "POPPED",
+      "blockEntity": true
+    },
+    {
+      "id": "minecraft:zombie_wall_head",
+      "reaction": "POPPED",
+      "blockEntity": true
+    }
+  ],
+  "sources": [
+    {
+      "path": "net/minecraft/world/level/block/Blocks.java",
+      "sha256": "9c0112d10541541760227ab0dd22f96cef49540de6ade2a4b9c74b02ef8ffb8b"
+    },
+    {
+      "path": "net/minecraft/world/level/block/state/BlockBehaviour.java",
+      "sha256": "c640aa13b838fbc600ca3774284a162daaf85ec5ca599ea2b2e1e029c14c15a0"
+    },
+    {
+      "path": "net/minecraft/world/level/block/piston/PistonBaseBlock.java",
+      "sha256": "d4eaa183682a488756569b8c12af418e616ab08c6a08edf4698561fb38c0b21a"
+    },
+    {
+      "path": "net/minecraft/world/level/block/piston/PistonStructureResolver.java",
+      "sha256": "15ae86d63796b92769f2777073c9d9454f05a606f6998bf8a8f3badd12884a18"
+    },
+    {
+      "path": "net/minecraft/world/level/block/piston/PistonMovingBlockEntity.java",
+      "sha256": "ebff6b3c117ec181cc00af1c89318845110330f0695598f8bb3b5da08d497c5a"
+    }
+  ]
+}

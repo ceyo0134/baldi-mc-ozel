@@ -1,0 +1,257 @@
+{
+  "effects": [
+    {
+      "id": "speed",
+      "name": "Speed",
+      "category": "beneficial",
+      "color": 3402751
+    },
+    {
+      "id": "slowness",
+      "name": "Slowness",
+      "category": "harmful",
+      "color": 9154528
+    },
+    {
+      "id": "haste",
+      "name": "Haste",
+      "category": "beneficial",
+      "color": 14270531
+    },
+    {
+      "id": "mining_fatigue",
+      "name": "Mining Fatigue",
+      "category": "harmful",
+      "color": 4866583
+    },
+    {
+      "id": "strength",
+      "name": "Strength",
+      "category": "beneficial",
+      "color": 16762624
+    },
+    {
+      "id": "instant_health",
+      "name": "Instant Health",
+      "category": "beneficial",
+      "color": 16262179
+    },
+    {
+      "id": "instant_damage",
+      "name": "Instant Damage",
+      "category": "harmful",
+      "color": 11101546
+    },
+    {
+      "id": "jump_boost",
+      "name": "Jump Boost",
+      "category": "beneficial",
+      "color": 16646020
+    },
+    {
+      "id": "nausea",
+      "name": "Nausea",
+      "category": "harmful",
+      "color": 5578058
+    },
+    {
+      "id": "regeneration",
+      "name": "Regeneration",
+      "category": "beneficial",
+      "color": 13458603
+    },
+    {
+      "id": "resistance",
+      "name": "Resistance",
+      "category": "beneficial",
+      "color": 9520880
+    },
+    {
+      "id": "fire_resistance",
+      "name": "Fire Resistance",
+      "category": "beneficial",
+      "color": 16750848
+    },
+    {
+      "id": "water_breathing",
+      "name": "Water Breathing",
+      "category": "beneficial",
+      "color": 10017472
+    },
+    {
+      "id": "invisibility",
+      "name": "Invisibility",
+      "category": "beneficial",
+      "color": 16185078
+    },
+    {
+      "id": "blindness",
+      "name": "Blindness",
+      "category": "harmful",
+      "color": 2039587
+    },
+    {
+      "id": "night_vision",
+      "name": "Night Vision",
+      "category": "beneficial",
+      "color": 12779366
+    },
+    {
+      "id": "hunger",
+      "name": "Hunger",
+      "category": "harmful",
+      "color": 5797459
+    },
+    {
+      "id": "weakness",
+      "name": "Weakness",
+      "category": "harmful",
+      "color": 4738376
+    },
+    {
+      "id": "poison",
+      "name": "Poison",
+      "category": "harmful",
+      "color": 8889187
+    },
+    {
+      "id": "wither",
+      "name": "Wither",
+      "category": "harmful",
+      "color": 7561558
+    },
+    {
+      "id": "health_boost",
+      "name": "Health Boost",
+      "category": "beneficial",
+      "color": 16284963
+    },
+    {
+      "id": "absorption",
+      "name": "Absorption",
+      "category": "beneficial",
+      "color": 2445989
+    },
+    {
+      "id": "saturation",
+      "name": "Saturation",
+      "category": "beneficial",
+      "color": 16262179
+    },
+    {
+      "id": "glowing",
+      "name": "Glowing",
+      "category": "neutral",
+      "color": 9740385
+    },
+    {
+      "id": "levitation",
+      "name": "Levitation",
+      "category": "harmful",
+      "color": 13565951
+    },
+    {
+      "id": "luck",
+      "name": "Luck",
+      "category": "beneficial",
+      "color": 5882118
+    },
+    {
+      "id": "unluck",
+      "name": "Bad Luck",
+      "category": "harmful",
+      "color": 12624973
+    },
+    {
+      "id": "slow_falling",
+      "name": "Slow Falling",
+      "category": "beneficial",
+      "color": 15978425
+    },
+    {
+      "id": "conduit_power",
+      "name": "Conduit Power",
+      "category": "beneficial",
+      "color": 1950417
+    },
+    {
+      "id": "dolphins_grace",
+      "name": "Dolphin's Grace",
+      "category": "beneficial",
+      "color": 8954814
+    },
+    {
+      "id": "bad_omen",
+      "name": "Bad Omen",
+      "category": "neutral",
+      "color": 745784
+    },
+    {
+      "id": "hero_of_the_village",
+      "name": "Hero of the Village",
+      "category": "beneficial",
+      "color": 4521796
+    },
+    {
+      "id": "darkness",
+      "name": "Darkness",
+      "category": "harmful",
+      "color": 2696993
+    },
+    {
+      "id": "trial_omen",
+      "name": "Trial Omen",
+      "category": "neutral",
+      "color": 1484454
+    },
+    {
+      "id": "raid_omen",
+      "name": "Raid Omen",
+      "category": "neutral",
+      "color": 14565464
+    },
+    {
+      "id": "wind_charged",
+      "name": "Wind Charged",
+      "category": "harmful",
+      "color": 12438015
+    },
+    {
+      "id": "weaving",
+      "name": "Weaving",
+      "category": "harmful",
+      "color": 7891290
+    },
+    {
+      "id": "oozing",
+      "name": "Oozing",
+      "category": "harmful",
+      "color": 10092451
+    },
+    {
+      "id": "infested",
+      "name": "Infested",
+      "category": "harmful",
+      "color": 9214860
+    },
+    {
+      "id": "breath_of_the_nautilus",
+      "name": "Breath of the Nautilus",
+      "category": "beneficial",
+      "color": 65518
+    }
+  ],
+  "infinite": "\u221e",
+  "levels": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V",
+    "VI",
+    "VII",
+    "VIII",
+    "IX",
+    "X"
+  ]
+}

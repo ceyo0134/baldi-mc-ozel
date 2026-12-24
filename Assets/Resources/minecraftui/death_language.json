@@ -1,0 +1,460 @@
+{
+  "entries": [
+    {
+      "key": "death.attack.anvil",
+      "value": "%1$s was squashed by a falling anvil"
+    },
+    {
+      "key": "death.attack.anvil.player",
+      "value": "%1$s was squashed by a falling anvil while fighting %2$s"
+    },
+    {
+      "key": "death.attack.arrow",
+      "value": "%1$s was shot by %2$s"
+    },
+    {
+      "key": "death.attack.arrow.item",
+      "value": "%1$s was shot by %2$s using %3$s"
+    },
+    {
+      "key": "death.attack.badRespawnPoint.link",
+      "value": "Intentional Game Design"
+    },
+    {
+      "key": "death.attack.badRespawnPoint.message",
+      "value": "%1$s was killed by %2$s"
+    },
+    {
+      "key": "death.attack.cactus",
+      "value": "%1$s was pricked to death"
+    },
+    {
+      "key": "death.attack.cactus.player",
+      "value": "%1$s walked into a cactus while trying to escape %2$s"
+    },
+    {
+      "key": "death.attack.cramming",
+      "value": "%1$s was squished too much"
+    },
+    {
+      "key": "death.attack.cramming.player",
+      "value": "%1$s was squashed by %2$s"
+    },
+    {
+      "key": "death.attack.dragonBreath",
+      "value": "%1$s was roasted in dragon's breath"
+    },
+    {
+      "key": "death.attack.dragonBreath.player",
+      "value": "%1$s was roasted in dragon's breath by %2$s"
+    },
+    {
+      "key": "death.attack.drown",
+      "value": "%1$s drowned"
+    },
+    {
+      "key": "death.attack.drown.player",
+      "value": "%1$s drowned while trying to escape %2$s"
+    },
+    {
+      "key": "death.attack.dryout",
+      "value": "%1$s died from dehydration"
+    },
+    {
+      "key": "death.attack.dryout.player",
+      "value": "%1$s died from dehydration while trying to escape %2$s"
+    },
+    {
+      "key": "death.attack.even_more_magic",
+      "value": "%1$s was killed by even more magic"
+    },
+    {
+      "key": "death.attack.explosion",
+      "value": "%1$s blew up"
+    },
+    {
+      "key": "death.attack.explosion.player",
+      "value": "%1$s was blown up by %2$s"
+    },
+    {
+      "key": "death.attack.explosion.player.item",
+      "value": "%1$s was blown up by %2$s using %3$s"
+    },
+    {
+      "key": "death.attack.fall",
+      "value": "%1$s hit the ground too hard"
+    },
+    {
+      "key": "death.attack.fall.player",
+      "value": "%1$s hit the ground too hard while trying to escape %2$s"
+    },
+    {
+      "key": "death.attack.fallingBlock",
+      "value": "%1$s was squashed by a falling block"
+    },
+    {
+      "key": "death.attack.fallingBlock.player",
+      "value": "%1$s was squashed by a falling block while fighting %2$s"
+    },
+    {
+      "key": "death.attack.fallingStalactite",
+      "value": "%1$s was skewered by a falling stalactite"
+    },
+    {
+      "key": "death.attack.fallingStalactite.player",
+      "value": "%1$s was skewered by a falling stalactite while fighting %2$s"
+    },
+    {
+      "key": "death.attack.fireball",
+      "value": "%1$s was fireballed by %2$s"
+    },
+    {
+      "key": "death.attack.fireball.item",
+      "value": "%1$s was fireballed by %2$s using %3$s"
+    },
+    {
+      "key": "death.attack.fireworks",
+      "value": "%1$s went off with a bang"
+    },
+    {
+      "key": "death.attack.fireworks.item",
+      "value": "%1$s went off with a bang due to a firework fired from %3$s by %2$s"
+    },
+    {
+      "key": "death.attack.fireworks.player",
+      "value": "%1$s went off with a bang while fighting %2$s"
+    },
+    {
+      "key": "death.attack.flyIntoWall",
+      "value": "%1$s experienced kinetic energy"
+    },
+    {
+      "key": "death.attack.flyIntoWall.player",
+      "value": "%1$s experienced kinetic energy while trying to escape %2$s"
+    },
+    {
+      "key": "death.attack.freeze",
+      "value": "%1$s froze to death"
+    },
+    {
+      "key": "death.attack.freeze.player",
+      "value": "%1$s was frozen to death by %2$s"
+    },
+    {
+      "key": "death.attack.generic",
+      "value": "%1$s died"
+    },
+    {
+      "key": "death.attack.generic.player",
+      "value": "%1$s died because of %2$s"
+    },
+    {
+      "key": "death.attack.genericKill",
+      "value": "%1$s was killed"
+    },
+    {
+      "key": "death.attack.genericKill.player",
+      "value": "%1$s was killed while fighting %2$s"
+    },
+    {
+      "key": "death.attack.hotFloor",
+      "value": "%1$s discovered the floor was lava"
+    },
+    {
+      "key": "death.attack.hotFloor.player",
+      "value": "%1$s walked into the danger zone due to %2$s"
+    },
+    {
+      "key": "death.attack.indirectMagic",
+      "value": "%1$s was killed by %2$s using magic"
+    },
+    {
+      "key": "death.attack.indirectMagic.item",
+      "value": "%1$s was killed by %2$s using %3$s"
+    },
+    {
+      "key": "death.attack.inFire",
+      "value": "%1$s went up in flames"
+    },
+    {
+      "key": "death.attack.inFire.player",
+      "value": "%1$s walked into fire while fighting %2$s"
+    },
+    {
+      "key": "death.attack.inWall",
+      "value": "%1$s suffocated in a wall"
+    },
+    {
+      "key": "death.attack.inWall.player",
+      "value": "%1$s suffocated in a wall while fighting %2$s"
+    },
+    {
+      "key": "death.attack.lava",
+      "value": "%1$s tried to swim in lava"
+    },
+    {
+      "key": "death.attack.lava.player",
+      "value": "%1$s tried to swim in lava to escape %2$s"
+    },
+    {
+      "key": "death.attack.lightningBolt",
+      "value": "%1$s was struck by lightning"
+    },
+    {
+      "key": "death.attack.lightningBolt.player",
+      "value": "%1$s was struck by lightning while fighting %2$s"
+    },
+    {
+      "key": "death.attack.mace_smash",
+      "value": "%1$s was smashed by %2$s"
+    },
+    {
+      "key": "death.attack.mace_smash.item",
+      "value": "%1$s was smashed by %2$s with %3$s"
+    },
+    {
+      "key": "death.attack.magic",
+      "value": "%1$s was killed by magic"
+    },
+    {
+      "key": "death.attack.magic.player",
+      "value": "%1$s was killed by magic while trying to escape %2$s"
+    },
+    {
+      "key": "death.attack.message_too_long",
+      "value": "Actually, the message was too long to deliver fully. Sorry! Here's a stripped version: %s"
+    },
+    {
+      "key": "death.attack.mob",
+      "value": "%1$s was slain by %2$s"
+    },
+    {
+      "key": "death.attack.mob.item",
+      "value": "%1$s was slain by %2$s using %3$s"
+    },
+    {
+      "key": "death.attack.onFire",
+      "value": "%1$s burned to death"
+    },
+    {
+      "key": "death.attack.onFire.item",
+      "value": "%1$s was burned to a crisp while fighting %2$s wielding %3$s"
+    },
+    {
+      "key": "death.attack.onFire.player",
+      "value": "%1$s was burned to a crisp while fighting %2$s"
+    },
+    {
+      "key": "death.attack.outOfWorld",
+      "value": "%1$s fell out of the world"
+    },
+    {
+      "key": "death.attack.outOfWorld.player",
+      "value": "%1$s didn't want to live in the same world as %2$s"
+    },
+    {
+      "key": "death.attack.outsideBorder",
+      "value": "%1$s left the confines of this world"
+    },
+    {
+      "key": "death.attack.outsideBorder.player",
+      "value": "%1$s left the confines of this world while fighting %2$s"
+    },
+    {
+      "key": "death.attack.player",
+      "value": "%1$s was slain by %2$s"
+    },
+    {
+      "key": "death.attack.player.item",
+      "value": "%1$s was slain by %2$s using %3$s"
+    },
+    {
+      "key": "death.attack.sonic_boom",
+      "value": "%1$s was obliterated by a sonically-charged shriek"
+    },
+    {
+      "key": "death.attack.sonic_boom.item",
+      "value": "%1$s was obliterated by a sonically-charged shriek while trying to escape %2$s wielding %3$s"
+    },
+    {
+      "key": "death.attack.sonic_boom.player",
+      "value": "%1$s was obliterated by a sonically-charged shriek while trying to escape %2$s"
+    },
+    {
+      "key": "death.attack.spear",
+      "value": "%1$s was speared by %2$s"
+    },
+    {
+      "key": "death.attack.spear.item",
+      "value": "%1$s was speared by %2$s using %3$s"
+    },
+    {
+      "key": "death.attack.stalagmite",
+      "value": "%1$s was impaled on a stalagmite"
+    },
+    {
+      "key": "death.attack.stalagmite.player",
+      "value": "%1$s was impaled on a stalagmite while fighting %2$s"
+    },
+    {
+      "key": "death.attack.starve",
+      "value": "%1$s starved to death"
+    },
+    {
+      "key": "death.attack.starve.player",
+      "value": "%1$s starved to death while fighting %2$s"
+    },
+    {
+      "key": "death.attack.sting",
+      "value": "%1$s was stung to death"
+    },
+    {
+      "key": "death.attack.sting.item",
+      "value": "%1$s was stung to death by %2$s using %3$s"
+    },
+    {
+      "key": "death.attack.sting.player",
+      "value": "%1$s was stung to death by %2$s"
+    },
+    {
+      "key": "death.attack.sulfurCubeHot",
+      "value": "%1$s died because not just the floor is lava"
+    },
+    {
+      "key": "death.attack.sulfurCubeHot.item",
+      "value": "%2$s showed %1$s that not just the floor is lava using %3$s"
+    },
+    {
+      "key": "death.attack.sulfurCubeHot.player",
+      "value": "%2$s showed %1$s that not just the floor is lava"
+    },
+    {
+      "key": "death.attack.sweetBerryBush",
+      "value": "%1$s was poked to death by a sweet berry bush"
+    },
+    {
+      "key": "death.attack.sweetBerryBush.player",
+      "value": "%1$s was poked to death by a sweet berry bush while trying to escape %2$s"
+    },
+    {
+      "key": "death.attack.thorns",
+      "value": "%1$s was killed while trying to hurt %2$s"
+    },
+    {
+      "key": "death.attack.thorns.item",
+      "value": "%1$s was killed by %3$s while trying to hurt %2$s"
+    },
+    {
+      "key": "death.attack.thrown",
+      "value": "%1$s was pummeled by %2$s"
+    },
+    {
+      "key": "death.attack.thrown.item",
+      "value": "%1$s was pummeled by %2$s using %3$s"
+    },
+    {
+      "key": "death.attack.trident",
+      "value": "%1$s was impaled by %2$s"
+    },
+    {
+      "key": "death.attack.trident.item",
+      "value": "%1$s was impaled by %2$s with %3$s"
+    },
+    {
+      "key": "death.attack.wither",
+      "value": "%1$s withered away"
+    },
+    {
+      "key": "death.attack.wither.player",
+      "value": "%1$s withered away while fighting %2$s"
+    },
+    {
+      "key": "death.attack.witherSkull",
+      "value": "%1$s was shot by a skull from %2$s"
+    },
+    {
+      "key": "death.attack.witherSkull.item",
+      "value": "%1$s was shot by a skull from %2$s using %3$s"
+    },
+    {
+      "key": "death.fell.accident.generic",
+      "value": "%1$s fell from a high place"
+    },
+    {
+      "key": "death.fell.accident.ladder",
+      "value": "%1$s fell off a ladder"
+    },
+    {
+      "key": "death.fell.accident.other_climbable",
+      "value": "%1$s fell while climbing"
+    },
+    {
+      "key": "death.fell.accident.scaffolding",
+      "value": "%1$s fell off scaffolding"
+    },
+    {
+      "key": "death.fell.accident.twisting_vines",
+      "value": "%1$s fell off some twisting vines"
+    },
+    {
+      "key": "death.fell.accident.vines",
+      "value": "%1$s fell off some vines"
+    },
+    {
+      "key": "death.fell.accident.weeping_vines",
+      "value": "%1$s fell off some weeping vines"
+    },
+    {
+      "key": "death.fell.assist",
+      "value": "%1$s was doomed to fall by %2$s"
+    },
+    {
+      "key": "death.fell.assist.item",
+      "value": "%1$s was doomed to fall by %2$s using %3$s"
+    },
+    {
+      "key": "death.fell.finish",
+      "value": "%1$s fell too far and was finished by %2$s"
+    },
+    {
+      "key": "death.fell.finish.item",
+      "value": "%1$s fell too far and was finished by %2$s using %3$s"
+    },
+    {
+      "key": "death.fell.killer",
+      "value": "%1$s was doomed to fall"
+    },
+    {
+      "key": "deathScreen.quit.confirm",
+      "value": "Are you sure you want to quit?"
+    },
+    {
+      "key": "deathScreen.respawn",
+      "value": "Respawn"
+    },
+    {
+      "key": "deathScreen.score",
+      "value": "Score"
+    },
+    {
+      "key": "deathScreen.score.value",
+      "value": "Score: %s"
+    },
+    {
+      "key": "deathScreen.spectate",
+      "value": "Spectate World"
+    },
+    {
+      "key": "deathScreen.title",
+      "value": "You Died!"
+    },
+    {
+      "key": "deathScreen.title.hardcore",
+      "value": "Game Over!"
+    },
+    {
+      "key": "deathScreen.titleScreen",
+      "value": "Title Screen"
+    }
+  ]
+}

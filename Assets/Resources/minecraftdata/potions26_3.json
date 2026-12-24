@@ -1,0 +1,455 @@
+{
+  "potions": [
+    {
+      "id": "water",
+      "effects": []
+    },
+    {
+      "id": "mundane",
+      "effects": []
+    },
+    {
+      "id": "thick",
+      "effects": []
+    },
+    {
+      "id": "awkward",
+      "effects": []
+    },
+    {
+      "id": "night_vision",
+      "effects": [
+        {
+          "id": "night_vision",
+          "duration": 3600,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "long_night_vision",
+      "effects": [
+        {
+          "id": "night_vision",
+          "duration": 9600,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "invisibility",
+      "effects": [
+        {
+          "id": "invisibility",
+          "duration": 3600,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "long_invisibility",
+      "effects": [
+        {
+          "id": "invisibility",
+          "duration": 9600,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "leaping",
+      "effects": [
+        {
+          "id": "jump_boost",
+          "duration": 3600,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "long_leaping",
+      "effects": [
+        {
+          "id": "jump_boost",
+          "duration": 9600,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "strong_leaping",
+      "effects": [
+        {
+          "id": "jump_boost",
+          "duration": 1800,
+          "amplifier": 1
+        }
+      ]
+    },
+    {
+      "id": "fire_resistance",
+      "effects": [
+        {
+          "id": "fire_resistance",
+          "duration": 3600,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "long_fire_resistance",
+      "effects": [
+        {
+          "id": "fire_resistance",
+          "duration": 9600,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "swiftness",
+      "effects": [
+        {
+          "id": "speed",
+          "duration": 3600,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "long_swiftness",
+      "effects": [
+        {
+          "id": "speed",
+          "duration": 9600,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "strong_swiftness",
+      "effects": [
+        {
+          "id": "speed",
+          "duration": 1800,
+          "amplifier": 1
+        }
+      ]
+    },
+    {
+      "id": "slowness",
+      "effects": [
+        {
+          "id": "slowness",
+          "duration": 1800,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "long_slowness",
+      "effects": [
+        {
+          "id": "slowness",
+          "duration": 4800,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "strong_slowness",
+      "effects": [
+        {
+          "id": "slowness",
+          "duration": 400,
+          "amplifier": 3
+        }
+      ]
+    },
+    {
+      "id": "turtle_master",
+      "effects": [
+        {
+          "id": "slowness",
+          "duration": 400,
+          "amplifier": 3
+        },
+        {
+          "id": "resistance",
+          "duration": 400,
+          "amplifier": 2
+        }
+      ]
+    },
+    {
+      "id": "long_turtle_master",
+      "effects": [
+        {
+          "id": "slowness",
+          "duration": 800,
+          "amplifier": 3
+        },
+        {
+          "id": "resistance",
+          "duration": 800,
+          "amplifier": 2
+        }
+      ]
+    },
+    {
+      "id": "strong_turtle_master",
+      "effects": [
+        {
+          "id": "slowness",
+          "duration": 400,
+          "amplifier": 5
+        },
+        {
+          "id": "resistance",
+          "duration": 400,
+          "amplifier": 3
+        }
+      ]
+    },
+    {
+      "id": "water_breathing",
+      "effects": [
+        {
+          "id": "water_breathing",
+          "duration": 3600,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "long_water_breathing",
+      "effects": [
+        {
+          "id": "water_breathing",
+          "duration": 9600,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "healing",
+      "effects": [
+        {
+          "id": "instant_health",
+          "duration": 1,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "strong_healing",
+      "effects": [
+        {
+          "id": "instant_health",
+          "duration": 1,
+          "amplifier": 1
+        }
+      ]
+    },
+    {
+      "id": "harming",
+      "effects": [
+        {
+          "id": "instant_damage",
+          "duration": 1,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "strong_harming",
+      "effects": [
+        {
+          "id": "instant_damage",
+          "duration": 1,
+          "amplifier": 1
+        }
+      ]
+    },
+    {
+      "id": "poison",
+      "effects": [
+        {
+          "id": "poison",
+          "duration": 900,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "long_poison",
+      "effects": [
+        {
+          "id": "poison",
+          "duration": 1800,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "strong_poison",
+      "effects": [
+        {
+          "id": "poison",
+          "duration": 432,
+          "amplifier": 1
+        }
+      ]
+    },
+    {
+      "id": "regeneration",
+      "effects": [
+        {
+          "id": "regeneration",
+          "duration": 900,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "long_regeneration",
+      "effects": [
+        {
+          "id": "regeneration",
+          "duration": 1800,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "strong_regeneration",
+      "effects": [
+        {
+          "id": "regeneration",
+          "duration": 450,
+          "amplifier": 1
+        }
+      ]
+    },
+    {
+      "id": "strength",
+      "effects": [
+        {
+          "id": "strength",
+          "duration": 3600,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "long_strength",
+      "effects": [
+        {
+          "id": "strength",
+          "duration": 9600,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "strong_strength",
+      "effects": [
+        {
+          "id": "strength",
+          "duration": 1800,
+          "amplifier": 1
+        }
+      ]
+    },
+    {
+      "id": "weakness",
+      "effects": [
+        {
+          "id": "weakness",
+          "duration": 1800,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "long_weakness",
+      "effects": [
+        {
+          "id": "weakness",
+          "duration": 4800,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "luck",
+      "effects": [
+        {
+          "id": "luck",
+          "duration": 6000,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "slow_falling",
+      "effects": [
+        {
+          "id": "slow_falling",
+          "duration": 1800,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "long_slow_falling",
+      "effects": [
+        {
+          "id": "slow_falling",
+          "duration": 4800,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "wind_charged",
+      "effects": [
+        {
+          "id": "wind_charged",
+          "duration": 3600,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "weaving",
+      "effects": [
+        {
+          "id": "weaving",
+          "duration": 3600,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "oozing",
+      "effects": [
+        {
+          "id": "oozing",
+          "duration": 3600,
+          "amplifier": 0
+        }
+      ]
+    },
+    {
+      "id": "infested",
+      "effects": [
+        {
+          "id": "infested",
+          "duration": 3600,
+          "amplifier": 0
+        }
+      ]
+    }
+  ]
+}

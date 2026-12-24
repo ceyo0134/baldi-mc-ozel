@@ -1,0 +1,243 @@
+{
+  "version": "26.3",
+  "blocks": [
+    {
+      "id": "minecraft:anvil",
+      "kind": "anvil",
+      "delay": 2,
+      "blockClass": "AnvilBlock"
+    },
+    {
+      "id": "minecraft:black_concrete_powder",
+      "kind": "concrete",
+      "delay": 2,
+      "blockClass": "ConcretePowderBlock"
+    },
+    {
+      "id": "minecraft:blue_concrete_powder",
+      "kind": "concrete",
+      "delay": 2,
+      "blockClass": "ConcretePowderBlock"
+    },
+    {
+      "id": "minecraft:brown_concrete_powder",
+      "kind": "concrete",
+      "delay": 2,
+      "blockClass": "ConcretePowderBlock"
+    },
+    {
+      "id": "minecraft:chipped_anvil",
+      "kind": "anvil",
+      "delay": 2,
+      "blockClass": "AnvilBlock"
+    },
+    {
+      "id": "minecraft:cyan_concrete_powder",
+      "kind": "concrete",
+      "delay": 2,
+      "blockClass": "ConcretePowderBlock"
+    },
+    {
+      "id": "minecraft:damaged_anvil",
+      "kind": "anvil",
+      "delay": 2,
+      "blockClass": "AnvilBlock"
+    },
+    {
+      "id": "minecraft:dragon_egg",
+      "kind": "ordinary",
+      "delay": 5,
+      "blockClass": "DragonEggBlock"
+    },
+    {
+      "id": "minecraft:gravel",
+      "kind": "ordinary",
+      "delay": 2,
+      "blockClass": "ColoredFallingBlock"
+    },
+    {
+      "id": "minecraft:gray_concrete_powder",
+      "kind": "concrete",
+      "delay": 2,
+      "blockClass": "ConcretePowderBlock"
+    },
+    {
+      "id": "minecraft:green_concrete_powder",
+      "kind": "concrete",
+      "delay": 2,
+      "blockClass": "ConcretePowderBlock"
+    },
+    {
+      "id": "minecraft:light_blue_concrete_powder",
+      "kind": "concrete",
+      "delay": 2,
+      "blockClass": "ConcretePowderBlock"
+    },
+    {
+      "id": "minecraft:light_gray_concrete_powder",
+      "kind": "concrete",
+      "delay": 2,
+      "blockClass": "ConcretePowderBlock"
+    },
+    {
+      "id": "minecraft:lime_concrete_powder",
+      "kind": "concrete",
+      "delay": 2,
+      "blockClass": "ConcretePowderBlock"
+    },
+    {
+      "id": "minecraft:magenta_concrete_powder",
+      "kind": "concrete",
+      "delay": 2,
+      "blockClass": "ConcretePowderBlock"
+    },
+    {
+      "id": "minecraft:orange_concrete_powder",
+      "kind": "concrete",
+      "delay": 2,
+      "blockClass": "ConcretePowderBlock"
+    },
+    {
+      "id": "minecraft:pink_concrete_powder",
+      "kind": "concrete",
+      "delay": 2,
+      "blockClass": "ConcretePowderBlock"
+    },
+    {
+      "id": "minecraft:pointed_dripstone",
+      "kind": "speleothem",
+      "delay": 2,
+      "blockClass": "PointedDripstoneBlock"
+    },
+    {
+      "id": "minecraft:purple_concrete_powder",
+      "kind": "concrete",
+      "delay": 2,
+      "blockClass": "ConcretePowderBlock"
+    },
+    {
+      "id": "minecraft:red_concrete_powder",
+      "kind": "concrete",
+      "delay": 2,
+      "blockClass": "ConcretePowderBlock"
+    },
+    {
+      "id": "minecraft:red_sand",
+      "kind": "ordinary",
+      "delay": 2,
+      "blockClass": "SandBlock"
+    },
+    {
+      "id": "minecraft:sand",
+      "kind": "ordinary",
+      "delay": 2,
+      "blockClass": "SandBlock"
+    },
+    {
+      "id": "minecraft:scaffolding",
+      "kind": "scaffolding",
+      "delay": 1,
+      "blockClass": "ScaffoldingBlock"
+    },
+    {
+      "id": "minecraft:sulfur_spike",
+      "kind": "speleothem",
+      "delay": 2,
+      "blockClass": "SulfurSpikeBlock"
+    },
+    {
+      "id": "minecraft:suspicious_gravel",
+      "kind": "brushable",
+      "delay": 2,
+      "blockClass": "BrushableBlock"
+    },
+    {
+      "id": "minecraft:suspicious_sand",
+      "kind": "brushable",
+      "delay": 2,
+      "blockClass": "BrushableBlock"
+    },
+    {
+      "id": "minecraft:white_concrete_powder",
+      "kind": "concrete",
+      "delay": 2,
+      "blockClass": "ConcretePowderBlock"
+    },
+    {
+      "id": "minecraft:yellow_concrete_powder",
+      "kind": "concrete",
+      "delay": 2,
+      "blockClass": "ConcretePowderBlock"
+    }
+  ],
+  "sources": [
+    {
+      "path": "net/minecraft/world/damagesource/DamageSources.java",
+      "sha256": "0313960c402ca953717556120cd24cfd10a0d561378acc673133a6ab6579ae5a"
+    },
+    {
+      "path": "net/minecraft/world/entity/Entity.java",
+      "sha256": "6a2626dbae9fc65f4556e1ca9071991fb3b128b2425514a8e76f8eb1f687f1af"
+    },
+    {
+      "path": "net/minecraft/world/entity/EntityTypes.java",
+      "sha256": "ba1ff068b2d534c95a95a876de811f7feaec14df80d5a143f02d52936cc7909b"
+    },
+    {
+      "path": "net/minecraft/world/entity/item/FallingBlockEntity.java",
+      "sha256": "6e75290c9798cd724b8c4002016a3bc073f82d24f0f1ab1e7bffae4a1b748122"
+    },
+    {
+      "path": "net/minecraft/world/level/block/AnvilBlock.java",
+      "sha256": "e840b6a9ea7f2c0a62143a755e54880adcb42ac2830b5d4fa11488b8f2664df8"
+    },
+    {
+      "path": "net/minecraft/world/level/block/BaseEntityBlock.java",
+      "sha256": "8bc59a8a423f81a296d8ea93119eeefa224680767d65944ae64aa11e3177172c"
+    },
+    {
+      "path": "net/minecraft/world/level/block/BrushableBlock.java",
+      "sha256": "12f413d5d1ed54d581ceec0718e59358240c2f1e0fa23db40778f7cef1ed3c49"
+    },
+    {
+      "path": "net/minecraft/world/level/block/ColoredFallingBlock.java",
+      "sha256": "4590a39ff5b55046bc3d428dbc44f8e3483844e727afc0bcd4afa141b68ea90a"
+    },
+    {
+      "path": "net/minecraft/world/level/block/ConcretePowderBlock.java",
+      "sha256": "7901a58c3f6cf25ffc4f1ff76123670be3c3a1fdfc8d31639f2e8c8d366c686f"
+    },
+    {
+      "path": "net/minecraft/world/level/block/DragonEggBlock.java",
+      "sha256": "d8fce8add7cbc6b09b3e2a8969877c3836c848ecd44e603427b8d8949991e470"
+    },
+    {
+      "path": "net/minecraft/world/level/block/FallingBlock.java",
+      "sha256": "466e36c330cd8d8a42158ef8fe2ce64e3447860d25663a1f2e6431c4eeb625f2"
+    },
+    {
+      "path": "net/minecraft/world/level/block/PointedDripstoneBlock.java",
+      "sha256": "9a91d23e293559257425a6c200cc1938b26bb109812fbb84c9ebe47cea621582"
+    },
+    {
+      "path": "net/minecraft/world/level/block/SandBlock.java",
+      "sha256": "c5925b8b2d5feb83e3125dbb5fe6cb47119f9955bd59d041aa848d5af0c78232"
+    },
+    {
+      "path": "net/minecraft/world/level/block/ScaffoldingBlock.java",
+      "sha256": "ded92732c30cf8712dfcc8ac4761076971b30d10355e59de956fd251a5744c31"
+    },
+    {
+      "path": "net/minecraft/world/level/block/SpeleothemBlock.java",
+      "sha256": "2c08aa63b8eba848e63fcdc7e269c7b7312a27c177d58f54162aa1b27d13e228"
+    },
+    {
+      "path": "net/minecraft/world/level/block/SulfurSpikeBlock.java",
+      "sha256": "48c22415b44ad4bf74ddfd1e60d01c3d746817b2da60fbab520de775068d69a9"
+    },
+    {
+      "path": "version.json",
+      "sha256": "70444a856374443fbd57e4b23e9acfdd50309b25906ced3e3cf658abf25dd3ae"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "entries": [
+    {
+      "id": "minecraft:book",
+      "weight": 5,
+      "minimum": 1,
+      "maximum": 1,
+      "potion": "",
+      "enchantment": "minecraft:soul_speed"
+    },
+    {
+      "id": "minecraft:iron_boots",
+      "weight": 8,
+      "minimum": 1,
+      "maximum": 1,
+      "potion": "",
+      "enchantment": "minecraft:soul_speed"
+    },
+    {
+      "id": "minecraft:potion",
+      "weight": 8,
+      "minimum": 1,
+      "maximum": 1,
+      "potion": "minecraft:fire_resistance",
+      "enchantment": ""
+    },
+    {
+      "id": "minecraft:splash_potion",
+      "weight": 8,
+      "minimum": 1,
+      "maximum": 1,
+      "potion": "minecraft:fire_resistance",
+      "enchantment": ""
+    },
+    {
+      "id": "minecraft:potion",
+      "weight": 10,
+      "minimum": 1,
+      "maximum": 1,
+      "potion": "minecraft:water",
+      "enchantment": ""
+    },
+    {
+      "id": "minecraft:iron_nugget",
+      "weight": 10,
+      "minimum": 10,
+      "maximum": 36,
+      "potion": "",
+      "enchantment": ""
+    },
+    {
+      "id": "minecraft:ender_pearl",
+      "weight": 10,
+      "minimum": 2,
+      "maximum": 4,
+      "potion": "",
+      "enchantment": ""
+    },
+    {
+      "id": "minecraft:dried_ghast",
+      "weight": 10,
+      "minimum": 1,
+      "maximum": 1,
+      "potion": "",
+      "enchantment": ""
+    },
+    {
+      "id": "minecraft:string",
+      "weight": 20,
+      "minimum": 3,
+      "maximum": 9,
+      "potion": "",
+      "enchantment": ""
+    },
+    {
+      "id": "minecraft:quartz",
+      "weight": 20,
+      "minimum": 5,
+      "maximum": 12,
+      "potion": "",
+      "enchantment": ""
+    },
+    {
+      "id": "minecraft:obsidian",
+      "weight": 40,
+      "minimum": 1,
+      "maximum": 1,
+      "potion": "",
+      "enchantment": ""
+    },
+    {
+      "id": "minecraft:crying_obsidian",
+      "weight": 40,
+      "minimum": 1,
+      "maximum": 3,
+      "potion": "",
+      "enchantment": ""
+    },
+    {
+      "id": "minecraft:fire_charge",
+      "weight": 40,
+      "minimum": 1,
+      "maximum": 1,
+      "potion": "",
+      "enchantment": ""
+    },
+    {
+      "id": "minecraft:leather",
+      "weight": 40,
+      "minimum": 2,
+      "maximum": 4,
+      "potion": "",
+      "enchantment": ""
+    },
+    {
+      "id": "minecraft:soul_sand",
+      "weight": 40,
+      "minimum": 2,
+      "maximum": 8,
+      "potion": "",
+      "enchantment": ""
+    },
+    {
+      "id": "minecraft:nether_brick",
+      "weight": 40,
+      "minimum": 2,
+      "maximum": 8,
+      "potion": "",
+      "enchantment": ""
+    },
+    {
+      "id": "minecraft:spectral_arrow",
+      "weight": 40,
+      "minimum": 6,
+      "maximum": 12,
+      "potion": "",
+      "enchantment": ""
+    },
+    {
+      "id": "minecraft:gravel",
+      "weight": 40,
+      "minimum": 8,
+      "maximum": 16,
+      "potion": "",
+      "enchantment": ""
+    },
+    {
+      "id": "minecraft:blackstone",
+      "weight": 40,
+      "minimum": 8,
+      "maximum": 16,
+      "potion": "",
+      "enchantment": ""
+    }
+  ]
+}

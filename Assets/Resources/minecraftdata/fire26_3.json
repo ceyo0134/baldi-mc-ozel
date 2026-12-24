@@ -1,0 +1,1275 @@
+{
+  "sourceSha256": "9cb3b2e8f52c7f2504616d5add8dd34b134fefdda4a447dc4592e130b171d0d9",
+  "blocks": [
+    {
+      "id": "minecraft:acacia_fence",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:acacia_fence_gate",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:acacia_leaves",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:acacia_log",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:acacia_planks",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:acacia_shelf",
+      "ignite": 30,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:acacia_slab",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:acacia_stairs",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:acacia_wood",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:allium",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:azalea",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:azalea_leaves",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:azure_bluet",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:bamboo",
+      "ignite": 60,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:bamboo_block",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:bamboo_fence",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:bamboo_fence_gate",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:bamboo_mosaic",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:bamboo_mosaic_slab",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:bamboo_mosaic_stairs",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:bamboo_planks",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:bamboo_shelf",
+      "ignite": 30,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:bamboo_slab",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:bamboo_stairs",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:bee_nest",
+      "ignite": 30,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:beehive",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:big_dripleaf",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:big_dripleaf_stem",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:birch_fence",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:birch_fence_gate",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:birch_leaves",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:birch_log",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:birch_planks",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:birch_shelf",
+      "ignite": 30,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:birch_slab",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:birch_stairs",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:birch_wood",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:black_carpet",
+      "ignite": 60,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:black_wool",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:black_wool_slab",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:black_wool_stairs",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:blue_carpet",
+      "ignite": 60,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:blue_orchid",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:blue_wool",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:blue_wool_slab",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:blue_wool_stairs",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:bookshelf",
+      "ignite": 30,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:brown_carpet",
+      "ignite": 60,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:brown_wool",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:brown_wool_slab",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:brown_wool_stairs",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:bush",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:cactus_flower",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:cave_vines",
+      "ignite": 15,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:cave_vines_plant",
+      "ignite": 15,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:cherry_fence",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:cherry_fence_gate",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:cherry_leaves",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:cherry_log",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:cherry_planks",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:cherry_shelf",
+      "ignite": 30,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:cherry_slab",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:cherry_stairs",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:cherry_wood",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:closed_eyeblossom",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:coal_block",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:composter",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:cornflower",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:cyan_carpet",
+      "ignite": 60,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:cyan_wool",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:cyan_wool_slab",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:cyan_wool_stairs",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:dandelion",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:dark_oak_fence",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:dark_oak_fence_gate",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:dark_oak_leaves",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:dark_oak_log",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:dark_oak_planks",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:dark_oak_shelf",
+      "ignite": 30,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:dark_oak_slab",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:dark_oak_stairs",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:dark_oak_wood",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:dead_bush",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:dried_kelp_block",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:fern",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:firefly_bush",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:flowering_azalea",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:flowering_azalea_leaves",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:glow_lichen",
+      "ignite": 15,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:golden_dandelion",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:gray_carpet",
+      "ignite": 60,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:gray_wool",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:gray_wool_slab",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:gray_wool_stairs",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:green_carpet",
+      "ignite": 60,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:green_wool",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:green_wool_slab",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:green_wool_stairs",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:hanging_roots",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:hay_block",
+      "ignite": 60,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:jungle_fence",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:jungle_fence_gate",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:jungle_leaves",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:jungle_log",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:jungle_planks",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:jungle_shelf",
+      "ignite": 30,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:jungle_slab",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:jungle_stairs",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:jungle_wood",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:large_fern",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:leaf_litter",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:lectern",
+      "ignite": 30,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:light_blue_carpet",
+      "ignite": 60,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:light_blue_wool",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:light_blue_wool_slab",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:light_blue_wool_stairs",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:light_gray_carpet",
+      "ignite": 60,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:light_gray_wool",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:light_gray_wool_slab",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:light_gray_wool_stairs",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:lilac",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:lily_of_the_valley",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:lime_carpet",
+      "ignite": 60,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:lime_wool",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:lime_wool_slab",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:lime_wool_stairs",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:magenta_carpet",
+      "ignite": 60,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:magenta_wool",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:magenta_wool_slab",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:magenta_wool_stairs",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:mangrove_fence",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:mangrove_fence_gate",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:mangrove_leaves",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:mangrove_log",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:mangrove_planks",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:mangrove_roots",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:mangrove_shelf",
+      "ignite": 30,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:mangrove_slab",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:mangrove_stairs",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:mangrove_wood",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:oak_fence",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:oak_fence_gate",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:oak_leaves",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:oak_log",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:oak_planks",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:oak_shelf",
+      "ignite": 30,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:oak_slab",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:oak_stairs",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:oak_wood",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:open_eyeblossom",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:orange_carpet",
+      "ignite": 60,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:orange_poplar_leaves",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:orange_tulip",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:orange_wool",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:orange_wool_slab",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:orange_wool_stairs",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:oxeye_daisy",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:pale_hanging_moss",
+      "ignite": 5,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:pale_moss_block",
+      "ignite": 5,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:pale_moss_carpet",
+      "ignite": 5,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:pale_oak_fence",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:pale_oak_fence_gate",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:pale_oak_leaves",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:pale_oak_log",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:pale_oak_planks",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:pale_oak_shelf",
+      "ignite": 30,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:pale_oak_slab",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:pale_oak_stairs",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:pale_oak_wood",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:peony",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:pink_carpet",
+      "ignite": 60,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:pink_petals",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:pink_tulip",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:pink_wool",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:pink_wool_slab",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:pink_wool_stairs",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:pitcher_plant",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:poplar_fence",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:poplar_fence_gate",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:poplar_log",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:poplar_planks",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:poplar_shelf",
+      "ignite": 30,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:poplar_slab",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:poplar_stairs",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:poplar_wood",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:poppy",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:purple_carpet",
+      "ignite": 60,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:purple_wool",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:purple_wool_slab",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:purple_wool_stairs",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:red_carpet",
+      "ignite": 60,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:red_poplar_leaves",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:red_shrub",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:red_tulip",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:red_wool",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:red_wool_slab",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:red_wool_stairs",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:rose_bush",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:scaffolding",
+      "ignite": 60,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:short_dry_grass",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:short_grass",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:small_dripleaf",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:spore_blossom",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:spruce_fence",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:spruce_fence_gate",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:spruce_leaves",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:spruce_log",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:spruce_planks",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:spruce_shelf",
+      "ignite": 30,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:spruce_slab",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:spruce_stairs",
+      "ignite": 5,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:spruce_wood",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:straw_bed",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:stripped_acacia_log",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:stripped_acacia_wood",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:stripped_bamboo_block",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:stripped_birch_log",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:stripped_birch_wood",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:stripped_cherry_log",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:stripped_cherry_wood",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:stripped_dark_oak_log",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:stripped_dark_oak_wood",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:stripped_jungle_log",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:stripped_jungle_wood",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:stripped_mangrove_log",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:stripped_mangrove_wood",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:stripped_oak_log",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:stripped_oak_wood",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:stripped_pale_oak_log",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:stripped_pale_oak_wood",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:stripped_poplar_log",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:stripped_poplar_wood",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:stripped_spruce_log",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:stripped_spruce_wood",
+      "ignite": 5,
+      "burn": 5
+    },
+    {
+      "id": "minecraft:sunflower",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:sweet_berry_bush",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:tall_dry_grass",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:tall_grass",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:target",
+      "ignite": 15,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:tnt",
+      "ignite": 15,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:torchflower",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:vine",
+      "ignite": 15,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:white_carpet",
+      "ignite": 60,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:white_tulip",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:white_wool",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:white_wool_slab",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:white_wool_stairs",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:wildflowers",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:wither_rose",
+      "ignite": 60,
+      "burn": 100
+    },
+    {
+      "id": "minecraft:yellow_carpet",
+      "ignite": 60,
+      "burn": 20
+    },
+    {
+      "id": "minecraft:yellow_poplar_leaves",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:yellow_wool",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:yellow_wool_slab",
+      "ignite": 30,
+      "burn": 60
+    },
+    {
+      "id": "minecraft:yellow_wool_stairs",
+      "ignite": 30,
+      "burn": 60
+    }
+  ]
+}

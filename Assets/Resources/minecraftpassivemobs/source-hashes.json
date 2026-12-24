@@ -1,0 +1,430 @@
+[
+  {
+    "path": "data/minecraft/trade_set/wandering_trader/buying.json",
+    "sha256": "89f35f7ea75cb4324a58b6b5de79bf7813d84340d71326e637e15ef9b72af423"
+  },
+  {
+    "path": "data/minecraft/tags/villager_trade/wandering_trader/buying.json",
+    "sha256": "2ed67bb483a29058992b6fc9afacbacf3d7d7d1cad458127c88e258d48cb45d6"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/water_bottle_emerald.json",
+    "sha256": "9ccf162a1e6acfaa29acb6d8bc89b4371b3a8d5ea3c28cbcdff522b5d68f1684"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/water_bucket_emerald.json",
+    "sha256": "49753729b4509e168aa7412f670bf251fb56d7d2bb55aff7f3b4f62ac7276f27"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/milk_bucket_emerald.json",
+    "sha256": "fe18eb4a71c87d4ea14bf2a2a47af1e6027c0f96cc36a974ede33d1b413e8ba6"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/fermented_spider_eye_emerald.json",
+    "sha256": "b73fb4cdd4a71fc5eb48da8b5036b71ae0bced21757703434960f9781416f9a1"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/baked_potato_emerald.json",
+    "sha256": "0dc4cd1c1f44c0ec6ca9be8ca9de1652ca0cf6960ea3a10a82bf346e16675bce"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/hay_block_emerald.json",
+    "sha256": "994d84f486b8fd303effc931adacce3687545e6ff63fe1d3eec10eddf3647c53"
+  },
+  {
+    "path": "data/minecraft/trade_set/wandering_trader/uncommon.json",
+    "sha256": "6493bd651c591c7de9240051b97fa7985feaca784f4ef324c5be847058268194"
+  },
+  {
+    "path": "data/minecraft/tags/villager_trade/wandering_trader/uncommon.json",
+    "sha256": "06d0654e470091685f7c13043fd1c5c11f65dad781ffd975c4be9a2b019e74b7"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_packed_ice.json",
+    "sha256": "ed1a6c133b7148330fcc5e805b436d1a92f06fb274180f095764f9ef88efbfe1"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_blue_ice.json",
+    "sha256": "1959aa449f2eb26a97f4a91d3cdbdcde0bdd85b78e8a671bd73dfc871d5b93bf"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_gunpowder.json",
+    "sha256": "90a6c3cd654163d870a47f406a2b7a7cdcbee8f67d4e1af5030e5b1667593ff7"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_podzol.json",
+    "sha256": "e50f150e47555acce5ee65f90994b6171793376919adb7e59e89cf7cc70510e7"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_acacia_log.json",
+    "sha256": "8c7e96e4371020c3c1f9aa9a735dfbc58adf7360603da30dd4f8071dfa4ab2e6"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_birch_log.json",
+    "sha256": "94bcc8b4432fe8213206aa92b0ad8089e131d1500db4e5e4b00814a87c847db8"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_dark_oak_log.json",
+    "sha256": "2e8eb0efaa2289e382a79b1105fc7cb983bd590ed9415d1e624127cbf7b8ba50"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_jungle_log.json",
+    "sha256": "ac5ebb648516efd7da0a1eb77297bb41922abd1792a05d1e8a8ed96a11039845"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_oak_log.json",
+    "sha256": "8a4a0c96bf316b32513ef7f54db8028fe11ebf1c116f48e8a4ebba331c4f715f"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_spruce_log.json",
+    "sha256": "c0db2803ea8b2ce095b26113876d4d4bcc1d3f4503766b1eddaa5b1bcd8aed70"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_cherry_log.json",
+    "sha256": "72c59e454d41323650bf042a9c275b75bcf481630067642a9a097c2f15e7b4d8"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_mangrove_log.json",
+    "sha256": "418480243393b856754e1f79e920124137ae925623fbd79f66850815e355a5db"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_pale_oak_log.json",
+    "sha256": "f4498b2868b4aaf9b0326220ab6d911d6347f2d4aa372f2256fda107343fbb02"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_poplar_log.json",
+    "sha256": "22e49a75ab38ded9a97261bf99864eaab2049c1faa9d3aaf08eff75b18c8dd55"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_enchanted_iron_pickaxe.json",
+    "sha256": "0d68cdfaf44bffa5bd4810b51d1a997540dabc3bb01e3c90fc7e1a3f69ce296d"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_long_invisibility_potion.json",
+    "sha256": "d3979ff92ab3294d2faf976fa731abdf602c930fe3dbe1c72d92d27d6f8a6e85"
+  },
+  {
+    "path": "data/minecraft/trade_set/wandering_trader/common.json",
+    "sha256": "acf41442144339c8f30585ae49d44a95fdf56d6f360be81ae3043516f8df42e0"
+  },
+  {
+    "path": "data/minecraft/tags/villager_trade/wandering_trader/common.json",
+    "sha256": "c175a73793183dee2c8f7930501a7445c1fe4434ef446e5cb343a1fe1bcee089"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_white_dye.json",
+    "sha256": "00fe226fbfa18a444731a4c547a0402edd1c08d424240d0c28c0b096cfbedae9"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_orange_dye.json",
+    "sha256": "5ee3a7e8666ffa3925407c876782d2a727fcd75006590912491da0f5f37c2822"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_magenta_dye.json",
+    "sha256": "83c6aca847672323703da5eff40db118eff439094693459f55cfff18f41e916f"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_light_blue_dye.json",
+    "sha256": "2283ec35ee19a262489dc47b892b83eb7c8da4295c82a6c4cb1d3ab7037f36a7"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_yellow_dye.json",
+    "sha256": "bcb626babac0835c9c1e52e2a52acb1e0f88aba1f51b70a9203ad2395a5d668b"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_lime_dye.json",
+    "sha256": "9b381a5bdc978104b4bb41203ae6a1527314a862d47c8cc3618fa72d7c6bb20b"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_pink_dye.json",
+    "sha256": "3032c09c1ccadcc90f1131499ff2035fcdc572f063775b32eb3757a956c0f85f"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_gray_dye.json",
+    "sha256": "0f0de510e08d8f93db72866742c289d2f8423b6de568316b3dde9eabb3259443"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_light_gray_dye.json",
+    "sha256": "970f237dcf191767a8243f5eb9b7d8462762536f61864d32a348277ee3f5af93"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_cyan_dye.json",
+    "sha256": "5c887898643d7f4587593182b0d01bfa31d1acdb0c2793b682148ecd9839c397"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_purple_dye.json",
+    "sha256": "2cf26b9d8b5bd0580ce8bb6d5c9785d0f94fae4a98e0b0df9fc1c2f5951cda4b"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_blue_dye.json",
+    "sha256": "78c8802f4f6be5a660a02b4cc37ebd34d417806aa3cb961485a72b39937b9237"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_brown_dye.json",
+    "sha256": "cd3b08413ccc3f284fcaa3fbf0d8e7d2925df3fde4fa2048247852db9bcb90e7"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_green_dye.json",
+    "sha256": "146b9895b7d125c13b752a0f8f340ff241e0ecc200497fa2877e12dc8523ecd9"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_red_dye.json",
+    "sha256": "0c7fc7e2ab3cdd18da4b8e9ebcf4115420620fd1d3803b56133fc498b75a0d5d"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_black_dye.json",
+    "sha256": "95e682cc6d6e359aa158e146325182c444db455acc656a64c9b63c55ae74828a"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_fish_bucket.json",
+    "sha256": "e4b7d2e3cc867031538f2c473d14a1d469ca1060c23b667a066a40db122c7924"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_pufferfish_bucket.json",
+    "sha256": "1c85cffae469012f130cd59c3bd7d6db9be59134905a205c9fcdef6ed42b8ee7"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_sea_pickle.json",
+    "sha256": "8d94282ab2f83d822796ffab802b87e06fe3ef1897d1de891b5af8ca19d8fcdf"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_slime_ball.json",
+    "sha256": "0d9ef563b732a88026b3f6033688e729f86d21c4c7bd2e2360d900f2c490e2e3"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_glowstone.json",
+    "sha256": "481780d2cba61528635c43df028016daa94f5909f27b1c44b98cbdbba3150aa9"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_nautilus_shell.json",
+    "sha256": "15eea64346fa6cd142309e093ebf58931d3204788d4b1d595c4a5d29cad963d8"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_fern.json",
+    "sha256": "c96844eaa3aad9e0c996c2ca366ca304969209ab58996b4009541c56a14e54d1"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_sugar_cane.json",
+    "sha256": "6a89cfeb2a76266c782f08849071b4ade6ec7373ac727d948698a9d7c0d7929d"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_pumpkin.json",
+    "sha256": "41eae438f0d55ed025d5dcb974600c49a7399c52bdfcea0534e23f76eff064e9"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_kelp.json",
+    "sha256": "8f473bb0d3e015b45d715148d2ef6deac79517073fc7aaf547c382f62ffd0be0"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_cactus.json",
+    "sha256": "74e878b0887731681d5ee08ff863e01ec16a2750481b53e62fb2b61b86c084b7"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_dandelion.json",
+    "sha256": "16c68585f10cc744c2a26d0d5992fdaab1ec19a404cc0ae41b01d6c8012fa26a"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_poppy.json",
+    "sha256": "3141d543a9c9153dcd475684e09d68cfab8e907bbe178fd7e8e7929069d27d89"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_blue_orchid.json",
+    "sha256": "52ded2d4787a3e59403c7a44f6b63e46e854ca99cdce94c32591210537f39134"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_allium.json",
+    "sha256": "c7f21bbbb9e7bf6d3b98ddfe000e0baac4eb01ddd0e842fe499c077559407c01"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_azure_bluet.json",
+    "sha256": "92c98b3996b9c719644a8d2836c9c05e9fe0573963857db5be6df9edd7a19ee7"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_red_tulip.json",
+    "sha256": "42db9e4902abefa19761548f3b081b960dcad72e80fa3580d0796ebab8aa6ab0"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_orange_tulip.json",
+    "sha256": "c302301b84666f9285c92488bebdb1109bb3b46c71b44784b9c1eb06c613d12b"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_white_tulip.json",
+    "sha256": "5ac121ac909563659b6a7fde41dce0d0af57c7d7f4adfcc8627fd248754b8d6c"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_pink_tulip.json",
+    "sha256": "557aefd48135c658cd75115e193c1a72428059dbe24347e7f1102e44a579186f"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_oxeye_daisy.json",
+    "sha256": "7850552dbd9eb42b38d8a61e645e5267a199a34f6f0ccce73f81f26ddddf72ab"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_cornflower.json",
+    "sha256": "0e771c5adee5268a9a63abc5610c3fe73cd77f09879fb4dd7287c6cc31060161"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_lily_of_the_valley.json",
+    "sha256": "bd57b407a4e9b02c749bfc1ade4fb189a317a252370e549a7f22e4cb5c0ed2ee"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_open_eyeblossom.json",
+    "sha256": "b573bafb1a998aab95e405d9b870f5eb6c7213bc75715b6c990fd2cb72b2a21f"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_wheat_seeds.json",
+    "sha256": "97f1a7d165f90cc0967d703d683383f16aaef0d6ec38660fd69cd36f196e273a"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_beetroot_seeds.json",
+    "sha256": "051008f4b57599286dab3379d7aea6dfe94aa2b6e7e688bb14639d55e67079cc"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_pumpkin_seeds.json",
+    "sha256": "cca0f6f71c1aa7de5d32aa76b1dc0bc84920a009ca753514941eb2d795a62e00"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_melon_seeds.json",
+    "sha256": "2b983b30e51ef65d8db0d4dbfed400d515d1efca820ed9f6197b7efd90c91bcd"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_acacia_sapling.json",
+    "sha256": "3cc10a81230a1ee9a5bfcb796f1c997de2ff34e4d7ead4e1b33e89193ae8b1eb"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_birch_sapling.json",
+    "sha256": "7e0e855656939441f3fdac86e5e086fc87bc077986dbffe15d396026df17c780"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_dark_oak_sapling.json",
+    "sha256": "4aabc5357eee5dbf9766988d5a89c1aba34c2a144656c04664a85a47a55068fe"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_jungle_sapling.json",
+    "sha256": "c5f4a0ff242372d0fc0cc3dfab18eaed38c6d4fc9904b27b7d53972ec7ae06a3"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_oak_sapling.json",
+    "sha256": "3b2d54687fcd3cdfd17080fc0c4343987d5fd3bbfb077bbad9a628f1c3a90fee"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_spruce_sapling.json",
+    "sha256": "97bbf6674574a87357595f839032f71ee31b9118d64a616ae4b5f4cc1b2c0000"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_cherry_sapling.json",
+    "sha256": "9688f1291bc35c47ede0f5f76706a0f63d51c4060e7ff6f1a876386de26fc507"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_pale_oak_sapling.json",
+    "sha256": "e44b21b87d53bff6a9b6b8e51bcca5c8d7bf61afd3209116b593d5d66ccf5e9e"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_mangrove_propagule.json",
+    "sha256": "b42be82ec86adebb692962a1d7019671341fcb592f72d443c9145d3ecdef437b"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_poplar_sapling.json",
+    "sha256": "1d7301af9916051d7c29d5704fc21200676d6bda02e49d78bcc127d9e90c9075"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_brain_coral_block.json",
+    "sha256": "a69132b28a2a3b93cb9e2c7acff929ad24280ddae22b1f98bddcb520e812a400"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_bubble_coral_block.json",
+    "sha256": "f3e1236bafeeef9cbb83e6e99f7a0084a4e9650ed1a523044fd75b201935bcd5"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_fire_coral_block.json",
+    "sha256": "987d175d0f0af9542c1f297276884ccd622aad8b2570b18a5b3fd8e0053ce8cb"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_horn_coral_block.json",
+    "sha256": "23fa5b1b93abce2e1835e4e36a192c46a79b9d5adc9c239e5388ec2127293963"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_tube_coral_block.json",
+    "sha256": "c64f1d468f06d0e6430cd0ea93baf2b57c9dd5674b4a4fceec310ee7428c68d8"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_vine.json",
+    "sha256": "a6ca5ef480addd4a65037408cb6d60c9ee2738c32e9c0c3d6660885b694bcf1a"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_pale_hanging_moss.json",
+    "sha256": "152c9eeacf96afc01a18ed41c6503d3a240a02c892d76e10b02236d7ba11dc4f"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_brown_mushroom.json",
+    "sha256": "5d3f609188f093277ec8b6053f02221cacfb6ec4750a726b6fba612fef699f50"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_red_mushroom.json",
+    "sha256": "1cd9fcde28f1fa07bb1259f10a9437e2975fc0fb712c158d7d1e46f1f1ec1ac3"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_lily_pad.json",
+    "sha256": "e64f003ba2128983adc06da09e052980b76464985acd81ebedf1751e66d78c2a"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_small_dripleaf.json",
+    "sha256": "9e0ae3b3676bc291b7cda61d68583e65e31548a5210f09df9356f394fc382950"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_sand.json",
+    "sha256": "05a0f78e787b0cb840538c2b8eeac16a5ac93f7392f9a4897a8eb2e08998ac8b"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_red_sand.json",
+    "sha256": "eb48663fd841eadb4118231604844e32743a222e0e401d056b391eb7c86162fe"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_pointed_dripstone.json",
+    "sha256": "beb062e76d9893b9cac04ff7fbc9fe72c7fddb6bb19c12c54ea201b9f7988e7b"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_sulfur_spike.json",
+    "sha256": "06512904c706a1c899391a556d311d865cc428e92c5252a8a393de035d65e8b1"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_rooted_dirt.json",
+    "sha256": "7431c23d253ea10e7afad6b6f4f6210c2df27b857de93cd8620e5b738e467dc7"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_moss_block.json",
+    "sha256": "041202820118d4b380d685a9f5ddc479fc4260a812591fac321df5d28b3c819d"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_pale_moss_block.json",
+    "sha256": "05a89306e001aafe237d3ae56a32041919e802486d7bedb18c624dadadc07ea4"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_wildflowers.json",
+    "sha256": "01af1348f1c2d98ea8193579d7a2fb717305259016110607b8eb20af4914db75"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_dry_tall_grass.json",
+    "sha256": "6bddb4c3034be765e3764629db9edba1eef0bfb4a4262dd54e0dc6f8fb4d662a"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_firefly_bush.json",
+    "sha256": "a488c1b1ab3597ca1dda88b6b93e12f112020f2d91d8a91430840eb6278d8b5a"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_golden_dandelion.json",
+    "sha256": "363ca8bdc53f818eff3c01e8909d906925184ec9dd85b9a481321b4f56a2b90d"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_name_tag.json",
+    "sha256": "eb2503835e3d86b100d6bee5e2ae631c9dda3ec6d346792bd3ed2ac26013cf2f"
+  },
+  {
+    "path": "data/minecraft/villager_trade/wandering_trader/emerald_shelf_mushroom.json",
+    "sha256": "6790fc73a0e977733959d2d5c6674db6d1de6f7de8d8dc3dc2dc1714e24d0c2f"
+  },
+  {
+    "path": "net/minecraft/world/level/block/Blocks.java",
+    "sha256": "9c0112d10541541760227ab0dd22f96cef49540de6ade2a4b9c74b02ef8ffb8b"
+  }
+]

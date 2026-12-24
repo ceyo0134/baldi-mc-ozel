@@ -1,0 +1,642 @@
+{
+  "entries": [
+    {
+      "id": "minecraft:arrow",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "arrow",
+      "tags": [
+        "always_kills_armor_stands",
+        "is_projectile",
+        "panic_causes",
+        "sulfur_cube_with_block_immune_to"
+      ]
+    },
+    {
+      "id": "minecraft:bad_respawn_point",
+      "exhaustion": 0.1,
+      "scaling": "always",
+      "messageId": "badRespawnPoint",
+      "tags": [
+        "always_hurts_ender_dragons",
+        "avoids_guardian_thorns",
+        "is_explosion",
+        "no_knockback",
+        "sulfur_cube_with_block_immune_to"
+      ]
+    },
+    {
+      "id": "minecraft:cactus",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "cactus",
+      "tags": [
+        "bypasses_shield",
+        "no_knockback",
+        "panic_causes",
+        "panic_environmental_causes",
+        "sulfur_cube_with_block_immune_to"
+      ]
+    },
+    {
+      "id": "minecraft:campfire",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "inFire",
+      "tags": [
+        "burn_from_stepping",
+        "bypasses_shield",
+        "ignites_armor_stands",
+        "is_fire",
+        "no_knockback"
+      ]
+    },
+    {
+      "id": "minecraft:cramming",
+      "exhaustion": 0.0,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "cramming",
+      "tags": [
+        "bypasses_armor",
+        "bypasses_shield",
+        "bypasses_wolf_armor",
+        "no_knockback"
+      ]
+    },
+    {
+      "id": "minecraft:dragon_breath",
+      "exhaustion": 0.0,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "dragonBreath",
+      "tags": [
+        "bypasses_armor",
+        "bypasses_shield",
+        "no_knockback",
+        "panic_causes"
+      ]
+    },
+    {
+      "id": "minecraft:drown",
+      "exhaustion": 0.0,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "drown",
+      "tags": [
+        "bypasses_armor",
+        "bypasses_shield",
+        "bypasses_wolf_armor",
+        "is_drowning",
+        "no_impact",
+        "no_knockback",
+        "wither_immune_to"
+      ]
+    },
+    {
+      "id": "minecraft:dry_out",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "dryout",
+      "tags": [
+        "bypasses_shield",
+        "bypasses_wolf_armor",
+        "no_knockback",
+        "sulfur_cube_with_block_immune_to"
+      ]
+    },
+    {
+      "id": "minecraft:ender_pearl",
+      "exhaustion": 0.0,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "fall",
+      "tags": [
+        "bypasses_armor",
+        "bypasses_shield",
+        "is_fall",
+        "no_knockback"
+      ]
+    },
+    {
+      "id": "minecraft:explosion",
+      "exhaustion": 0.1,
+      "scaling": "always",
+      "messageId": "explosion",
+      "tags": [
+        "always_hurts_ender_dragons",
+        "avoids_guardian_thorns",
+        "is_explosion",
+        "no_knockback",
+        "panic_causes",
+        "sulfur_cube_with_block_immune_to"
+      ]
+    },
+    {
+      "id": "minecraft:fall",
+      "exhaustion": 0.0,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "fall",
+      "tags": [
+        "bypasses_armor",
+        "bypasses_shield",
+        "is_fall",
+        "no_knockback",
+        "sulfur_cube_with_block_immune_to"
+      ]
+    },
+    {
+      "id": "minecraft:falling_anvil",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "anvil",
+      "tags": [
+        "bypasses_shield",
+        "damages_helmet",
+        "sulfur_cube_with_block_immune_to"
+      ]
+    },
+    {
+      "id": "minecraft:falling_block",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "fallingBlock",
+      "tags": [
+        "damages_helmet",
+        "sulfur_cube_with_block_immune_to"
+      ]
+    },
+    {
+      "id": "minecraft:falling_stalactite",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "fallingStalactite",
+      "tags": [
+        "bypasses_shield",
+        "damages_helmet",
+        "sulfur_cube_with_block_immune_to"
+      ]
+    },
+    {
+      "id": "minecraft:fireball",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "fireball",
+      "tags": [
+        "always_kills_armor_stands",
+        "is_fire",
+        "is_projectile",
+        "panic_causes"
+      ]
+    },
+    {
+      "id": "minecraft:fireworks",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "fireworks",
+      "tags": [
+        "always_hurts_ender_dragons",
+        "avoids_guardian_thorns",
+        "is_explosion",
+        "panic_causes",
+        "sulfur_cube_with_block_immune_to"
+      ]
+    },
+    {
+      "id": "minecraft:fly_into_wall",
+      "exhaustion": 0.0,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "flyIntoWall",
+      "tags": [
+        "bypasses_armor",
+        "bypasses_shield",
+        "no_knockback"
+      ]
+    },
+    {
+      "id": "minecraft:freeze",
+      "exhaustion": 0.0,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "freeze",
+      "tags": [
+        "bypasses_armor",
+        "bypasses_shield",
+        "bypasses_wolf_armor",
+        "is_freezing",
+        "no_knockback",
+        "panic_causes",
+        "panic_environmental_causes",
+        "sulfur_cube_with_block_immune_to"
+      ]
+    },
+    {
+      "id": "minecraft:generic_kill",
+      "exhaustion": 0.0,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "genericKill",
+      "tags": [
+        "bypasses_armor",
+        "bypasses_invulnerability",
+        "bypasses_resistance",
+        "bypasses_shield",
+        "bypasses_wolf_armor",
+        "no_knockback"
+      ]
+    },
+    {
+      "id": "minecraft:generic",
+      "exhaustion": 0.0,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "generic",
+      "tags": [
+        "bypasses_armor",
+        "bypasses_shield",
+        "no_knockback"
+      ]
+    },
+    {
+      "id": "minecraft:hot_floor",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "hotFloor",
+      "tags": [
+        "burn_from_stepping",
+        "bypasses_shield",
+        "is_fire",
+        "no_knockback",
+        "panic_causes",
+        "panic_environmental_causes",
+        "sulfur_cube_with_block_immune_to"
+      ]
+    },
+    {
+      "id": "minecraft:in_fire",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "inFire",
+      "tags": [
+        "bypasses_shield",
+        "ignites_armor_stands",
+        "is_fire",
+        "no_knockback",
+        "panic_causes",
+        "panic_environmental_causes"
+      ]
+    },
+    {
+      "id": "minecraft:in_wall",
+      "exhaustion": 0.0,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "inWall",
+      "tags": [
+        "bypasses_armor",
+        "bypasses_shield",
+        "bypasses_wolf_armor",
+        "no_knockback"
+      ]
+    },
+    {
+      "id": "minecraft:indirect_magic",
+      "exhaustion": 0.0,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "indirectMagic",
+      "tags": [
+        "bypasses_armor",
+        "bypasses_shield",
+        "bypasses_wolf_armor",
+        "panic_causes",
+        "witch_resistant_to"
+      ]
+    },
+    {
+      "id": "minecraft:lava",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "lava",
+      "tags": [
+        "bypasses_shield",
+        "is_fire",
+        "no_knockback",
+        "panic_causes",
+        "panic_environmental_causes"
+      ]
+    },
+    {
+      "id": "minecraft:lightning_bolt",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "lightningBolt",
+      "tags": [
+        "bypasses_shield",
+        "is_lightning",
+        "no_knockback",
+        "panic_causes",
+        "panic_environmental_causes"
+      ]
+    },
+    {
+      "id": "minecraft:mace_smash",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "mace_smash",
+      "tags": [
+        "can_break_armor_stand",
+        "is_player_attack",
+        "mace_smash",
+        "panic_causes",
+        "sulfur_cube_with_block_immune_to"
+      ]
+    },
+    {
+      "id": "minecraft:magic",
+      "exhaustion": 0.0,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "magic",
+      "tags": [
+        "always_triggers_silverfish",
+        "avoids_guardian_thorns",
+        "bypasses_armor",
+        "bypasses_shield",
+        "bypasses_wolf_armor",
+        "no_knockback",
+        "panic_causes",
+        "witch_resistant_to"
+      ]
+    },
+    {
+      "id": "minecraft:mob_attack_no_aggro",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "mob",
+      "tags": [
+        "no_anger",
+        "sulfur_cube_with_block_immune_to"
+      ]
+    },
+    {
+      "id": "minecraft:mob_attack",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "mob",
+      "tags": [
+        "panic_causes",
+        "sulfur_cube_with_block_immune_to"
+      ]
+    },
+    {
+      "id": "minecraft:mob_projectile",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "mob",
+      "tags": [
+        "is_projectile",
+        "panic_causes",
+        "sulfur_cube_with_block_immune_to"
+      ]
+    },
+    {
+      "id": "minecraft:on_fire",
+      "exhaustion": 0.0,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "onFire",
+      "tags": [
+        "burns_armor_stands",
+        "bypasses_armor",
+        "bypasses_shield",
+        "is_fire",
+        "no_knockback",
+        "panic_causes",
+        "panic_environmental_causes"
+      ]
+    },
+    {
+      "id": "minecraft:out_of_world",
+      "exhaustion": 0.0,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "outOfWorld",
+      "tags": [
+        "always_most_significant_fall",
+        "bypasses_armor",
+        "bypasses_invulnerability",
+        "bypasses_resistance",
+        "bypasses_shield",
+        "bypasses_wolf_armor",
+        "no_knockback"
+      ]
+    },
+    {
+      "id": "minecraft:outside_border",
+      "exhaustion": 0.0,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "outsideBorder",
+      "tags": [
+        "bypasses_armor",
+        "bypasses_shield",
+        "bypasses_wolf_armor",
+        "no_knockback"
+      ]
+    },
+    {
+      "id": "minecraft:player_attack",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "player",
+      "tags": [
+        "can_break_armor_stand",
+        "is_player_attack",
+        "panic_causes",
+        "sulfur_cube_with_block_immune_to"
+      ]
+    },
+    {
+      "id": "minecraft:player_explosion",
+      "exhaustion": 0.1,
+      "scaling": "always",
+      "messageId": "explosion.player",
+      "tags": [
+        "always_hurts_ender_dragons",
+        "avoids_guardian_thorns",
+        "can_break_armor_stand",
+        "is_explosion",
+        "no_knockback",
+        "panic_causes",
+        "sulfur_cube_with_block_immune_to"
+      ]
+    },
+    {
+      "id": "minecraft:sonic_boom",
+      "exhaustion": 0.0,
+      "scaling": "always",
+      "messageId": "sonic_boom",
+      "tags": [
+        "bypasses_armor",
+        "bypasses_enchantments",
+        "bypasses_shield",
+        "panic_causes",
+        "witch_resistant_to"
+      ]
+    },
+    {
+      "id": "minecraft:spear",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "spear",
+      "tags": [
+        "can_break_armor_stand",
+        "is_player_attack",
+        "no_knockback",
+        "panic_causes",
+        "sulfur_cube_with_block_immune_to"
+      ]
+    },
+    {
+      "id": "minecraft:spit",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "mob",
+      "tags": [
+        "sulfur_cube_with_block_immune_to"
+      ]
+    },
+    {
+      "id": "minecraft:stalagmite",
+      "exhaustion": 0.0,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "stalagmite",
+      "tags": [
+        "bypasses_armor",
+        "bypasses_shield",
+        "is_fall",
+        "no_knockback",
+        "sulfur_cube_with_block_immune_to"
+      ]
+    },
+    {
+      "id": "minecraft:starve",
+      "exhaustion": 0.0,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "starve",
+      "tags": [
+        "bypasses_armor",
+        "bypasses_effects",
+        "bypasses_shield",
+        "bypasses_wolf_armor",
+        "no_knockback"
+      ]
+    },
+    {
+      "id": "minecraft:sting",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "sting",
+      "tags": [
+        "panic_causes",
+        "sulfur_cube_with_block_immune_to"
+      ]
+    },
+    {
+      "id": "minecraft:sulfur_cube_hot",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "sulfurCubeHot",
+      "tags": [
+        "burn_from_stepping",
+        "bypasses_shield",
+        "is_fire",
+        "no_knockback",
+        "no_wolf_retaliation",
+        "panic_causes",
+        "panic_environmental_causes",
+        "sulfur_cube_with_block_immune_to"
+      ]
+    },
+    {
+      "id": "minecraft:sweet_berry_bush",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "sweetBerryBush",
+      "tags": [
+        "bypasses_shield",
+        "no_knockback",
+        "sulfur_cube_with_block_immune_to"
+      ]
+    },
+    {
+      "id": "minecraft:thorns",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "thorns",
+      "tags": [
+        "avoids_guardian_thorns",
+        "bypasses_wolf_armor",
+        "witch_resistant_to"
+      ]
+    },
+    {
+      "id": "minecraft:thrown",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "thrown",
+      "tags": [
+        "is_projectile",
+        "panic_causes",
+        "sulfur_cube_with_block_immune_to"
+      ]
+    },
+    {
+      "id": "minecraft:trident",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "trident",
+      "tags": [
+        "always_kills_armor_stands",
+        "is_projectile",
+        "panic_causes",
+        "sulfur_cube_with_block_immune_to"
+      ]
+    },
+    {
+      "id": "minecraft:unattributed_fireball",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "onFire",
+      "tags": [
+        "is_fire",
+        "is_projectile",
+        "panic_causes"
+      ]
+    },
+    {
+      "id": "minecraft:wind_charge",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "mob",
+      "tags": [
+        "always_kills_armor_stands",
+        "is_projectile",
+        "panic_causes",
+        "sulfur_cube_with_block_immune_to"
+      ]
+    },
+    {
+      "id": "minecraft:wither_skull",
+      "exhaustion": 0.1,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "witherSkull",
+      "tags": [
+        "always_kills_armor_stands",
+        "is_projectile",
+        "panic_causes"
+      ]
+    },
+    {
+      "id": "minecraft:wither",
+      "exhaustion": 0.0,
+      "scaling": "when_caused_by_living_non_player",
+      "messageId": "wither",
+      "tags": [
+        "bypasses_armor",
+        "bypasses_shield",
+        "bypasses_wolf_armor",
+        "no_knockback",
+        "panic_causes"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4096 @@
+{
+  "entries": [
+    {
+      "value": "Invalid entity anchor position %s",
+      "key": "argument.anchor.invalid"
+    },
+    {
+      "value": "Incomplete (expected 1 angle)",
+      "key": "argument.angle.incomplete"
+    },
+    {
+      "value": "Invalid angle",
+      "key": "argument.angle.invalid"
+    },
+    {
+      "value": "Unknown block type '%s'",
+      "key": "argument.block.id.invalid"
+    },
+    {
+      "value": "Property '%s' can only be set once for block %s",
+      "key": "argument.block.property.duplicate"
+    },
+    {
+      "value": "Block %s does not accept '%s' for %s property",
+      "key": "argument.block.property.invalid"
+    },
+    {
+      "value": "Expected value for property '%s' on block %s",
+      "key": "argument.block.property.novalue"
+    },
+    {
+      "value": "Expected closing ] for block state properties",
+      "key": "argument.block.property.unclosed"
+    },
+    {
+      "value": "Block %s does not have property '%s'",
+      "key": "argument.block.property.unknown"
+    },
+    {
+      "value": "Tags aren't allowed here; only actual blocks are",
+      "key": "argument.block.tag.disallowed"
+    },
+    {
+      "value": "Unknown color '%s'",
+      "key": "argument.color.invalid"
+    },
+    {
+      "value": "Invalid chat component: %s",
+      "key": "argument.component.invalid"
+    },
+    {
+      "value": "Unknown criterion '%s'",
+      "key": "argument.criteria.invalid"
+    },
+    {
+      "value": "Unknown dimension '%s'",
+      "key": "argument.dimension.invalid"
+    },
+    {
+      "value": "Double must not be more than %s: found %s",
+      "key": "argument.double.big"
+    },
+    {
+      "value": "Double must not be less than %s: found %s",
+      "key": "argument.double.low"
+    },
+    {
+      "value": "Invalid name or UUID",
+      "key": "argument.entity.invalid"
+    },
+    {
+      "value": "No entity was found",
+      "key": "argument.entity.notfound.entity"
+    },
+    {
+      "value": "No player was found",
+      "key": "argument.entity.notfound.player"
+    },
+    {
+      "value": "Players with advancements",
+      "key": "argument.entity.options.advancements.description"
+    },
+    {
+      "value": "Distance to entity",
+      "key": "argument.entity.options.distance.description"
+    },
+    {
+      "value": "Distance cannot be negative",
+      "key": "argument.entity.options.distance.negative"
+    },
+    {
+      "value": "Entities between x and x + dx",
+      "key": "argument.entity.options.dx.description"
+    },
+    {
+      "value": "Entities between y and y + dy",
+      "key": "argument.entity.options.dy.description"
+    },
+    {
+      "value": "Entities between z and z + dz",
+      "key": "argument.entity.options.dz.description"
+    },
+    {
+      "value": "Players with game mode",
+      "key": "argument.entity.options.gamemode.description"
+    },
+    {
+      "value": "Option '%s' isn't applicable here",
+      "key": "argument.entity.options.inapplicable"
+    },
+    {
+      "value": "Experience level",
+      "key": "argument.entity.options.level.description"
+    },
+    {
+      "value": "Level shouldn't be negative",
+      "key": "argument.entity.options.level.negative"
+    },
+    {
+      "value": "Maximum number of entities to return",
+      "key": "argument.entity.options.limit.description"
+    },
+    {
+      "value": "Limit must be at least 1",
+      "key": "argument.entity.options.limit.toosmall"
+    },
+    {
+      "value": "Invalid or unknown game mode '%s'",
+      "key": "argument.entity.options.mode.invalid"
+    },
+    {
+      "value": "Entity name",
+      "key": "argument.entity.options.name.description"
+    },
+    {
+      "value": "Entities with NBT",
+      "key": "argument.entity.options.nbt.description"
+    },
+    {
+      "value": "Custom predicate",
+      "key": "argument.entity.options.predicate.description"
+    },
+    {
+      "value": "Entities with scores",
+      "key": "argument.entity.options.scores.description"
+    },
+    {
+      "value": "Sort the entities",
+      "key": "argument.entity.options.sort.description"
+    },
+    {
+      "value": "Invalid or unknown sort type '%s'",
+      "key": "argument.entity.options.sort.irreversible"
+    },
+    {
+      "value": "Entities with tag",
+      "key": "argument.entity.options.tag.description"
+    },
+    {
+      "value": "Entities on team",
+      "key": "argument.entity.options.team.description"
+    },
+    {
+      "value": "Entities of type",
+      "key": "argument.entity.options.type.description"
+    },
+    {
+      "value": "Invalid or unknown entity type '%s'",
+      "key": "argument.entity.options.type.invalid"
+    },
+    {
+      "value": "Unknown option '%s'",
+      "key": "argument.entity.options.unknown"
+    },
+    {
+      "value": "Expected end of options",
+      "key": "argument.entity.options.unterminated"
+    },
+    {
+      "value": "Expected value for option '%s'",
+      "key": "argument.entity.options.valueless"
+    },
+    {
+      "value": "Entity's x rotation",
+      "key": "argument.entity.options.x_rotation.description"
+    },
+    {
+      "value": "x position",
+      "key": "argument.entity.options.x.description"
+    },
+    {
+      "value": "Entity's y rotation",
+      "key": "argument.entity.options.y_rotation.description"
+    },
+    {
+      "value": "y position",
+      "key": "argument.entity.options.y.description"
+    },
+    {
+      "value": "z position",
+      "key": "argument.entity.options.z.description"
+    },
+    {
+      "value": "All entities",
+      "key": "argument.entity.selector.allEntities"
+    },
+    {
+      "value": "All players",
+      "key": "argument.entity.selector.allPlayers"
+    },
+    {
+      "value": "Missing selector type",
+      "key": "argument.entity.selector.missing"
+    },
+    {
+      "value": "Nearest entity",
+      "key": "argument.entity.selector.nearestEntity"
+    },
+    {
+      "value": "Nearest player",
+      "key": "argument.entity.selector.nearestPlayer"
+    },
+    {
+      "value": "Selector not allowed",
+      "key": "argument.entity.selector.not_allowed"
+    },
+    {
+      "value": "Random player",
+      "key": "argument.entity.selector.randomPlayer"
+    },
+    {
+      "value": "Current entity",
+      "key": "argument.entity.selector.self"
+    },
+    {
+      "value": "Unknown selector type '%s'",
+      "key": "argument.entity.selector.unknown"
+    },
+    {
+      "value": "Only one entity is allowed, but the provided selector allows more than one",
+      "key": "argument.entity.toomany"
+    },
+    {
+      "value": "Invalid value '%s'",
+      "key": "argument.enum.invalid"
+    },
+    {
+      "value": "Float must not be more than %s: found %s",
+      "key": "argument.float.big"
+    },
+    {
+      "value": "Float must not be less than %s: found %s",
+      "key": "argument.float.low"
+    },
+    {
+      "value": "Unknown game mode: %s",
+      "key": "argument.gamemode.invalid"
+    },
+    {
+      "value": "Invalid hex color code '%s'",
+      "key": "argument.hexcolor.invalid"
+    },
+    {
+      "value": "Invalid ID",
+      "key": "argument.id.invalid"
+    },
+    {
+      "value": "Unknown ID: %s",
+      "key": "argument.id.unknown"
+    },
+    {
+      "value": "Integer must not be more than %s: found %s",
+      "key": "argument.integer.big"
+    },
+    {
+      "value": "Integer must not be less than %s: found %s",
+      "key": "argument.integer.low"
+    },
+    {
+      "value": "Unknown item '%s'",
+      "key": "argument.item.id.invalid"
+    },
+    {
+      "value": "Tags aren't allowed here; only actual items are",
+      "key": "argument.item.tag.disallowed"
+    },
+    {
+      "value": "Expected literal %s",
+      "key": "argument.literal.incorrect"
+    },
+    {
+      "value": "Long must not be more than %s: found %s",
+      "key": "argument.long.big"
+    },
+    {
+      "value": "Long must not be less than %s: found %s",
+      "key": "argument.long.low"
+    },
+    {
+      "value": "Chat message was too long (%s > maximum %s characters)",
+      "key": "argument.message.too_long"
+    },
+    {
+      "value": "Invalid array type '%s'",
+      "key": "argument.nbt.array.invalid"
+    },
+    {
+      "value": "Can't insert %s into %s",
+      "key": "argument.nbt.array.mixed"
+    },
+    {
+      "value": "Expected compound tag",
+      "key": "argument.nbt.expected.compound"
+    },
+    {
+      "value": "Expected key",
+      "key": "argument.nbt.expected.key"
+    },
+    {
+      "value": "Expected value",
+      "key": "argument.nbt.expected.value"
+    },
+    {
+      "value": "Can't insert %s into list of %s",
+      "key": "argument.nbt.list.mixed"
+    },
+    {
+      "value": "Unexpected trailing data",
+      "key": "argument.nbt.trailing"
+    },
+    {
+      "value": "Only players may be affected by this command, but the provided selector includes entities",
+      "key": "argument.player.entities"
+    },
+    {
+      "value": "Only one player is allowed, but the provided selector allows more than one",
+      "key": "argument.player.toomany"
+    },
+    {
+      "value": "That player does not exist",
+      "key": "argument.player.unknown"
+    },
+    {
+      "value": "Expected a coordinate",
+      "key": "argument.pos.missing.double"
+    },
+    {
+      "value": "Expected a block position",
+      "key": "argument.pos.missing.int"
+    },
+    {
+      "value": "Cannot mix world and local coordinates (everything must either use ^ or not)",
+      "key": "argument.pos.mixed"
+    },
+    {
+      "value": "That position is outside the allowed boundaries",
+      "key": "argument.pos.outofbounds"
+    },
+    {
+      "value": "That position is out of this world!",
+      "key": "argument.pos.outofworld"
+    },
+    {
+      "value": "That position is not loaded",
+      "key": "argument.pos.unloaded"
+    },
+    {
+      "value": "Incomplete (expected 2 coordinates)",
+      "key": "argument.pos2d.incomplete"
+    },
+    {
+      "value": "Incomplete (expected 3 coordinates)",
+      "key": "argument.pos3d.incomplete"
+    },
+    {
+      "value": "Expected value or range of values",
+      "key": "argument.range.empty"
+    },
+    {
+      "value": "Only whole numbers are allowed; not decimals",
+      "key": "argument.range.ints"
+    },
+    {
+      "value": "Min cannot be bigger than max",
+      "key": "argument.range.swapped"
+    },
+    {
+      "value": "Failed to parse structure: %s",
+      "key": "argument.resource_or_id.failed_to_parse"
+    },
+    {
+      "value": "Invalid ID or tag",
+      "key": "argument.resource_or_id.invalid"
+    },
+    {
+      "value": "Can't find element '%s' in registry '%s'",
+      "key": "argument.resource_or_id.no_such_element"
+    },
+    {
+      "value": "No matches for selector '%s' of type '%s'",
+      "key": "argument.resource_selector.not_found"
+    },
+    {
+      "value": "Tag '%s' has wrong type '%s' (expected '%s')",
+      "key": "argument.resource_tag.invalid_type"
+    },
+    {
+      "value": "Can't find tag '%s' of type '%s'",
+      "key": "argument.resource_tag.not_found"
+    },
+    {
+      "value": "Element '%s' has wrong type '%s' (expected '%s')",
+      "key": "argument.resource.invalid_type"
+    },
+    {
+      "value": "Can't find element '%s' of type '%s'",
+      "key": "argument.resource.not_found"
+    },
+    {
+      "value": "Incomplete (expected 2 coordinates)",
+      "key": "argument.rotation.incomplete"
+    },
+    {
+      "value": "Unknown display slot '%s'",
+      "key": "argument.scoreboardDisplaySlot.invalid"
+    },
+    {
+      "value": "No relevant score holders could be found",
+      "key": "argument.scoreHolder.empty"
+    },
+    {
+      "value": "Invalid style: %s",
+      "key": "argument.style.invalid"
+    },
+    {
+      "value": "Unknown swing animation type: %s",
+      "key": "argument.swing_animation.invalid"
+    },
+    {
+      "value": "The tick count must be non-negative",
+      "key": "argument.time.invalid_tick_count"
+    },
+    {
+      "value": "Invalid unit",
+      "key": "argument.time.invalid_unit"
+    },
+    {
+      "value": "The tick count must not be less than %s: found %s",
+      "key": "argument.time.tick_count_too_low"
+    },
+    {
+      "value": "Invalid UUID",
+      "key": "argument.uuid.invalid"
+    },
+    {
+      "value": "Selected entity is not a waypoint",
+      "key": "argument.waypoint.invalid"
+    },
+    {
+      "value": "%s %s",
+      "key": "attribute.modifier.equals.0"
+    },
+    {
+      "value": "%s%% %s",
+      "key": "attribute.modifier.equals.1"
+    },
+    {
+      "value": "%s%% %s",
+      "key": "attribute.modifier.equals.2"
+    },
+    {
+      "value": "+%s %s",
+      "key": "attribute.modifier.plus.0"
+    },
+    {
+      "value": "+%s%% %s",
+      "key": "attribute.modifier.plus.1"
+    },
+    {
+      "value": "+%s%% %s",
+      "key": "attribute.modifier.plus.2"
+    },
+    {
+      "value": "-%s %s",
+      "key": "attribute.modifier.take.0"
+    },
+    {
+      "value": "-%s%% %s",
+      "key": "attribute.modifier.take.1"
+    },
+    {
+      "value": "-%s%% %s",
+      "key": "attribute.modifier.take.2"
+    },
+    {
+      "value": "Air Drag Modifier",
+      "key": "attribute.name.air_drag_modifier"
+    },
+    {
+      "value": "Armor",
+      "key": "attribute.name.armor"
+    },
+    {
+      "value": "Armor Toughness",
+      "key": "attribute.name.armor_toughness"
+    },
+    {
+      "value": "Attack Damage",
+      "key": "attribute.name.attack_damage"
+    },
+    {
+      "value": "Attack Knockback",
+      "key": "attribute.name.attack_knockback"
+    },
+    {
+      "value": "Attack Speed",
+      "key": "attribute.name.attack_speed"
+    },
+    {
+      "value": "Name Tag Score Distance",
+      "key": "attribute.name.below_name_distance"
+    },
+    {
+      "value": "Block Break Speed",
+      "key": "attribute.name.block_break_speed"
+    },
+    {
+      "value": "Block Interaction Range",
+      "key": "attribute.name.block_interaction_range"
+    },
+    {
+      "value": "Bounciness",
+      "key": "attribute.name.bounciness"
+    },
+    {
+      "value": "Burning Time",
+      "key": "attribute.name.burning_time"
+    },
+    {
+      "value": "Camera Distance",
+      "key": "attribute.name.camera_distance"
+    },
+    {
+      "value": "Entity Interaction Range",
+      "key": "attribute.name.entity_interaction_range"
+    },
+    {
+      "value": "Explosion Knockback Resistance",
+      "key": "attribute.name.explosion_knockback_resistance"
+    },
+    {
+      "value": "Fall Damage Multiplier",
+      "key": "attribute.name.fall_damage_multiplier"
+    },
+    {
+      "value": "Flying Speed",
+      "key": "attribute.name.flying_speed"
+    },
+    {
+      "value": "Mob Follow Range",
+      "key": "attribute.name.follow_range"
+    },
+    {
+      "value": "Friction Modifier",
+      "key": "attribute.name.friction_modifier"
+    },
+    {
+      "value": "Armor",
+      "key": "attribute.name.generic.armor"
+    },
+    {
+      "value": "Armor Toughness",
+      "key": "attribute.name.generic.armor_toughness"
+    },
+    {
+      "value": "Attack Damage",
+      "key": "attribute.name.generic.attack_damage"
+    },
+    {
+      "value": "Attack Knockback",
+      "key": "attribute.name.generic.attack_knockback"
+    },
+    {
+      "value": "Attack Speed",
+      "key": "attribute.name.generic.attack_speed"
+    },
+    {
+      "value": "Block Interaction Range",
+      "key": "attribute.name.generic.block_interaction_range"
+    },
+    {
+      "value": "Burning Time",
+      "key": "attribute.name.generic.burning_time"
+    },
+    {
+      "value": "Entity Interaction Range",
+      "key": "attribute.name.generic.entity_interaction_range"
+    },
+    {
+      "value": "Explosion Knockback Resistance",
+      "key": "attribute.name.generic.explosion_knockback_resistance"
+    },
+    {
+      "value": "Fall Damage Multiplier",
+      "key": "attribute.name.generic.fall_damage_multiplier"
+    },
+    {
+      "value": "Flying Speed",
+      "key": "attribute.name.generic.flying_speed"
+    },
+    {
+      "value": "Mob Follow Range",
+      "key": "attribute.name.generic.follow_range"
+    },
+    {
+      "value": "Gravity",
+      "key": "attribute.name.generic.gravity"
+    },
+    {
+      "value": "Jump Strength",
+      "key": "attribute.name.generic.jump_strength"
+    },
+    {
+      "value": "Knockback Resistance",
+      "key": "attribute.name.generic.knockback_resistance"
+    },
+    {
+      "value": "Luck",
+      "key": "attribute.name.generic.luck"
+    },
+    {
+      "value": "Max Absorption",
+      "key": "attribute.name.generic.max_absorption"
+    },
+    {
+      "value": "Max Health",
+      "key": "attribute.name.generic.max_health"
+    },
+    {
+      "value": "Movement Efficiency",
+      "key": "attribute.name.generic.movement_efficiency"
+    },
+    {
+      "value": "Speed",
+      "key": "attribute.name.generic.movement_speed"
+    },
+    {
+      "value": "Oxygen Bonus",
+      "key": "attribute.name.generic.oxygen_bonus"
+    },
+    {
+      "value": "Safe Fall Distance",
+      "key": "attribute.name.generic.safe_fall_distance"
+    },
+    {
+      "value": "Scale",
+      "key": "attribute.name.generic.scale"
+    },
+    {
+      "value": "Step Height",
+      "key": "attribute.name.generic.step_height"
+    },
+    {
+      "value": "Water Movement Efficiency",
+      "key": "attribute.name.generic.water_movement_efficiency"
+    },
+    {
+      "value": "Gravity",
+      "key": "attribute.name.gravity"
+    },
+    {
+      "value": "Horse Jump Strength",
+      "key": "attribute.name.horse.jump_strength"
+    },
+    {
+      "value": "Jump Strength",
+      "key": "attribute.name.jump_strength"
+    },
+    {
+      "value": "Knockback Resistance",
+      "key": "attribute.name.knockback_resistance"
+    },
+    {
+      "value": "Luck",
+      "key": "attribute.name.luck"
+    },
+    {
+      "value": "Max Absorption",
+      "key": "attribute.name.max_absorption"
+    },
+    {
+      "value": "Max Health",
+      "key": "attribute.name.max_health"
+    },
+    {
+      "value": "Mining Efficiency",
+      "key": "attribute.name.mining_efficiency"
+    },
+    {
+      "value": "Movement Efficiency",
+      "key": "attribute.name.movement_efficiency"
+    },
+    {
+      "value": "Speed",
+      "key": "attribute.name.movement_speed"
+    },
+    {
+      "value": "Name Tag Distance",
+      "key": "attribute.name.nameplate_distance"
+    },
+    {
+      "value": "Oxygen Bonus",
+      "key": "attribute.name.oxygen_bonus"
+    },
+    {
+      "value": "Block Break Speed",
+      "key": "attribute.name.player.block_break_speed"
+    },
+    {
+      "value": "Block Interaction Range",
+      "key": "attribute.name.player.block_interaction_range"
+    },
+    {
+      "value": "Entity Interaction Range",
+      "key": "attribute.name.player.entity_interaction_range"
+    },
+    {
+      "value": "Mining Efficiency",
+      "key": "attribute.name.player.mining_efficiency"
+    },
+    {
+      "value": "Sneaking Speed",
+      "key": "attribute.name.player.sneaking_speed"
+    },
+    {
+      "value": "Submerged Mining Speed",
+      "key": "attribute.name.player.submerged_mining_speed"
+    },
+    {
+      "value": "Sweeping Damage Ratio",
+      "key": "attribute.name.player.sweeping_damage_ratio"
+    },
+    {
+      "value": "Safe Fall Distance",
+      "key": "attribute.name.safe_fall_distance"
+    },
+    {
+      "value": "Scale",
+      "key": "attribute.name.scale"
+    },
+    {
+      "value": "Sneaking Speed",
+      "key": "attribute.name.sneaking_speed"
+    },
+    {
+      "value": "Zombie Reinforcements",
+      "key": "attribute.name.spawn_reinforcements"
+    },
+    {
+      "value": "Step Height",
+      "key": "attribute.name.step_height"
+    },
+    {
+      "value": "Submerged Mining Speed",
+      "key": "attribute.name.submerged_mining_speed"
+    },
+    {
+      "value": "Sweeping Damage Ratio",
+      "key": "attribute.name.sweeping_damage_ratio"
+    },
+    {
+      "value": "Mob Tempt Range",
+      "key": "attribute.name.tempt_range"
+    },
+    {
+      "value": "Water Movement Efficiency",
+      "key": "attribute.name.water_movement_efficiency"
+    },
+    {
+      "value": "Waypoint Receive Range",
+      "key": "attribute.name.waypoint_receive_range"
+    },
+    {
+      "value": "Waypoint Transmit Range",
+      "key": "attribute.name.waypoint_transmit_range"
+    },
+    {
+      "value": "Zombie Reinforcements",
+      "key": "attribute.name.zombie.spawn_reinforcements"
+    },
+    {
+      "value": "Cannot send chat message",
+      "key": "chat.cannotSend"
+    },
+    {
+      "value": "%s, %s, %s",
+      "key": "chat.coordinates"
+    },
+    {
+      "value": "Click to teleport",
+      "key": "chat.coordinates.tooltip"
+    },
+    {
+      "value": "Copy to Clipboard",
+      "key": "chat.copy"
+    },
+    {
+      "value": "Click to Copy to Clipboard",
+      "key": "chat.copy.click"
+    },
+    {
+      "value": "This chat message has been deleted by the server.",
+      "key": "chat.deleted_marker"
+    },
+    {
+      "value": "Chat disabled due to broken chain. Please try reconnecting.",
+      "key": "chat.disabled.chain_broken"
+    },
+    {
+      "value": "Chat disabled due to expired profile public key. Please try reconnecting.",
+      "key": "chat.disabled.expiredProfileKey"
+    },
+    {
+      "value": "The command had unexpected or missing command argument signatures.",
+      "key": "chat.disabled.invalid_command_signature"
+    },
+    {
+      "value": "Chat had an invalid signature. Please try reconnecting.",
+      "key": "chat.disabled.invalid_signature"
+    },
+    {
+      "value": "Chat disabled by launcher option. Cannot send message.",
+      "key": "chat.disabled.launcher"
+    },
+    {
+      "value": "Chat disabled due to missing profile public key. Please try reconnecting.",
+      "key": "chat.disabled.missingProfileKey"
+    },
+    {
+      "value": "Chat disabled in client options.",
+      "key": "chat.disabled.options"
+    },
+    {
+      "value": "Chat received out-of-order. Did your system time change?",
+      "key": "chat.disabled.out_of_order_chat"
+    },
+    {
+      "value": "Chat is not allowed by account settings. Press '%s' again for more information.",
+      "key": "chat.disabled.profile"
+    },
+    {
+      "value": "Chat is not allowed by account settings. Cannot send or view messages.",
+      "key": "chat.disabled.profile.moreInfo"
+    },
+    {
+      "value": "chat",
+      "key": "chat.editBox"
+    },
+    {
+      "value": "Filtered by the server.",
+      "key": "chat.filtered"
+    },
+    {
+      "value": "The server has hidden your message for some players.",
+      "key": "chat.filtered_full"
+    },
+    {
+      "value": "Are you sure you want to open the following website?",
+      "key": "chat.link.confirm"
+    },
+    {
+      "value": "Do you want to open this link or copy it to your clipboard?",
+      "key": "chat.link.confirmTrusted"
+    },
+    {
+      "value": "Open in Browser",
+      "key": "chat.link.open"
+    },
+    {
+      "value": "Never open links from people that you don't trust!",
+      "key": "chat.link.warning"
+    },
+    {
+      "value": "[+%s pending line(s)]",
+      "key": "chat.queue"
+    },
+    {
+      "value": "Click to display next message",
+      "key": "chat.queue.tooltip"
+    },
+    {
+      "value": "[%s]",
+      "key": "chat.square_brackets"
+    },
+    {
+      "value": "Server sent invalid message.",
+      "key": "chat.tag.error"
+    },
+    {
+      "value": "Message modified by the server. Original:",
+      "key": "chat.tag.modified"
+    },
+    {
+      "value": "Unverified message. Cannot be reported.",
+      "key": "chat.tag.not_secure"
+    },
+    {
+      "value": "Server message. Cannot be reported.",
+      "key": "chat.tag.system"
+    },
+    {
+      "value": "Server message.",
+      "key": "chat.tag.system_single_player"
+    },
+    {
+      "value": "[%s: %s]",
+      "key": "chat.type.admin"
+    },
+    {
+      "value": "%s has completed the challenge %s",
+      "key": "chat.type.advancement.challenge"
+    },
+    {
+      "value": "%s has reached the goal %s",
+      "key": "chat.type.advancement.goal"
+    },
+    {
+      "value": "%s has made the advancement %s",
+      "key": "chat.type.advancement.task"
+    },
+    {
+      "value": "[%s] %s",
+      "key": "chat.type.announcement"
+    },
+    {
+      "value": "* %s %s",
+      "key": "chat.type.emote"
+    },
+    {
+      "value": "Message Team",
+      "key": "chat.type.team.hover"
+    },
+    {
+      "value": "-> %s <%s> %s",
+      "key": "chat.type.team.sent"
+    },
+    {
+      "value": "%s <%s> %s",
+      "key": "chat.type.team.text"
+    },
+    {
+      "value": "<%s> %s",
+      "key": "chat.type.text"
+    },
+    {
+      "value": "%s says %s",
+      "key": "chat.type.text.narrate"
+    },
+    {
+      "value": "Chat validation error",
+      "key": "chat.validation_error"
+    },
+    {
+      "value": "The advancement %1$s does not contain the criterion '%2$s'",
+      "key": "commands.advancement.criterionNotFound"
+    },
+    {
+      "value": "Couldn't grant criterion '%s' of advancement %s to %s players as they already have it",
+      "key": "commands.advancement.grant.criterion.to.many.failure"
+    },
+    {
+      "value": "Granted criterion '%s' of advancement %s to %s players",
+      "key": "commands.advancement.grant.criterion.to.many.success"
+    },
+    {
+      "value": "Couldn't grant criterion '%s' of advancement %s to %s as they already have it",
+      "key": "commands.advancement.grant.criterion.to.one.failure"
+    },
+    {
+      "value": "Granted criterion '%s' of advancement %s to %s",
+      "key": "commands.advancement.grant.criterion.to.one.success"
+    },
+    {
+      "value": "Couldn't grant %s advancements to %s players as they already have them",
+      "key": "commands.advancement.grant.many.to.many.failure"
+    },
+    {
+      "value": "Granted %s advancements to %s players",
+      "key": "commands.advancement.grant.many.to.many.success"
+    },
+    {
+      "value": "Couldn't grant %s advancements to %s as they already have them",
+      "key": "commands.advancement.grant.many.to.one.failure"
+    },
+    {
+      "value": "Granted %s advancements to %s",
+      "key": "commands.advancement.grant.many.to.one.success"
+    },
+    {
+      "value": "Couldn't grant advancement %s to %s players as they already have it",
+      "key": "commands.advancement.grant.one.to.many.failure"
+    },
+    {
+      "value": "Granted the advancement %s to %s players",
+      "key": "commands.advancement.grant.one.to.many.success"
+    },
+    {
+      "value": "Couldn't grant advancement %s to %s as they already have it",
+      "key": "commands.advancement.grant.one.to.one.failure"
+    },
+    {
+      "value": "Granted the advancement %s to %s",
+      "key": "commands.advancement.grant.one.to.one.success"
+    },
+    {
+      "value": "Couldn't revoke criterion '%s' of advancement %s from %s players as they don't have it",
+      "key": "commands.advancement.revoke.criterion.to.many.failure"
+    },
+    {
+      "value": "Revoked criterion '%s' of advancement %s from %s players",
+      "key": "commands.advancement.revoke.criterion.to.many.success"
+    },
+    {
+      "value": "Couldn't revoke criterion '%s' of advancement %s from %s as they don't have it",
+      "key": "commands.advancement.revoke.criterion.to.one.failure"
+    },
+    {
+      "value": "Revoked criterion '%s' of advancement %s from %s",
+      "key": "commands.advancement.revoke.criterion.to.one.success"
+    },
+    {
+      "value": "Couldn't revoke %s advancements from %s players as they don't have them",
+      "key": "commands.advancement.revoke.many.to.many.failure"
+    },
+    {
+      "value": "Revoked %s advancements from %s players",
+      "key": "commands.advancement.revoke.many.to.many.success"
+    },
+    {
+      "value": "Couldn't revoke %s advancements from %s as they don't have them",
+      "key": "commands.advancement.revoke.many.to.one.failure"
+    },
+    {
+      "value": "Revoked %s advancements from %s",
+      "key": "commands.advancement.revoke.many.to.one.success"
+    },
+    {
+      "value": "Couldn't revoke advancement %s from %s players as they don't have it",
+      "key": "commands.advancement.revoke.one.to.many.failure"
+    },
+    {
+      "value": "Revoked the advancement %s from %s players",
+      "key": "commands.advancement.revoke.one.to.many.success"
+    },
+    {
+      "value": "Couldn't revoke advancement %s from %s as they don't have it",
+      "key": "commands.advancement.revoke.one.to.one.failure"
+    },
+    {
+      "value": "Revoked the advancement %s from %s",
+      "key": "commands.advancement.revoke.one.to.one.success"
+    },
+    {
+      "value": "The base value of attribute %s for entity %s is %s",
+      "key": "commands.attribute.base_value.get.success"
+    },
+    {
+      "value": "The base value for attribute %s for entity %s reset to default %s",
+      "key": "commands.attribute.base_value.reset.success"
+    },
+    {
+      "value": "The base value for attribute %s for entity %s set to %s",
+      "key": "commands.attribute.base_value.set.success"
+    },
+    {
+      "value": "%s is not a valid entity for this command",
+      "key": "commands.attribute.failed.entity"
+    },
+    {
+      "value": "Modifier %s is already present on attribute %s for entity %s",
+      "key": "commands.attribute.failed.modifier_already_present"
+    },
+    {
+      "value": "Entity %s has no attribute %s",
+      "key": "commands.attribute.failed.no_attribute"
+    },
+    {
+      "value": "Attribute %s for entity %s has no modifier %s",
+      "key": "commands.attribute.failed.no_modifier"
+    },
+    {
+      "value": "Added modifier %s to attribute %s for entity %s",
+      "key": "commands.attribute.modifier.add.success"
+    },
+    {
+      "value": "Removed modifier %s from attribute %s for entity %s",
+      "key": "commands.attribute.modifier.remove.success"
+    },
+    {
+      "value": "The value of modifier %s on attribute %s for entity %s is %s",
+      "key": "commands.attribute.modifier.value.get.success"
+    },
+    {
+      "value": "The value of attribute %s for entity %s is %s",
+      "key": "commands.attribute.value.get.success"
+    },
+    {
+      "value": "Nothing changed. The player is already banned",
+      "key": "commands.ban.failed"
+    },
+    {
+      "value": "Banned %s: %s",
+      "key": "commands.ban.success"
+    },
+    {
+      "value": "Nothing changed. That IP is already banned",
+      "key": "commands.banip.failed"
+    },
+    {
+      "value": "This ban affects %s player(s): %s",
+      "key": "commands.banip.info"
+    },
+    {
+      "value": "Invalid IP address or unknown player",
+      "key": "commands.banip.invalid"
+    },
+    {
+      "value": "Banned IP %s: %s",
+      "key": "commands.banip.success"
+    },
+    {
+      "value": "%s was banned by %s: %s",
+      "key": "commands.banlist.entry"
+    },
+    {
+      "value": "(Unknown)",
+      "key": "commands.banlist.entry.unknown"
+    },
+    {
+      "value": "There are %s ban(s):",
+      "key": "commands.banlist.list"
+    },
+    {
+      "value": "There are no bans",
+      "key": "commands.banlist.none"
+    },
+    {
+      "value": "A bossbar already exists with the ID '%s'",
+      "key": "commands.bossbar.create.failed"
+    },
+    {
+      "value": "Created custom bossbar %s",
+      "key": "commands.bossbar.create.success"
+    },
+    {
+      "value": "Custom bossbar %s has a maximum of %s",
+      "key": "commands.bossbar.get.max"
+    },
+    {
+      "value": "Custom bossbar %s has no players currently online",
+      "key": "commands.bossbar.get.players.none"
+    },
+    {
+      "value": "Custom bossbar %s has %s player(s) currently online: %s",
+      "key": "commands.bossbar.get.players.some"
+    },
+    {
+      "value": "Custom bossbar %s has a value of %s",
+      "key": "commands.bossbar.get.value"
+    },
+    {
+      "value": "Custom bossbar %s is currently hidden",
+      "key": "commands.bossbar.get.visible.hidden"
+    },
+    {
+      "value": "Custom bossbar %s is currently visible",
+      "key": "commands.bossbar.get.visible.visible"
+    },
+    {
+      "value": "There are no custom bossbars active",
+      "key": "commands.bossbar.list.bars.none"
+    },
+    {
+      "value": "There are %s custom bossbar(s) active: %s",
+      "key": "commands.bossbar.list.bars.some"
+    },
+    {
+      "value": "Removed custom bossbar %s",
+      "key": "commands.bossbar.remove.success"
+    },
+    {
+      "value": "Custom bossbar %s has changed color",
+      "key": "commands.bossbar.set.color.success"
+    },
+    {
+      "value": "Nothing changed. That's already the color of this bossbar",
+      "key": "commands.bossbar.set.color.unchanged"
+    },
+    {
+      "value": "Custom bossbar %s has changed maximum to %s",
+      "key": "commands.bossbar.set.max.success"
+    },
+    {
+      "value": "Nothing changed. That's already the maximum of this bossbar",
+      "key": "commands.bossbar.set.max.unchanged"
+    },
+    {
+      "value": "Custom bossbar %s has been renamed",
+      "key": "commands.bossbar.set.name.success"
+    },
+    {
+      "value": "Nothing changed. That's already the name of this bossbar",
+      "key": "commands.bossbar.set.name.unchanged"
+    },
+    {
+      "value": "Custom bossbar %s no longer has any players",
+      "key": "commands.bossbar.set.players.success.none"
+    },
+    {
+      "value": "Custom bossbar %s now has %s player(s): %s",
+      "key": "commands.bossbar.set.players.success.some"
+    },
+    {
+      "value": "Nothing changed. Those players are already on the bossbar with nobody to add or remove",
+      "key": "commands.bossbar.set.players.unchanged"
+    },
+    {
+      "value": "Custom bossbar %s has changed style",
+      "key": "commands.bossbar.set.style.success"
+    },
+    {
+      "value": "Nothing changed. That's already the style of this bossbar",
+      "key": "commands.bossbar.set.style.unchanged"
+    },
+    {
+      "value": "Custom bossbar %s has changed value to %s",
+      "key": "commands.bossbar.set.value.success"
+    },
+    {
+      "value": "Nothing changed. That's already the value of this bossbar",
+      "key": "commands.bossbar.set.value.unchanged"
+    },
+    {
+      "value": "Nothing changed. The bossbar is already hidden",
+      "key": "commands.bossbar.set.visibility.unchanged.hidden"
+    },
+    {
+      "value": "Nothing changed. The bossbar is already visible",
+      "key": "commands.bossbar.set.visibility.unchanged.visible"
+    },
+    {
+      "value": "Custom bossbar %s is now hidden",
+      "key": "commands.bossbar.set.visible.success.hidden"
+    },
+    {
+      "value": "Custom bossbar %s is now visible",
+      "key": "commands.bossbar.set.visible.success.visible"
+    },
+    {
+      "value": "No bossbar exists with the ID '%s'",
+      "key": "commands.bossbar.unknown"
+    },
+    {
+      "value": "Removed %s item(s) from %s players",
+      "key": "commands.clear.success.multiple"
+    },
+    {
+      "value": "Removed %s item(s) from player %s",
+      "key": "commands.clear.success.single"
+    },
+    {
+      "value": "Found %s matching item(s) on %s players",
+      "key": "commands.clear.test.multiple"
+    },
+    {
+      "value": "Found %s matching item(s) on player %s",
+      "key": "commands.clear.test.single"
+    },
+    {
+      "value": "No blocks were cloned",
+      "key": "commands.clone.failed"
+    },
+    {
+      "value": "The source and destination areas cannot overlap",
+      "key": "commands.clone.overlap"
+    },
+    {
+      "value": "Successfully cloned %s block(s)",
+      "key": "commands.clone.success"
+    },
+    {
+      "value": "Too many blocks in the specified area (maximum %s, but specified %s)",
+      "key": "commands.clone.toobig"
+    },
+    {
+      "value": "Target is invulnerable to the given damage type",
+      "key": "commands.damage.invulnerable"
+    },
+    {
+      "value": "Applied %s damage to %s",
+      "key": "commands.damage.success"
+    },
+    {
+      "value": "%s on block %s, %s, %s after scale factor of %s is %s",
+      "key": "commands.data.block.get"
+    },
+    {
+      "value": "The target block is not a block entity",
+      "key": "commands.data.block.invalid"
+    },
+    {
+      "value": "Modified block data of %s, %s, %s",
+      "key": "commands.data.block.modified"
+    },
+    {
+      "value": "%s, %s, %s has the following block data: %s",
+      "key": "commands.data.block.query"
+    },
+    {
+      "value": "%s on %s after scale factor of %s is %s",
+      "key": "commands.data.entity.get"
+    },
+    {
+      "value": "Unable to modify player data",
+      "key": "commands.data.entity.invalid"
+    },
+    {
+      "value": "Modified entity data of %s",
+      "key": "commands.data.entity.modified"
+    },
+    {
+      "value": "%s has the following entity data: %s",
+      "key": "commands.data.entity.query"
+    },
+    {
+      "value": "Can't get %s; only numeric tags are allowed",
+      "key": "commands.data.get.invalid"
+    },
+    {
+      "value": "This argument accepts a single NBT value",
+      "key": "commands.data.get.multiple"
+    },
+    {
+      "value": "Can't get %s; tag doesn't exist",
+      "key": "commands.data.get.unknown"
+    },
+    {
+      "value": "Nothing changed. The specified properties already have these values",
+      "key": "commands.data.merge.failed"
+    },
+    {
+      "value": "Expected a list: got %s",
+      "key": "commands.data.modify.expected_list"
+    },
+    {
+      "value": "Expected an object: got %s",
+      "key": "commands.data.modify.expected_object"
+    },
+    {
+      "value": "Expected a value: got %s",
+      "key": "commands.data.modify.expected_value"
+    },
+    {
+      "value": "Invalid list index: %s",
+      "key": "commands.data.modify.invalid_index"
+    },
+    {
+      "value": "Invalid substring indices: %s to %s",
+      "key": "commands.data.modify.invalid_substring"
+    },
+    {
+      "value": "%s in storage %s after scale factor of %s is %s",
+      "key": "commands.data.storage.get"
+    },
+    {
+      "value": "Modified storage %s",
+      "key": "commands.data.storage.modified"
+    },
+    {
+      "value": "Storage %s has the following contents: %s",
+      "key": "commands.data.storage.query"
+    },
+    {
+      "value": "Pack with name '%s' already exists",
+      "key": "commands.datapack.create.already_exists"
+    },
+    {
+      "value": "Invalid new pack name '%s'",
+      "key": "commands.datapack.create.invalid_full_name"
+    },
+    {
+      "value": "Invalid characters in new pack name '%s'",
+      "key": "commands.datapack.create.invalid_name"
+    },
+    {
+      "value": "Can't create pack with name '%s'. Check logs",
+      "key": "commands.datapack.create.io_failure"
+    },
+    {
+      "value": "Failed to encode metadata for pack with name '%s': %s",
+      "key": "commands.datapack.create.metadata_encode_failure"
+    },
+    {
+      "value": "Created new empty pack with name '%s'",
+      "key": "commands.datapack.create.success"
+    },
+    {
+      "value": "Pack '%s' is not enabled!",
+      "key": "commands.datapack.disable.failed"
+    },
+    {
+      "value": "Pack '%s' cannot be disabled, since it is part of an enabled flag!",
+      "key": "commands.datapack.disable.failed.feature"
+    },
+    {
+      "value": "Pack '%s' is already enabled!",
+      "key": "commands.datapack.enable.failed"
+    },
+    {
+      "value": "Pack '%s' cannot be enabled, since required flags are not enabled in this world: %s!",
+      "key": "commands.datapack.enable.failed.no_flags"
+    },
+    {
+      "value": "There are no more data packs available",
+      "key": "commands.datapack.list.available.none"
+    },
+    {
+      "value": "There are %s data pack(s) available: %s",
+      "key": "commands.datapack.list.available.success"
+    },
+    {
+      "value": "There are no data packs enabled",
+      "key": "commands.datapack.list.enabled.none"
+    },
+    {
+      "value": "There are %s data pack(s) enabled: %s",
+      "key": "commands.datapack.list.enabled.success"
+    },
+    {
+      "value": "Disabling data pack %s",
+      "key": "commands.datapack.modify.disable"
+    },
+    {
+      "value": "Enabling data pack %s",
+      "key": "commands.datapack.modify.enable"
+    },
+    {
+      "value": "Unknown data pack '%s'",
+      "key": "commands.datapack.unknown"
+    },
+    {
+      "value": "The tick profiler is already started",
+      "key": "commands.debug.alreadyRunning"
+    },
+    {
+      "value": "Can't trace from inside of function",
+      "key": "commands.debug.function.noRecursion"
+    },
+    {
+      "value": "Tracing can't be used with return run",
+      "key": "commands.debug.function.noReturnRun"
+    },
+    {
+      "value": "Traced %s command(s) from %s functions to output file %s",
+      "key": "commands.debug.function.success.multiple"
+    },
+    {
+      "value": "Traced %s command(s) from function '%s' to output file %s",
+      "key": "commands.debug.function.success.single"
+    },
+    {
+      "value": "Failed to trace function",
+      "key": "commands.debug.function.traceFailed"
+    },
+    {
+      "value": "The tick profiler hasn't started",
+      "key": "commands.debug.notRunning"
+    },
+    {
+      "value": "Started tick profiling",
+      "key": "commands.debug.started"
+    },
+    {
+      "value": "Stopped tick profiling after %s second(s) and %s tick(s) (%s tick(s) per second)",
+      "key": "commands.debug.stopped"
+    },
+    {
+      "value": "The default game mode is now %s",
+      "key": "commands.defaultgamemode.success"
+    },
+    {
+      "value": "Nothing changed. The player is not an operator",
+      "key": "commands.deop.failed"
+    },
+    {
+      "value": "Made %s no longer a server operator",
+      "key": "commands.deop.success"
+    },
+    {
+      "value": "Cleared dialog for %s players",
+      "key": "commands.dialog.clear.multiple"
+    },
+    {
+      "value": "Cleared dialog for %s",
+      "key": "commands.dialog.clear.single"
+    },
+    {
+      "value": "Displayed dialog to %s players",
+      "key": "commands.dialog.show.multiple"
+    },
+    {
+      "value": "Displayed dialog to %s",
+      "key": "commands.dialog.show.single"
+    },
+    {
+      "value": "The difficulty did not change; it is already set to %s",
+      "key": "commands.difficulty.failure"
+    },
+    {
+      "value": "The difficulty is %s",
+      "key": "commands.difficulty.query"
+    },
+    {
+      "value": "The difficulty has been set to %s",
+      "key": "commands.difficulty.success"
+    },
+    {
+      "value": "Entity can't hold any items",
+      "key": "commands.drop.no_held_items"
+    },
+    {
+      "value": "Entity %s has no loot table",
+      "key": "commands.drop.no_loot_table"
+    },
+    {
+      "value": "Block %s has no loot table",
+      "key": "commands.drop.no_loot_table.block"
+    },
+    {
+      "value": "Dropped %s items",
+      "key": "commands.drop.success.multiple"
+    },
+    {
+      "value": "Dropped %s items from loot table %s",
+      "key": "commands.drop.success.multiple_with_table"
+    },
+    {
+      "value": "Dropped %s %s",
+      "key": "commands.drop.success.single"
+    },
+    {
+      "value": "Dropped %s %s from loot table %s",
+      "key": "commands.drop.success.single_with_table"
+    },
+    {
+      "value": "Target has no effects to remove",
+      "key": "commands.effect.clear.everything.failed"
+    },
+    {
+      "value": "Removed every effect from %s targets",
+      "key": "commands.effect.clear.everything.success.multiple"
+    },
+    {
+      "value": "Removed every effect from %s",
+      "key": "commands.effect.clear.everything.success.single"
+    },
+    {
+      "value": "Target doesn't have the requested effect",
+      "key": "commands.effect.clear.specific.failed"
+    },
+    {
+      "value": "Removed effect %s from %s targets",
+      "key": "commands.effect.clear.specific.success.multiple"
+    },
+    {
+      "value": "Removed effect %s from %s",
+      "key": "commands.effect.clear.specific.success.single"
+    },
+    {
+      "value": "Unable to apply this effect (target is either immune to effects, or has something stronger)",
+      "key": "commands.effect.give.failed"
+    },
+    {
+      "value": "Applied effect %s to %s targets",
+      "key": "commands.effect.give.success.multiple"
+    },
+    {
+      "value": "Applied effect %s to %s",
+      "key": "commands.effect.give.success.single"
+    },
+    {
+      "value": "Nothing changed. Targets either have no item in their hands or the enchantment could not be applied",
+      "key": "commands.enchant.failed"
+    },
+    {
+      "value": "%s is not a valid entity for this command",
+      "key": "commands.enchant.failed.entity"
+    },
+    {
+      "value": "%s cannot support that enchantment",
+      "key": "commands.enchant.failed.incompatible"
+    },
+    {
+      "value": "%s is not holding any item",
+      "key": "commands.enchant.failed.itemless"
+    },
+    {
+      "value": "%s is higher than the maximum level of %s supported by that enchantment",
+      "key": "commands.enchant.failed.level"
+    },
+    {
+      "value": "Applied enchantment %s to %s entities",
+      "key": "commands.enchant.success.multiple"
+    },
+    {
+      "value": "Applied enchantment %s to %s's item",
+      "key": "commands.enchant.success.single"
+    },
+    {
+      "value": "Too many blocks in the specified area (maximum %s, but specified %s)",
+      "key": "commands.execute.blocks.toobig"
+    },
+    {
+      "value": "Test failed",
+      "key": "commands.execute.conditional.fail"
+    },
+    {
+      "value": "Test failed. Count: %s",
+      "key": "commands.execute.conditional.fail_count"
+    },
+    {
+      "value": "Test passed",
+      "key": "commands.execute.conditional.pass"
+    },
+    {
+      "value": "Test passed. Count: %s",
+      "key": "commands.execute.conditional.pass_count"
+    },
+    {
+      "value": "Failed to instantiate function %s: %s",
+      "key": "commands.execute.function.instantiationFailure"
+    },
+    {
+      "value": "Gave %s experience levels to %s players",
+      "key": "commands.experience.add.levels.success.multiple"
+    },
+    {
+      "value": "Gave %s experience levels to %s",
+      "key": "commands.experience.add.levels.success.single"
+    },
+    {
+      "value": "Gave %s experience points to %s players",
+      "key": "commands.experience.add.points.success.multiple"
+    },
+    {
+      "value": "Gave %s experience points to %s",
+      "key": "commands.experience.add.points.success.single"
+    },
+    {
+      "value": "%s has %s experience levels",
+      "key": "commands.experience.query.levels"
+    },
+    {
+      "value": "%s has %s experience points",
+      "key": "commands.experience.query.points"
+    },
+    {
+      "value": "Set %s experience levels on %s players",
+      "key": "commands.experience.set.levels.success.multiple"
+    },
+    {
+      "value": "Set %s experience levels on %s",
+      "key": "commands.experience.set.levels.success.single"
+    },
+    {
+      "value": "Cannot set experience points above the maximum points for the player's current level",
+      "key": "commands.experience.set.points.invalid"
+    },
+    {
+      "value": "Set %s experience points on %s players",
+      "key": "commands.experience.set.points.success.multiple"
+    },
+    {
+      "value": "Set %s experience points on %s",
+      "key": "commands.experience.set.points.success.single"
+    },
+    {
+      "value": "Copy Component",
+      "key": "commands.fetchprofile.copy_component"
+    },
+    {
+      "value": "Copy %s",
+      "key": "commands.fetchprofile.copy_text"
+    },
+    {
+      "value": "Resolved profile for entity %s: %s",
+      "key": "commands.fetchprofile.entity.success"
+    },
+    {
+      "value": "Failed to serialize profile: %s",
+      "key": "commands.fetchprofile.failed_to_serialize"
+    },
+    {
+      "value": "Give Item",
+      "key": "commands.fetchprofile.give_item"
+    },
+    {
+      "value": "Failed to resolve profile for ID %s",
+      "key": "commands.fetchprofile.id.failure"
+    },
+    {
+      "value": "Resolved profile for ID %s: %s",
+      "key": "commands.fetchprofile.id.success"
+    },
+    {
+      "value": "Failed to resolve profile for name %s",
+      "key": "commands.fetchprofile.name.failure"
+    },
+    {
+      "value": "Resolved profile for name %s: %s",
+      "key": "commands.fetchprofile.name.success"
+    },
+    {
+      "value": "Entity %s has no profile",
+      "key": "commands.fetchprofile.no_profile"
+    },
+    {
+      "value": "Summon Mannequin",
+      "key": "commands.fetchprofile.summon_mannequin"
+    },
+    {
+      "value": "No blocks were filled",
+      "key": "commands.fill.failed"
+    },
+    {
+      "value": "Successfully filled %s block(s)",
+      "key": "commands.fill.success"
+    },
+    {
+      "value": "Too many blocks in the specified area (maximum %s, but specified %s)",
+      "key": "commands.fill.toobig"
+    },
+    {
+      "value": "No biome entries were changed",
+      "key": "commands.fillbiome.no_changes"
+    },
+    {
+      "value": "Biomes set between %s, %s, %s and %s, %s, %s",
+      "key": "commands.fillbiome.success"
+    },
+    {
+      "value": "%s biome entry/entries set between %s, %s, %s and %s, %s, %s",
+      "key": "commands.fillbiome.success.count"
+    },
+    {
+      "value": "Too many blocks in the specified volume (maximum %s, but specified %s)",
+      "key": "commands.fillbiome.toobig"
+    },
+    {
+      "value": "No chunks were marked for force loading",
+      "key": "commands.forceload.added.failure"
+    },
+    {
+      "value": "Marked %s chunks in %s from %s to %s to be force loaded",
+      "key": "commands.forceload.added.multiple"
+    },
+    {
+      "value": "No force loaded chunks were found in %s",
+      "key": "commands.forceload.added.none"
+    },
+    {
+      "value": "Marked chunk %s in %s to be force loaded",
+      "key": "commands.forceload.added.single"
+    },
+    {
+      "value": "%s force loaded chunks were found in %s at: %s",
+      "key": "commands.forceload.list.multiple"
+    },
+    {
+      "value": "A force loaded chunk was found in %s at: %s",
+      "key": "commands.forceload.list.single"
+    },
+    {
+      "value": "Chunk at %s in %s is not marked for force loading",
+      "key": "commands.forceload.query.failure"
+    },
+    {
+      "value": "Chunk at %s in %s is marked for force loading",
+      "key": "commands.forceload.query.success"
+    },
+    {
+      "value": "Unmarked all force loaded chunks in %s",
+      "key": "commands.forceload.removed.all"
+    },
+    {
+      "value": "No chunks were removed from force loading",
+      "key": "commands.forceload.removed.failure"
+    },
+    {
+      "value": "Unmarked %s chunks in %s from %s to %s for force loading",
+      "key": "commands.forceload.removed.multiple"
+    },
+    {
+      "value": "Unmarked chunk %s in %s for force loading",
+      "key": "commands.forceload.removed.single"
+    },
+    {
+      "value": "Too many chunks in the specified area (maximum %s, but specified %s)",
+      "key": "commands.forceload.toobig"
+    },
+    {
+      "value": "Invalid argument type: %s. Expected Compound",
+      "key": "commands.function.error.argument_not_compound"
+    },
+    {
+      "value": "Missing argument %2$s to function %1$s",
+      "key": "commands.function.error.missing_argument"
+    },
+    {
+      "value": "Missing arguments to function %s",
+      "key": "commands.function.error.missing_arguments"
+    },
+    {
+      "value": "While instantiating macro %s: Command '%s' caused error: %s",
+      "key": "commands.function.error.parse"
+    },
+    {
+      "value": "Failed to instantiate function %s: %s",
+      "key": "commands.function.instantiationFailure"
+    },
+    {
+      "value": "Function %s returned %s",
+      "key": "commands.function.result"
+    },
+    {
+      "value": "Running functions %s",
+      "key": "commands.function.scheduled.multiple"
+    },
+    {
+      "value": "Can't find any functions for name %s",
+      "key": "commands.function.scheduled.no_functions"
+    },
+    {
+      "value": "Running function %s",
+      "key": "commands.function.scheduled.single"
+    },
+    {
+      "value": "Executed %s command(s) from %s functions",
+      "key": "commands.function.success.multiple"
+    },
+    {
+      "value": "Executed %s functions",
+      "key": "commands.function.success.multiple.result"
+    },
+    {
+      "value": "Executed %s command(s) from function '%s'",
+      "key": "commands.function.success.single"
+    },
+    {
+      "value": "Function '%2$s' returned %1$s",
+      "key": "commands.function.success.single.result"
+    },
+    {
+      "value": "Set %s's game mode to %s",
+      "key": "commands.gamemode.success.other"
+    },
+    {
+      "value": "Set own game mode to %s",
+      "key": "commands.gamemode.success.self"
+    },
+    {
+      "value": "Game rule %s is already set to %s",
+      "key": "commands.gamerule.not_set"
+    },
+    {
+      "value": "Game rule %s is currently set to %s",
+      "key": "commands.gamerule.query"
+    },
+    {
+      "value": "Game rule %s is now set to %s",
+      "key": "commands.gamerule.set"
+    },
+    {
+      "value": "Can't give more than %s of %s",
+      "key": "commands.give.failed.toomanyitems"
+    },
+    {
+      "value": "Gave %s %s to %s players",
+      "key": "commands.give.success.multiple"
+    },
+    {
+      "value": "Gave %s %s to %s",
+      "key": "commands.give.success.single"
+    },
+    {
+      "value": "Unknown command or insufficient permissions",
+      "key": "commands.help.failed"
+    },
+    {
+      "value": "Modified %s slot(s) at %s, %s, %s",
+      "key": "commands.item.block.modify.success"
+    },
+    {
+      "value": "Replaced %s slot(s) at %s, %s, %s",
+      "key": "commands.item.block.replace.success"
+    },
+    {
+      "value": "Replaced %s slot(s) at %s, %s, %s with %s",
+      "key": "commands.item.block.replace.success.known_item"
+    },
+    {
+      "value": "Replaced a slot at %s, %s, %s with %s",
+      "key": "commands.item.block.set.success"
+    },
+    {
+      "value": "Modified slot(s) on %s entities",
+      "key": "commands.item.entity.modify.success.multiple"
+    },
+    {
+      "value": "Modified %s slot(s) on %s",
+      "key": "commands.item.entity.modify.success.single"
+    },
+    {
+      "value": "Replaced slot(s) on %s entities",
+      "key": "commands.item.entity.replace.success.multiple"
+    },
+    {
+      "value": "Replaced slot(s) on %s entities with %s",
+      "key": "commands.item.entity.replace.success.multiple.known_item"
+    },
+    {
+      "value": "Replaced %s slot(s) on %s",
+      "key": "commands.item.entity.replace.success.single"
+    },
+    {
+      "value": "Replaced %s slot(s) on %s with %s",
+      "key": "commands.item.entity.replace.success.single.known_item"
+    },
+    {
+      "value": "Replaced a slot on %s entities with %s",
+      "key": "commands.item.entity.set.success.multiple"
+    },
+    {
+      "value": "Replaced a slot on %s with %s",
+      "key": "commands.item.entity.set.success.single"
+    },
+    {
+      "value": "The source does not have slot %s",
+      "key": "commands.item.source.no_such_slot"
+    },
+    {
+      "value": "The source does not have specified slots",
+      "key": "commands.item.source.no_such_slot.unnamed"
+    },
+    {
+      "value": "Source position %s, %s, %s is not a container",
+      "key": "commands.item.source.not_a_container"
+    },
+    {
+      "value": "No targets accepted items into specified slots",
+      "key": "commands.item.target.failed"
+    },
+    {
+      "value": "No targets accepted item %s into specified slots",
+      "key": "commands.item.target.failed.known_item"
+    },
+    {
+      "value": "No targets accepted item %s into slot %s",
+      "key": "commands.item.target.no_changed.known_item"
+    },
+    {
+      "value": "No targets accepted item into slot %s",
+      "key": "commands.item.target.no_changes"
+    },
+    {
+      "value": "The target does not have slot %s",
+      "key": "commands.item.target.no_such_slot"
+    },
+    {
+      "value": "The target does not have specified slots",
+      "key": "commands.item.target.no_such_slot.unnamed"
+    },
+    {
+      "value": "Target position %s, %s, %s is not a container",
+      "key": "commands.item.target.not_a_container"
+    },
+    {
+      "value": "Failed to dump JFR recording: %s",
+      "key": "commands.jfr.dump.failed"
+    },
+    {
+      "value": "Failed to start JFR profiling",
+      "key": "commands.jfr.start.failed"
+    },
+    {
+      "value": "JFR profiling started",
+      "key": "commands.jfr.started"
+    },
+    {
+      "value": "JFR profiling stopped and dumped to %s",
+      "key": "commands.jfr.stopped"
+    },
+    {
+      "value": "Cannot kick the server owner in a LAN game",
+      "key": "commands.kick.owner.failed"
+    },
+    {
+      "value": "Cannot kick in an offline singleplayer game",
+      "key": "commands.kick.singleplayer.failed"
+    },
+    {
+      "value": "Kicked %s: %s",
+      "key": "commands.kick.success"
+    },
+    {
+      "value": "Killed %s entities",
+      "key": "commands.kill.success.multiple"
+    },
+    {
+      "value": "Killed %s",
+      "key": "commands.kill.success.single"
+    },
+    {
+      "value": "%s (%s)",
+      "key": "commands.list.nameAndId"
+    },
+    {
+      "value": "There are %s of a max of %s players online: %s",
+      "key": "commands.list.players"
+    },
+    {
+      "value": "Could not find a biome of type \"%s\" within a reasonable distance",
+      "key": "commands.locate.biome.not_found"
+    },
+    {
+      "value": "The nearest %s is at %s (%s blocks away)",
+      "key": "commands.locate.biome.success"
+    },
+    {
+      "value": "Could not find a point of interest of type \"%s\" within a reasonable distance",
+      "key": "commands.locate.poi.not_found"
+    },
+    {
+      "value": "The nearest %s is at %s (%s blocks away)",
+      "key": "commands.locate.poi.success"
+    },
+    {
+      "value": "There is no structure with type \"%s\"",
+      "key": "commands.locate.structure.invalid"
+    },
+    {
+      "value": "Could not find a structure of type \"%s\" nearby",
+      "key": "commands.locate.structure.not_found"
+    },
+    {
+      "value": "The nearest %s is at %s (%s blocks away)",
+      "key": "commands.locate.structure.success"
+    },
+    {
+      "value": "%s whispers to you: %s",
+      "key": "commands.message.display.incoming"
+    },
+    {
+      "value": "You whisper to %s: %s",
+      "key": "commands.message.display.outgoing"
+    },
+    {
+      "value": "Nothing changed. The player is already an operator",
+      "key": "commands.op.failed"
+    },
+    {
+      "value": "Made %s a server operator",
+      "key": "commands.op.success"
+    },
+    {
+      "value": "Nothing changed. The player isn't banned",
+      "key": "commands.pardon.failed"
+    },
+    {
+      "value": "Unbanned %s",
+      "key": "commands.pardon.success"
+    },
+    {
+      "value": "Nothing changed. That IP isn't banned",
+      "key": "commands.pardonip.failed"
+    },
+    {
+      "value": "Invalid IP address",
+      "key": "commands.pardonip.invalid"
+    },
+    {
+      "value": "Unbanned IP %s",
+      "key": "commands.pardonip.success"
+    },
+    {
+      "value": "The particle was not visible for anybody",
+      "key": "commands.particle.failed"
+    },
+    {
+      "value": "Displaying particle %s",
+      "key": "commands.particle.success"
+    },
+    {
+      "value": "The performance profiler is already started",
+      "key": "commands.perf.alreadyRunning"
+    },
+    {
+      "value": "The performance profiler hasn't started",
+      "key": "commands.perf.notRunning"
+    },
+    {
+      "value": "Failed to create debug report",
+      "key": "commands.perf.reportFailed"
+    },
+    {
+      "value": "Created debug report in %s",
+      "key": "commands.perf.reportSaved"
+    },
+    {
+      "value": "Started a 10-second performance profiling run (use '/perf stop' to stop early)",
+      "key": "commands.perf.started"
+    },
+    {
+      "value": "Stopped performance profiling after %s second(s) and %s tick(s) (%s tick(s) per second)",
+      "key": "commands.perf.stopped"
+    },
+    {
+      "value": "Failed to place feature",
+      "key": "commands.place.feature.failed"
+    },
+    {
+      "value": "There is no feature with type \"%s\"",
+      "key": "commands.place.feature.invalid"
+    },
+    {
+      "value": "Placed \"%s\" at %s, %s, %s",
+      "key": "commands.place.feature.success"
+    },
+    {
+      "value": "Placed feature at %s, %s, %s",
+      "key": "commands.place.feature.success.inline"
+    },
+    {
+      "value": "Failed to generate jigsaw",
+      "key": "commands.place.jigsaw.failed"
+    },
+    {
+      "value": "There is no template pool with type \"%s\"",
+      "key": "commands.place.jigsaw.invalid"
+    },
+    {
+      "value": "Generated jigsaw at %s, %s, %s",
+      "key": "commands.place.jigsaw.success"
+    },
+    {
+      "value": "Failed to place structure",
+      "key": "commands.place.structure.failed"
+    },
+    {
+      "value": "There is no structure with type \"%s\"",
+      "key": "commands.place.structure.invalid"
+    },
+    {
+      "value": "Generated structure \"%s\" at %s, %s, %s",
+      "key": "commands.place.structure.success"
+    },
+    {
+      "value": "Failed to place template",
+      "key": "commands.place.template.failed"
+    },
+    {
+      "value": "There is no template with ID \"%s\"",
+      "key": "commands.place.template.invalid"
+    },
+    {
+      "value": "Loaded template \"%s\" at %s, %s, %s",
+      "key": "commands.place.template.success"
+    },
+    {
+      "value": "The sound is too far away to be heard",
+      "key": "commands.playsound.failed"
+    },
+    {
+      "value": "Played sound %s to %s players",
+      "key": "commands.playsound.success.multiple"
+    },
+    {
+      "value": "Played sound %s to %s",
+      "key": "commands.playsound.success.single"
+    },
+    {
+      "value": "Player already has the specified post effect",
+      "key": "commands.posteffect.add.failed"
+    },
+    {
+      "value": "Added post effect %s to %s players",
+      "key": "commands.posteffect.add.success.multiple"
+    },
+    {
+      "value": "Added post effect %s to %s",
+      "key": "commands.posteffect.add.success.single"
+    },
+    {
+      "value": "Player does not have any post effects to remove",
+      "key": "commands.posteffect.clear.failed"
+    },
+    {
+      "value": "Removed all post effects from %s players",
+      "key": "commands.posteffect.clear.success.multiple"
+    },
+    {
+      "value": "Removed all post effects from %s",
+      "key": "commands.posteffect.clear.success.single"
+    },
+    {
+      "value": "Player %s does not have any post effects",
+      "key": "commands.posteffect.list.empty"
+    },
+    {
+      "value": "Player %s has %s post effects: %s",
+      "key": "commands.posteffect.list.success"
+    },
+    {
+      "value": "Player does not have the specified post effect",
+      "key": "commands.posteffect.remove.failed"
+    },
+    {
+      "value": "Removed post effect %s from %s players",
+      "key": "commands.posteffect.remove.success.multiple"
+    },
+    {
+      "value": "Removed post effect %s from %s",
+      "key": "commands.posteffect.remove.success.single"
+    },
+    {
+      "value": "Copy Component",
+      "key": "commands.profile_fetch.copy_component"
+    },
+    {
+      "value": "Failed to serialize profile: %s",
+      "key": "commands.profile_fetch.failed_to_serialize"
+    },
+    {
+      "value": "Give Item",
+      "key": "commands.profile_fetch.give_item"
+    },
+    {
+      "value": "Failed to resolve profile for ID %s",
+      "key": "commands.profile_fetch.id.failure"
+    },
+    {
+      "value": "Resolved profile for ID %s: %s",
+      "key": "commands.profile_fetch.id.success"
+    },
+    {
+      "value": "Failed to resolve profile for name %s",
+      "key": "commands.profile_fetch.name.failure"
+    },
+    {
+      "value": "Resolved profile for name %s: %s",
+      "key": "commands.profile_fetch.name.success"
+    },
+    {
+      "value": "Multiplayer game is already hosted on port %s",
+      "key": "commands.publish.alreadyPublished"
+    },
+    {
+      "value": "Local game is already hosted on port %s",
+      "key": "commands.publish.alreadyPublished.lan"
+    },
+    {
+      "value": "Online game is already hosted",
+      "key": "commands.publish.alreadyPublished.online"
+    },
+    {
+      "value": "Unable to host local game",
+      "key": "commands.publish.failed"
+    },
+    {
+      "value": "Local game hosted on port %s",
+      "key": "commands.publish.started"
+    },
+    {
+      "value": "Local game hosted on port %s",
+      "key": "commands.publish.started.lan"
+    },
+    {
+      "value": "Online game hosted",
+      "key": "commands.publish.started.online"
+    },
+    {
+      "value": "Multiplayer game is now hosted on port %s",
+      "key": "commands.publish.success"
+    },
+    {
+      "value": "The range of the random value must be at most 2147483647",
+      "key": "commands.random.error.range_too_large"
+    },
+    {
+      "value": "The range of the random value must be at least 1",
+      "key": "commands.random.error.range_too_small"
+    },
+    {
+      "value": "Reset %s random sequence(s)",
+      "key": "commands.random.reset.all.success"
+    },
+    {
+      "value": "Reset random sequence %s",
+      "key": "commands.random.reset.success"
+    },
+    {
+      "value": "%s rolled %s (from %s to %s)",
+      "key": "commands.random.roll"
+    },
+    {
+      "value": "Randomized value: %s",
+      "key": "commands.random.sample.success"
+    },
+    {
+      "value": "No new recipes were learned",
+      "key": "commands.recipe.give.failed"
+    },
+    {
+      "value": "Unlocked %s recipe(s) for %s players",
+      "key": "commands.recipe.give.success.multiple"
+    },
+    {
+      "value": "Unlocked %s recipe(s) for %s",
+      "key": "commands.recipe.give.success.single"
+    },
+    {
+      "value": "No recipes could be forgotten",
+      "key": "commands.recipe.take.failed"
+    },
+    {
+      "value": "Took %s recipe(s) from %s players",
+      "key": "commands.recipe.take.success.multiple"
+    },
+    {
+      "value": "Took %s recipe(s) from %s",
+      "key": "commands.recipe.take.success.single"
+    },
+    {
+      "value": "Reload failed; keeping old data",
+      "key": "commands.reload.failure"
+    },
+    {
+      "value": "Reloading!",
+      "key": "commands.reload.success"
+    },
+    {
+      "value": "%s is already riding %s",
+      "key": "commands.ride.already_riding"
+    },
+    {
+      "value": "%s stopped riding %s",
+      "key": "commands.ride.dismount.success"
+    },
+    {
+      "value": "Players can't be ridden",
+      "key": "commands.ride.mount.failure.cant_ride_players"
+    },
+    {
+      "value": "%s couldn't start riding %s",
+      "key": "commands.ride.mount.failure.generic"
+    },
+    {
+      "value": "Can't mount entity on itself or any of its passengers",
+      "key": "commands.ride.mount.failure.loop"
+    },
+    {
+      "value": "Can't mount entity in different dimension",
+      "key": "commands.ride.mount.failure.wrong_dimension"
+    },
+    {
+      "value": "%s started riding %s",
+      "key": "commands.ride.mount.success"
+    },
+    {
+      "value": "%s is not riding any vehicle",
+      "key": "commands.ride.not_riding"
+    },
+    {
+      "value": "Rotated %s",
+      "key": "commands.rotate.success"
+    },
+    {
+      "value": "Saving is already turned off",
+      "key": "commands.save.alreadyOff"
+    },
+    {
+      "value": "Saving is already turned on",
+      "key": "commands.save.alreadyOn"
+    },
+    {
+      "value": "Automatic saving is now disabled",
+      "key": "commands.save.disabled"
+    },
+    {
+      "value": "Automatic saving is now enabled",
+      "key": "commands.save.enabled"
+    },
+    {
+      "value": "Unable to save the game (is there enough disk space?)",
+      "key": "commands.save.failed"
+    },
+    {
+      "value": "Saving the game (this may take a moment!)",
+      "key": "commands.save.saving"
+    },
+    {
+      "value": "Saved the game",
+      "key": "commands.save.success"
+    },
+    {
+      "value": "No schedules with ID %s",
+      "key": "commands.schedule.cleared.failure"
+    },
+    {
+      "value": "Removed %s schedule(s) with ID %s",
+      "key": "commands.schedule.cleared.success"
+    },
+    {
+      "value": "Scheduled function '%s' in %s tick(s) at gametime %s",
+      "key": "commands.schedule.created.function"
+    },
+    {
+      "value": "Scheduled tag '%s' in %s tick(s) at gametime %s",
+      "key": "commands.schedule.created.tag"
+    },
+    {
+      "value": "Can't schedule a macro",
+      "key": "commands.schedule.macro"
+    },
+    {
+      "value": "Can't schedule for current tick",
+      "key": "commands.schedule.same_tick"
+    },
+    {
+      "value": "An objective already exists by that name",
+      "key": "commands.scoreboard.objectives.add.duplicate"
+    },
+    {
+      "value": "Created new objective %s",
+      "key": "commands.scoreboard.objectives.add.success"
+    },
+    {
+      "value": "Nothing changed. That display slot is already empty",
+      "key": "commands.scoreboard.objectives.display.alreadyEmpty"
+    },
+    {
+      "value": "Nothing changed. That display slot is already showing that objective",
+      "key": "commands.scoreboard.objectives.display.alreadySet"
+    },
+    {
+      "value": "Cleared any objectives in display slot %s",
+      "key": "commands.scoreboard.objectives.display.cleared"
+    },
+    {
+      "value": "Set display slot %s to show objective %s",
+      "key": "commands.scoreboard.objectives.display.set"
+    },
+    {
+      "value": "There are no objectives",
+      "key": "commands.scoreboard.objectives.list.empty"
+    },
+    {
+      "value": "There are %s objective(s): %s",
+      "key": "commands.scoreboard.objectives.list.success"
+    },
+    {
+      "value": "Disabled display auto-update for objective %s",
+      "key": "commands.scoreboard.objectives.modify.displayAutoUpdate.disable"
+    },
+    {
+      "value": "Enabled display auto-update for objective %s",
+      "key": "commands.scoreboard.objectives.modify.displayAutoUpdate.enable"
+    },
+    {
+      "value": "Changed the display name of %s to %s",
+      "key": "commands.scoreboard.objectives.modify.displayname"
+    },
+    {
+      "value": "Cleared default number format of objective %s",
+      "key": "commands.scoreboard.objectives.modify.objectiveFormat.clear"
+    },
+    {
+      "value": "Changed default number format of objective %s",
+      "key": "commands.scoreboard.objectives.modify.objectiveFormat.set"
+    },
+    {
+      "value": "Changed the render type of objective %s",
+      "key": "commands.scoreboard.objectives.modify.rendertype"
+    },
+    {
+      "value": "Removed objective %s",
+      "key": "commands.scoreboard.objectives.remove.success"
+    },
+    {
+      "value": "Added %s to %s for %s entities",
+      "key": "commands.scoreboard.players.add.success.multiple"
+    },
+    {
+      "value": "Added %s to %s for %s (now %s)",
+      "key": "commands.scoreboard.players.add.success.single"
+    },
+    {
+      "value": "Cleared display name for %s entities in %s",
+      "key": "commands.scoreboard.players.display.name.clear.success.multiple"
+    },
+    {
+      "value": "Cleared display name for %s in %s",
+      "key": "commands.scoreboard.players.display.name.clear.success.single"
+    },
+    {
+      "value": "Changed display name to %s for %s entities in %s",
+      "key": "commands.scoreboard.players.display.name.set.success.multiple"
+    },
+    {
+      "value": "Changed display name to %s for %s in %s",
+      "key": "commands.scoreboard.players.display.name.set.success.single"
+    },
+    {
+      "value": "Cleared number format for %s entities in %s",
+      "key": "commands.scoreboard.players.display.numberFormat.clear.success.multiple"
+    },
+    {
+      "value": "Cleared number format for %s in %s",
+      "key": "commands.scoreboard.players.display.numberFormat.clear.success.single"
+    },
+    {
+      "value": "Changed number format for %s entities in %s",
+      "key": "commands.scoreboard.players.display.numberFormat.set.success.multiple"
+    },
+    {
+      "value": "Changed number format for %s in %s",
+      "key": "commands.scoreboard.players.display.numberFormat.set.success.single"
+    },
+    {
+      "value": "Nothing changed. That trigger is already enabled",
+      "key": "commands.scoreboard.players.enable.failed"
+    },
+    {
+      "value": "Enable only works on trigger-objectives",
+      "key": "commands.scoreboard.players.enable.invalid"
+    },
+    {
+      "value": "Enabled trigger %s for %s entities",
+      "key": "commands.scoreboard.players.enable.success.multiple"
+    },
+    {
+      "value": "Enabled trigger %s for %s",
+      "key": "commands.scoreboard.players.enable.success.single"
+    },
+    {
+      "value": "Can't get value of %s for %s; none is set",
+      "key": "commands.scoreboard.players.get.null"
+    },
+    {
+      "value": "%s has %s %s",
+      "key": "commands.scoreboard.players.get.success"
+    },
+    {
+      "value": "There are no tracked entities",
+      "key": "commands.scoreboard.players.list.empty"
+    },
+    {
+      "value": "%s has no scores to show",
+      "key": "commands.scoreboard.players.list.entity.empty"
+    },
+    {
+      "value": "%s: %s",
+      "key": "commands.scoreboard.players.list.entity.entry"
+    },
+    {
+      "value": "%s has %s score(s):",
+      "key": "commands.scoreboard.players.list.entity.success"
+    },
+    {
+      "value": "There are %s tracked entity/entities: %s",
+      "key": "commands.scoreboard.players.list.success"
+    },
+    {
+      "value": "Updated %s for %s entities",
+      "key": "commands.scoreboard.players.operation.success.multiple"
+    },
+    {
+      "value": "Set %s for %s to %s",
+      "key": "commands.scoreboard.players.operation.success.single"
+    },
+    {
+      "value": "Removed %s from %s for %s entities",
+      "key": "commands.scoreboard.players.remove.success.multiple"
+    },
+    {
+      "value": "Removed %s from %s for %s (now %s)",
+      "key": "commands.scoreboard.players.remove.success.single"
+    },
+    {
+      "value": "Reset all scores for %s entities",
+      "key": "commands.scoreboard.players.reset.all.multiple"
+    },
+    {
+      "value": "Reset all scores for %s",
+      "key": "commands.scoreboard.players.reset.all.single"
+    },
+    {
+      "value": "Reset %s for %s entities",
+      "key": "commands.scoreboard.players.reset.specific.multiple"
+    },
+    {
+      "value": "Reset %s for %s",
+      "key": "commands.scoreboard.players.reset.specific.single"
+    },
+    {
+      "value": "Set %s for %s entities to %s",
+      "key": "commands.scoreboard.players.set.success.multiple"
+    },
+    {
+      "value": "Set %s for %s to %s",
+      "key": "commands.scoreboard.players.set.success.single"
+    },
+    {
+      "value": "Seed: %s",
+      "key": "commands.seed.success"
+    },
+    {
+      "value": "Could not set the block",
+      "key": "commands.setblock.failed"
+    },
+    {
+      "value": "Changed the block at %s, %s, %s",
+      "key": "commands.setblock.success"
+    },
+    {
+      "value": "The player idle timeout is now %s minute(s)",
+      "key": "commands.setidletimeout.success"
+    },
+    {
+      "value": "The player idle timeout is now disabled",
+      "key": "commands.setidletimeout.success.disabled"
+    },
+    {
+      "value": "Can only set the world spawn for the Overworld",
+      "key": "commands.setworldspawn.failure.not_overworld"
+    },
+    {
+      "value": "Set the world spawn point to %s, %s, %s [%s]",
+      "key": "commands.setworldspawn.success"
+    },
+    {
+      "value": "Set the world spawn point to %s, %s, %s [%s, %s] in %s",
+      "key": "commands.setworldspawn.success.new"
+    },
+    {
+      "value": "Set spawn point to %s, %s, %s [%s] in %s for %s players",
+      "key": "commands.spawnpoint.success.multiple"
+    },
+    {
+      "value": "Set spawn point to %s, %s, %s [%s, %s] in %s for %s players",
+      "key": "commands.spawnpoint.success.multiple.new"
+    },
+    {
+      "value": "Set spawn point to %s, %s, %s [%s] in %s for %s",
+      "key": "commands.spawnpoint.success.single"
+    },
+    {
+      "value": "Set spawn point to %s, %s, %s [%s, %s] in %s for %s",
+      "key": "commands.spawnpoint.success.single.new"
+    },
+    {
+      "value": "%s cannot be spectated",
+      "key": "commands.spectate.cannot_spectate"
+    },
+    {
+      "value": "%s is not in spectator mode",
+      "key": "commands.spectate.not_spectator"
+    },
+    {
+      "value": "Cannot spectate yourself",
+      "key": "commands.spectate.self"
+    },
+    {
+      "value": "Now spectating %s",
+      "key": "commands.spectate.success.started"
+    },
+    {
+      "value": "No longer spectating an entity",
+      "key": "commands.spectate.success.stopped"
+    },
+    {
+      "value": "Could not spread %s entity/entities around %s, %s (too many entities for space - try using spread of at most %s)",
+      "key": "commands.spreadplayers.failed.entities"
+    },
+    {
+      "value": "Invalid maxHeight %s; expected higher than world minimum %s",
+      "key": "commands.spreadplayers.failed.invalid.height"
+    },
+    {
+      "value": "Could not spread %s team(s) around %s, %s (too many entities for space - try using spread of at most %s)",
+      "key": "commands.spreadplayers.failed.teams"
+    },
+    {
+      "value": "Spread %s entity/entities around %s, %s with an average distance of %s block(s) apart",
+      "key": "commands.spreadplayers.success.entities"
+    },
+    {
+      "value": "Spread %s team(s) around %s, %s with an average distance of %s block(s) apart",
+      "key": "commands.spreadplayers.success.teams"
+    },
+    {
+      "value": "Stopping the server",
+      "key": "commands.stop.stopping"
+    },
+    {
+      "value": "Stopped all '%s' sounds",
+      "key": "commands.stopsound.success.source.any"
+    },
+    {
+      "value": "Stopped sound '%s' on source '%s'",
+      "key": "commands.stopsound.success.source.sound"
+    },
+    {
+      "value": "Stopped all sounds",
+      "key": "commands.stopsound.success.sourceless.any"
+    },
+    {
+      "value": "Stopped sound '%s'",
+      "key": "commands.stopsound.success.sourceless.sound"
+    },
+    {
+      "value": "Stopwatch '%s' already exists",
+      "key": "commands.stopwatch.already_exists"
+    },
+    {
+      "value": "Created stopwatch '%s'",
+      "key": "commands.stopwatch.create.success"
+    },
+    {
+      "value": "Stopwatch '%s' does not exist",
+      "key": "commands.stopwatch.does_not_exist"
+    },
+    {
+      "value": "Stopwatch '%s' has run for %ss",
+      "key": "commands.stopwatch.query"
+    },
+    {
+      "value": "Removed stopwatch '%s'",
+      "key": "commands.stopwatch.remove.success"
+    },
+    {
+      "value": "Restarted stopwatch '%s'",
+      "key": "commands.stopwatch.restart.success"
+    },
+    {
+      "value": "Unable to summon entity",
+      "key": "commands.summon.failed"
+    },
+    {
+      "value": "Monsters cannot be summoned in Peaceful difficulty",
+      "key": "commands.summon.failed.peaceful"
+    },
+    {
+      "value": "Unable to summon entity due to duplicate UUIDs",
+      "key": "commands.summon.failed.uuid"
+    },
+    {
+      "value": "Invalid position for summon",
+      "key": "commands.summon.invalidPosition"
+    },
+    {
+      "value": "Summoned new %s",
+      "key": "commands.summon.success"
+    },
+    {
+      "value": "No living entities were found to swing",
+      "key": "commands.swing.failed.notliving"
+    },
+    {
+      "value": "Made %s entities swing their arms",
+      "key": "commands.swing.success.multiple"
+    },
+    {
+      "value": "Made %s swing an arm",
+      "key": "commands.swing.success.single"
+    },
+    {
+      "value": "Target either already has the tag or has too many tags",
+      "key": "commands.tag.add.failed"
+    },
+    {
+      "value": "Added tag '%s' to %s entities",
+      "key": "commands.tag.add.success.multiple"
+    },
+    {
+      "value": "Added tag '%s' to %s",
+      "key": "commands.tag.add.success.single"
+    },
+    {
+      "value": "There are no tags on the %s entities",
+      "key": "commands.tag.list.multiple.empty"
+    },
+    {
+      "value": "The %s entities have %s total tag(s): %s",
+      "key": "commands.tag.list.multiple.success"
+    },
+    {
+      "value": "%s has no tags",
+      "key": "commands.tag.list.single.empty"
+    },
+    {
+      "value": "%s has %s tag(s): %s",
+      "key": "commands.tag.list.single.success"
+    },
+    {
+      "value": "Target does not have this tag",
+      "key": "commands.tag.remove.failed"
+    },
+    {
+      "value": "Removed tag '%s' from %s entities",
+      "key": "commands.tag.remove.success.multiple"
+    },
+    {
+      "value": "Removed tag '%s' from %s",
+      "key": "commands.tag.remove.success.single"
+    },
+    {
+      "value": "A team already exists by that name",
+      "key": "commands.team.add.duplicate"
+    },
+    {
+      "value": "Created team %s",
+      "key": "commands.team.add.success"
+    },
+    {
+      "value": "Removed %s member(s) from team %s",
+      "key": "commands.team.empty.success"
+    },
+    {
+      "value": "Nothing changed. That team is already empty",
+      "key": "commands.team.empty.unchanged"
+    },
+    {
+      "value": "Added %s members to team %s",
+      "key": "commands.team.join.success.multiple"
+    },
+    {
+      "value": "Added %s to team %s",
+      "key": "commands.team.join.success.single"
+    },
+    {
+      "value": "Removed %s members from any team",
+      "key": "commands.team.leave.success.multiple"
+    },
+    {
+      "value": "Removed %s from any team",
+      "key": "commands.team.leave.success.single"
+    },
+    {
+      "value": "There are no members on team %s",
+      "key": "commands.team.list.members.empty"
+    },
+    {
+      "value": "Team %s has %s member(s): %s",
+      "key": "commands.team.list.members.success"
+    },
+    {
+      "value": "There are no teams",
+      "key": "commands.team.list.teams.empty"
+    },
+    {
+      "value": "There are %s team(s): %s",
+      "key": "commands.team.list.teams.success"
+    },
+    {
+      "value": "Collision rule for team %s is now \"%s\"",
+      "key": "commands.team.option.collisionRule.success"
+    },
+    {
+      "value": "Nothing changed. Collision rule is already that value",
+      "key": "commands.team.option.collisionRule.unchanged"
+    },
+    {
+      "value": "Cleared the color for team %s",
+      "key": "commands.team.option.color.clear.success"
+    },
+    {
+      "value": "Updated the color for team %s to %s",
+      "key": "commands.team.option.color.success"
+    },
+    {
+      "value": "Nothing changed. That team already has that color",
+      "key": "commands.team.option.color.unchanged"
+    },
+    {
+      "value": "Death message visibility for team %s is now \"%s\"",
+      "key": "commands.team.option.deathMessageVisibility.success"
+    },
+    {
+      "value": "Nothing changed. Death message visibility is already that value",
+      "key": "commands.team.option.deathMessageVisibility.unchanged"
+    },
+    {
+      "value": "Nothing changed. Friendly fire is already disabled for that team",
+      "key": "commands.team.option.friendlyfire.alreadyDisabled"
+    },
+    {
+      "value": "Nothing changed. Friendly fire is already enabled for that team",
+      "key": "commands.team.option.friendlyfire.alreadyEnabled"
+    },
+    {
+      "value": "Disabled friendly fire for team %s",
+      "key": "commands.team.option.friendlyfire.disabled"
+    },
+    {
+      "value": "Enabled friendly fire for team %s",
+      "key": "commands.team.option.friendlyfire.enabled"
+    },
+    {
+      "value": "Updated the name of team %s",
+      "key": "commands.team.option.name.success"
+    },
+    {
+      "value": "Nothing changed. That team already has that name",
+      "key": "commands.team.option.name.unchanged"
+    },
+    {
+      "value": "Nametag visibility for team %s is now \"%s\"",
+      "key": "commands.team.option.nametagVisibility.success"
+    },
+    {
+      "value": "Nothing changed. Nametag visibility is already that value",
+      "key": "commands.team.option.nametagVisibility.unchanged"
+    },
+    {
+      "value": "Team prefix set to %s",
+      "key": "commands.team.option.prefix.success"
+    },
+    {
+      "value": "Nothing changed. That team already can't see invisible teammates",
+      "key": "commands.team.option.seeFriendlyInvisibles.alreadyDisabled"
+    },
+    {
+      "value": "Nothing changed. That team can already see invisible teammates",
+      "key": "commands.team.option.seeFriendlyInvisibles.alreadyEnabled"
+    },
+    {
+      "value": "Team %s can no longer see invisible teammates",
+      "key": "commands.team.option.seeFriendlyInvisibles.disabled"
+    },
+    {
+      "value": "Team %s can now see invisible teammates",
+      "key": "commands.team.option.seeFriendlyInvisibles.enabled"
+    },
+    {
+      "value": "Team suffix set to %s",
+      "key": "commands.team.option.suffix.success"
+    },
+    {
+      "value": "Removed team %s",
+      "key": "commands.team.remove.success"
+    },
+    {
+      "value": "You must be on a team to message your team",
+      "key": "commands.teammsg.failed.noteam"
+    },
+    {
+      "value": "Invalid position for teleport",
+      "key": "commands.teleport.invalidPosition"
+    },
+    {
+      "value": "Teleported %s entities to %s",
+      "key": "commands.teleport.success.entity.multiple"
+    },
+    {
+      "value": "Teleported %s to %s",
+      "key": "commands.teleport.success.entity.single"
+    },
+    {
+      "value": "Teleported %s entities to %s, %s, %s",
+      "key": "commands.teleport.success.location.multiple"
+    },
+    {
+      "value": "Teleported %s to %s, %s, %s",
+      "key": "commands.teleport.success.location.single"
+    },
+    {
+      "value": "Starting environment %s batch %s",
+      "key": "commands.test.batch.starting"
+    },
+    {
+      "value": "Could not find any tests to clear",
+      "key": "commands.test.clear.error.no_tests"
+    },
+    {
+      "value": "Cleared %s structure(s)",
+      "key": "commands.test.clear.success"
+    },
+    {
+      "value": "%s, %s, %s",
+      "key": "commands.test.coordinates"
+    },
+    {
+      "value": "Click to copy to clipboard",
+      "key": "commands.test.coordinates.copy"
+    },
+    {
+      "value": "Created test setup for test %s",
+      "key": "commands.test.create.success"
+    },
+    {
+      "value": "Can't find a test instance that contains %s, %s, %s",
+      "key": "commands.test.error.no_test_containing_pos"
+    },
+    {
+      "value": "Found no test instances",
+      "key": "commands.test.error.no_test_instances"
+    },
+    {
+      "value": "Test %s could not be found",
+      "key": "commands.test.error.non_existant_test"
+    },
+    {
+      "value": "Test structure %s could not be found",
+      "key": "commands.test.error.structure_not_found"
+    },
+    {
+      "value": "Test instance block entity could not be found",
+      "key": "commands.test.error.test_instance_not_found"
+    },
+    {
+      "value": "Test instance block entity could not be found for test at %s, %s, %s",
+      "key": "commands.test.error.test_instance_not_found.position"
+    },
+    {
+      "value": "The structure size must be less than %s blocks along each axis",
+      "key": "commands.test.error.too_large"
+    },
+    {
+      "value": "Finished locating: found %s structure(s)",
+      "key": "commands.test.locate.done"
+    },
+    {
+      "value": "Found structure at: %s (distance: %s)",
+      "key": "commands.test.locate.found"
+    },
+    {
+      "value": "Started locating test structures. This might take a while...",
+      "key": "commands.test.locate.started"
+    },
+    {
+      "value": "No tests to run",
+      "key": "commands.test.no_tests"
+    },
+    {
+      "value": "Position relative to %s: %s",
+      "key": "commands.test.relative_position"
+    },
+    {
+      "value": "Could not find any tests to reset",
+      "key": "commands.test.reset.error.no_tests"
+    },
+    {
+      "value": "Reset %s structure(s)",
+      "key": "commands.test.reset.success"
+    },
+    {
+      "value": "No tests found",
+      "key": "commands.test.run.no_tests"
+    },
+    {
+      "value": "Running %s test(s)...",
+      "key": "commands.test.run.running"
+    },
+    {
+      "value": "Game Test complete! %s test(s) were run",
+      "key": "commands.test.summary"
+    },
+    {
+      "value": "All required tests passed :)",
+      "key": "commands.test.summary.all_required_passed"
+    },
+    {
+      "value": "%s required test(s) failed :(",
+      "key": "commands.test.summary.failed"
+    },
+    {
+      "value": "%s optional test(s) failed",
+      "key": "commands.test.summary.optional_failed"
+    },
+    {
+      "value": "Percentiles: P50: %sms P95: %sms P99: %sms. Sample: %s",
+      "key": "commands.tick.query.percentiles"
+    },
+    {
+      "value": "Target tick rate: %s per second.\nAverage time per tick: %sms (Target: %sms)",
+      "key": "commands.tick.query.rate.running"
+    },
+    {
+      "value": "Target tick rate: %s per second (ignored, reference only).\nAverage time per tick: %sms",
+      "key": "commands.tick.query.rate.sprinting"
+    },
+    {
+      "value": "Set the target tick rate to %s per second",
+      "key": "commands.tick.rate.success"
+    },
+    {
+      "value": "Sprint completed with %s ticks per second, or %s ms per tick",
+      "key": "commands.tick.sprint.report"
+    },
+    {
+      "value": "No tick sprint in progress",
+      "key": "commands.tick.sprint.stop.fail"
+    },
+    {
+      "value": "Interrupted the current tick sprint",
+      "key": "commands.tick.sprint.stop.success"
+    },
+    {
+      "value": "The game is frozen",
+      "key": "commands.tick.status.frozen"
+    },
+    {
+      "value": "The game is running, but can't keep up with the target tick rate",
+      "key": "commands.tick.status.lagging"
+    },
+    {
+      "value": "The game is running normally",
+      "key": "commands.tick.status.running"
+    },
+    {
+      "value": "The game is sprinting",
+      "key": "commands.tick.status.sprinting"
+    },
+    {
+      "value": "Unable to step the game - the game must be frozen first",
+      "key": "commands.tick.step.fail"
+    },
+    {
+      "value": "No tick step in progress",
+      "key": "commands.tick.step.stop.fail"
+    },
+    {
+      "value": "Interrupted the current tick step",
+      "key": "commands.tick.step.stop.success"
+    },
+    {
+      "value": "Stepping %s tick(s)",
+      "key": "commands.tick.step.success"
+    },
+    {
+      "value": "There is no default clock in dimension %s",
+      "key": "commands.time.no_default_clock"
+    },
+    {
+      "value": "Time marker %s does not exist for clock %s",
+      "key": "commands.time.no_time_marker_found"
+    },
+    {
+      "value": "Paused clock %s",
+      "key": "commands.time.pause"
+    },
+    {
+      "value": "Clock %s is already paused",
+      "key": "commands.time.pause.already_paused"
+    },
+    {
+      "value": "Clock %s is already running",
+      "key": "commands.time.pause.already_running"
+    },
+    {
+      "value": "The time is %s",
+      "key": "commands.time.query"
+    },
+    {
+      "value": "Clock %s is at %s tick(s)",
+      "key": "commands.time.query.absolute"
+    },
+    {
+      "value": "The game time is %s tick(s)",
+      "key": "commands.time.query.gametime"
+    },
+    {
+      "value": "Timeline %s is at %s tick(s)",
+      "key": "commands.time.query.timeline"
+    },
+    {
+      "value": "Timeline %s has passed %s repetition(s)",
+      "key": "commands.time.query.timeline.repetitions"
+    },
+    {
+      "value": "Clock %s will now advance at %sx normal rate",
+      "key": "commands.time.rate"
+    },
+    {
+      "value": "Clock %s is already advancing at %sx normal rate",
+      "key": "commands.time.rate.already_same"
+    },
+    {
+      "value": "Resumed clock %s",
+      "key": "commands.time.resume"
+    },
+    {
+      "value": "Set the time to %s",
+      "key": "commands.time.set"
+    },
+    {
+      "value": "Set %s to %s tick(s)",
+      "key": "commands.time.set.absolute"
+    },
+    {
+      "value": "Clock %s is already set to %s tick(s)",
+      "key": "commands.time.set.already_at_time"
+    },
+    {
+      "value": "Clock %s is already at time marker %s",
+      "key": "commands.time.set.already_at_time_marker"
+    },
+    {
+      "value": "Set %s to time marker %s",
+      "key": "commands.time.set.time_marker"
+    },
+    {
+      "value": "Timeline %s is not valid for clock %s",
+      "key": "commands.time.wrong_timeline_for_clock"
+    },
+    {
+      "value": "Cleared titles for %s players",
+      "key": "commands.title.cleared.multiple"
+    },
+    {
+      "value": "Cleared titles for %s",
+      "key": "commands.title.cleared.single"
+    },
+    {
+      "value": "Reset title options for %s players",
+      "key": "commands.title.reset.multiple"
+    },
+    {
+      "value": "Reset title options for %s",
+      "key": "commands.title.reset.single"
+    },
+    {
+      "value": "Showing new actionbar title for %s players",
+      "key": "commands.title.show.actionbar.multiple"
+    },
+    {
+      "value": "Showing new actionbar title for %s",
+      "key": "commands.title.show.actionbar.single"
+    },
+    {
+      "value": "Showing new subtitle for %s players",
+      "key": "commands.title.show.subtitle.multiple"
+    },
+    {
+      "value": "Showing new subtitle for %s",
+      "key": "commands.title.show.subtitle.single"
+    },
+    {
+      "value": "Showing new title for %s players",
+      "key": "commands.title.show.title.multiple"
+    },
+    {
+      "value": "Showing new title for %s",
+      "key": "commands.title.show.title.single"
+    },
+    {
+      "value": "Changed title display times for %s players",
+      "key": "commands.title.times.multiple"
+    },
+    {
+      "value": "Changed title display times for %s",
+      "key": "commands.title.times.single"
+    },
+    {
+      "value": "Must specify at least one player to transfer",
+      "key": "commands.transfer.error.no_players"
+    },
+    {
+      "value": "Transferring %s players to %s:%s",
+      "key": "commands.transfer.success.multiple"
+    },
+    {
+      "value": "Transferring %s to %s:%s",
+      "key": "commands.transfer.success.single"
+    },
+    {
+      "value": "Triggered %s (added %s to value)",
+      "key": "commands.trigger.add.success"
+    },
+    {
+      "value": "You can only trigger objectives that are 'trigger' type",
+      "key": "commands.trigger.failed.invalid"
+    },
+    {
+      "value": "You cannot trigger this objective yet",
+      "key": "commands.trigger.failed.unprimed"
+    },
+    {
+      "value": "Triggered %s (set value to %s)",
+      "key": "commands.trigger.set.success"
+    },
+    {
+      "value": "Triggered %s",
+      "key": "commands.trigger.simple.success"
+    },
+    {
+      "value": "No multiplayer game published",
+      "key": "commands.unpublish.notPublished"
+    },
+    {
+      "value": "Multiplayer game is now unpublished",
+      "key": "commands.unpublish.success"
+    },
+    {
+      "value": "build_time = %s",
+      "key": "commands.version.build_time"
+    },
+    {
+      "value": "data = %s",
+      "key": "commands.version.data"
+    },
+    {
+      "value": "Server version info:",
+      "key": "commands.version.header"
+    },
+    {
+      "value": "id = %s",
+      "key": "commands.version.id"
+    },
+    {
+      "value": "name = %s",
+      "key": "commands.version.name"
+    },
+    {
+      "value": "pack_data = %s",
+      "key": "commands.version.pack.data"
+    },
+    {
+      "value": "pack_resource = %s",
+      "key": "commands.version.pack.resource"
+    },
+    {
+      "value": "protocol = %s (%s)",
+      "key": "commands.version.protocol"
+    },
+    {
+      "value": "series = %s",
+      "key": "commands.version.series"
+    },
+    {
+      "value": "stable = no",
+      "key": "commands.version.stable.no"
+    },
+    {
+      "value": "stable = yes",
+      "key": "commands.version.stable.yes"
+    },
+    {
+      "value": "No waypoints in %s",
+      "key": "commands.waypoint.list.empty"
+    },
+    {
+      "value": "%s waypoint(s) in %s: %s",
+      "key": "commands.waypoint.list.success"
+    },
+    {
+      "value": "Waypoint color is now %s",
+      "key": "commands.waypoint.modify.color"
+    },
+    {
+      "value": "Reset waypoint color",
+      "key": "commands.waypoint.modify.color.reset"
+    },
+    {
+      "value": "Waypoint style changed",
+      "key": "commands.waypoint.modify.style"
+    },
+    {
+      "value": "Set the weather to clear",
+      "key": "commands.weather.set.clear"
+    },
+    {
+      "value": "Set the weather to rain",
+      "key": "commands.weather.set.rain"
+    },
+    {
+      "value": "Set the weather to rain and thunder",
+      "key": "commands.weather.set.thunder"
+    },
+    {
+      "value": "Player is already whitelisted",
+      "key": "commands.whitelist.add.failed"
+    },
+    {
+      "value": "Added %s to the whitelist",
+      "key": "commands.whitelist.add.success"
+    },
+    {
+      "value": "Whitelist is already turned off",
+      "key": "commands.whitelist.alreadyOff"
+    },
+    {
+      "value": "Whitelist is already turned on",
+      "key": "commands.whitelist.alreadyOn"
+    },
+    {
+      "value": "Whitelist is now turned off",
+      "key": "commands.whitelist.disabled"
+    },
+    {
+      "value": "Whitelist is now turned on",
+      "key": "commands.whitelist.enabled"
+    },
+    {
+      "value": "There are %s whitelisted player(s): %s",
+      "key": "commands.whitelist.list"
+    },
+    {
+      "value": "There are no whitelisted players",
+      "key": "commands.whitelist.none"
+    },
+    {
+      "value": "Reloaded the whitelist",
+      "key": "commands.whitelist.reloaded"
+    },
+    {
+      "value": "Player is not whitelisted",
+      "key": "commands.whitelist.remove.failed"
+    },
+    {
+      "value": "Removed %s from the whitelist",
+      "key": "commands.whitelist.remove.success"
+    },
+    {
+      "value": "Nothing changed. The world border is already centered there",
+      "key": "commands.worldborder.center.failed"
+    },
+    {
+      "value": "Set the center of the world border to %s, %s",
+      "key": "commands.worldborder.center.success"
+    },
+    {
+      "value": "Nothing changed. The world border damage is already that amount",
+      "key": "commands.worldborder.damage.amount.failed"
+    },
+    {
+      "value": "Set the world border damage to %s per block each second",
+      "key": "commands.worldborder.damage.amount.success"
+    },
+    {
+      "value": "Nothing changed. The world border damage buffer is already that distance",
+      "key": "commands.worldborder.damage.buffer.failed"
+    },
+    {
+      "value": "Set the world border damage buffer to %s block(s)",
+      "key": "commands.worldborder.damage.buffer.success"
+    },
+    {
+      "value": "The world border is currently %s block(s) wide",
+      "key": "commands.worldborder.get"
+    },
+    {
+      "value": "World border cannot be bigger than %s blocks wide",
+      "key": "commands.worldborder.set.failed.big"
+    },
+    {
+      "value": "World border cannot be further out than %s blocks",
+      "key": "commands.worldborder.set.failed.far"
+    },
+    {
+      "value": "Nothing changed. The world border is already that size",
+      "key": "commands.worldborder.set.failed.nochange"
+    },
+    {
+      "value": "World border cannot be smaller than 1 block wide",
+      "key": "commands.worldborder.set.failed.small"
+    },
+    {
+      "value": "Growing the world border to %s block(s) wide over %s second(s)",
+      "key": "commands.worldborder.set.grow"
+    },
+    {
+      "value": "Set the world border to %s block(s) wide",
+      "key": "commands.worldborder.set.immediate"
+    },
+    {
+      "value": "Shrinking the world border to %s block(s) wide over %s second(s)",
+      "key": "commands.worldborder.set.shrink"
+    },
+    {
+      "value": "Nothing changed. The world border warning is already that distance",
+      "key": "commands.worldborder.warning.distance.failed"
+    },
+    {
+      "value": "Set the world border warning distance to %s block(s)",
+      "key": "commands.worldborder.warning.distance.success"
+    },
+    {
+      "value": "Nothing changed. The world border warning is already that amount of time",
+      "key": "commands.worldborder.warning.time.failed"
+    },
+    {
+      "value": "Set the world border warning time to %s second(s)",
+      "key": "commands.worldborder.warning.time.success"
+    },
+    {
+      "value": "∞",
+      "key": "effect.duration.infinite"
+    },
+    {
+      "value": "Absorption",
+      "key": "effect.minecraft.absorption"
+    },
+    {
+      "value": "Bad Omen",
+      "key": "effect.minecraft.bad_omen"
+    },
+    {
+      "value": "Blindness",
+      "key": "effect.minecraft.blindness"
+    },
+    {
+      "value": "Breath of the Nautilus",
+      "key": "effect.minecraft.breath_of_the_nautilus"
+    },
+    {
+      "value": "Conduit Power",
+      "key": "effect.minecraft.conduit_power"
+    },
+    {
+      "value": "Darkness",
+      "key": "effect.minecraft.darkness"
+    },
+    {
+      "value": "Dolphin's Grace",
+      "key": "effect.minecraft.dolphins_grace"
+    },
+    {
+      "value": "Fire Resistance",
+      "key": "effect.minecraft.fire_resistance"
+    },
+    {
+      "value": "Glowing",
+      "key": "effect.minecraft.glowing"
+    },
+    {
+      "value": "Haste",
+      "key": "effect.minecraft.haste"
+    },
+    {
+      "value": "Health Boost",
+      "key": "effect.minecraft.health_boost"
+    },
+    {
+      "value": "Hero of the Village",
+      "key": "effect.minecraft.hero_of_the_village"
+    },
+    {
+      "value": "Hunger",
+      "key": "effect.minecraft.hunger"
+    },
+    {
+      "value": "Infested",
+      "key": "effect.minecraft.infested"
+    },
+    {
+      "value": "Instant Damage",
+      "key": "effect.minecraft.instant_damage"
+    },
+    {
+      "value": "Instant Health",
+      "key": "effect.minecraft.instant_health"
+    },
+    {
+      "value": "Invisibility",
+      "key": "effect.minecraft.invisibility"
+    },
+    {
+      "value": "Jump Boost",
+      "key": "effect.minecraft.jump_boost"
+    },
+    {
+      "value": "Levitation",
+      "key": "effect.minecraft.levitation"
+    },
+    {
+      "value": "Luck",
+      "key": "effect.minecraft.luck"
+    },
+    {
+      "value": "Mining Fatigue",
+      "key": "effect.minecraft.mining_fatigue"
+    },
+    {
+      "value": "Nausea",
+      "key": "effect.minecraft.nausea"
+    },
+    {
+      "value": "Night Vision",
+      "key": "effect.minecraft.night_vision"
+    },
+    {
+      "value": "Oozing",
+      "key": "effect.minecraft.oozing"
+    },
+    {
+      "value": "Poison",
+      "key": "effect.minecraft.poison"
+    },
+    {
+      "value": "Raid Omen",
+      "key": "effect.minecraft.raid_omen"
+    },
+    {
+      "value": "Regeneration",
+      "key": "effect.minecraft.regeneration"
+    },
+    {
+      "value": "Resistance",
+      "key": "effect.minecraft.resistance"
+    },
+    {
+      "value": "Saturation",
+      "key": "effect.minecraft.saturation"
+    },
+    {
+      "value": "Slow Falling",
+      "key": "effect.minecraft.slow_falling"
+    },
+    {
+      "value": "Slowness",
+      "key": "effect.minecraft.slowness"
+    },
+    {
+      "value": "Speed",
+      "key": "effect.minecraft.speed"
+    },
+    {
+      "value": "Strength",
+      "key": "effect.minecraft.strength"
+    },
+    {
+      "value": "Trial Omen",
+      "key": "effect.minecraft.trial_omen"
+    },
+    {
+      "value": "Bad Luck",
+      "key": "effect.minecraft.unluck"
+    },
+    {
+      "value": "Water Breathing",
+      "key": "effect.minecraft.water_breathing"
+    },
+    {
+      "value": "Weakness",
+      "key": "effect.minecraft.weakness"
+    },
+    {
+      "value": "Weaving",
+      "key": "effect.minecraft.weaving"
+    },
+    {
+      "value": "Wind Charged",
+      "key": "effect.minecraft.wind_charged"
+    },
+    {
+      "value": "Wither",
+      "key": "effect.minecraft.wither"
+    },
+    {
+      "value": "No Effects",
+      "key": "effect.none"
+    },
+    {
+      "value": "I",
+      "key": "enchantment.level.1"
+    },
+    {
+      "value": "II",
+      "key": "enchantment.level.2"
+    },
+    {
+      "value": "III",
+      "key": "enchantment.level.3"
+    },
+    {
+      "value": "IV",
+      "key": "enchantment.level.4"
+    },
+    {
+      "value": "V",
+      "key": "enchantment.level.5"
+    },
+    {
+      "value": "VI",
+      "key": "enchantment.level.6"
+    },
+    {
+      "value": "VII",
+      "key": "enchantment.level.7"
+    },
+    {
+      "value": "VIII",
+      "key": "enchantment.level.8"
+    },
+    {
+      "value": "IX",
+      "key": "enchantment.level.9"
+    },
+    {
+      "value": "X",
+      "key": "enchantment.level.10"
+    },
+    {
+      "value": "Aqua Affinity",
+      "key": "enchantment.minecraft.aqua_affinity"
+    },
+    {
+      "value": "Bane of Arthropods",
+      "key": "enchantment.minecraft.bane_of_arthropods"
+    },
+    {
+      "value": "Curse of Binding",
+      "key": "enchantment.minecraft.binding_curse"
+    },
+    {
+      "value": "Blast Protection",
+      "key": "enchantment.minecraft.blast_protection"
+    },
+    {
+      "value": "Breach",
+      "key": "enchantment.minecraft.breach"
+    },
+    {
+      "value": "Channeling",
+      "key": "enchantment.minecraft.channeling"
+    },
+    {
+      "value": "Density",
+      "key": "enchantment.minecraft.density"
+    },
+    {
+      "value": "Depth Strider",
+      "key": "enchantment.minecraft.depth_strider"
+    },
+    {
+      "value": "Efficiency",
+      "key": "enchantment.minecraft.efficiency"
+    },
+    {
+      "value": "Feather Falling",
+      "key": "enchantment.minecraft.feather_falling"
+    },
+    {
+      "value": "Fire Aspect",
+      "key": "enchantment.minecraft.fire_aspect"
+    },
+    {
+      "value": "Fire Protection",
+      "key": "enchantment.minecraft.fire_protection"
+    },
+    {
+      "value": "Flame",
+      "key": "enchantment.minecraft.flame"
+    },
+    {
+      "value": "Fortune",
+      "key": "enchantment.minecraft.fortune"
+    },
+    {
+      "value": "Frost Walker",
+      "key": "enchantment.minecraft.frost_walker"
+    },
+    {
+      "value": "Impaling",
+      "key": "enchantment.minecraft.impaling"
+    },
+    {
+      "value": "Infinity",
+      "key": "enchantment.minecraft.infinity"
+    },
+    {
+      "value": "Knockback",
+      "key": "enchantment.minecraft.knockback"
+    },
+    {
+      "value": "Looting",
+      "key": "enchantment.minecraft.looting"
+    },
+    {
+      "value": "Loyalty",
+      "key": "enchantment.minecraft.loyalty"
+    },
+    {
+      "value": "Luck of the Sea",
+      "key": "enchantment.minecraft.luck_of_the_sea"
+    },
+    {
+      "value": "Lunge",
+      "key": "enchantment.minecraft.lunge"
+    },
+    {
+      "value": "Lure",
+      "key": "enchantment.minecraft.lure"
+    },
+    {
+      "value": "Mending",
+      "key": "enchantment.minecraft.mending"
+    },
+    {
+      "value": "Multishot",
+      "key": "enchantment.minecraft.multishot"
+    },
+    {
+      "value": "Piercing",
+      "key": "enchantment.minecraft.piercing"
+    },
+    {
+      "value": "Power",
+      "key": "enchantment.minecraft.power"
+    },
+    {
+      "value": "Projectile Protection",
+      "key": "enchantment.minecraft.projectile_protection"
+    },
+    {
+      "value": "Protection",
+      "key": "enchantment.minecraft.protection"
+    },
+    {
+      "value": "Punch",
+      "key": "enchantment.minecraft.punch"
+    },
+    {
+      "value": "Quick Charge",
+      "key": "enchantment.minecraft.quick_charge"
+    },
+    {
+      "value": "Respiration",
+      "key": "enchantment.minecraft.respiration"
+    },
+    {
+      "value": "Riptide",
+      "key": "enchantment.minecraft.riptide"
+    },
+    {
+      "value": "Sharpness",
+      "key": "enchantment.minecraft.sharpness"
+    },
+    {
+      "value": "Silk Touch",
+      "key": "enchantment.minecraft.silk_touch"
+    },
+    {
+      "value": "Smite",
+      "key": "enchantment.minecraft.smite"
+    },
+    {
+      "value": "Soul Speed",
+      "key": "enchantment.minecraft.soul_speed"
+    },
+    {
+      "value": "Sweeping Edge",
+      "key": "enchantment.minecraft.sweeping"
+    },
+    {
+      "value": "Sweeping Edge",
+      "key": "enchantment.minecraft.sweeping_edge"
+    },
+    {
+      "value": "Swift Sneak",
+      "key": "enchantment.minecraft.swift_sneak"
+    },
+    {
+      "value": "Thorns",
+      "key": "enchantment.minecraft.thorns"
+    },
+    {
+      "value": "Unbreaking",
+      "key": "enchantment.minecraft.unbreaking"
+    },
+    {
+      "value": "Curse of Vanishing",
+      "key": "enchantment.minecraft.vanishing_curse"
+    },
+    {
+      "value": "Wind Burst",
+      "key": "enchantment.minecraft.wind_burst"
+    },
+    {
+      "value": "Adventure Mode",
+      "key": "gameMode.adventure"
+    },
+    {
+      "value": "Your game mode has been updated to %s",
+      "key": "gameMode.changed"
+    },
+    {
+      "value": "Creative Mode",
+      "key": "gameMode.creative"
+    },
+    {
+      "value": "Hardcore Mode",
+      "key": "gameMode.hardcore"
+    },
+    {
+      "value": "Spectator Mode",
+      "key": "gameMode.spectator"
+    },
+    {
+      "value": "Survival Mode",
+      "key": "gameMode.survival"
+    },
+    {
+      "value": "Easy",
+      "key": "options.difficulty.easy"
+    },
+    {
+      "value": "Hostile mobs spawn but deal less damage. Hunger bar depletes and drains health down to 5 hearts.",
+      "key": "options.difficulty.easy.info"
+    },
+    {
+      "value": "Hard",
+      "key": "options.difficulty.hard"
+    },
+    {
+      "value": "Hostile mobs spawn and deal more damage. Hunger bar depletes and drains all health.",
+      "key": "options.difficulty.hard.info"
+    },
+    {
+      "value": "Hardcore",
+      "key": "options.difficulty.hardcore"
+    },
+    {
+      "value": "Normal",
+      "key": "options.difficulty.normal"
+    },
+    {
+      "value": "Hostile mobs spawn and deal standard damage. Hunger bar depletes and drains health down to half a heart.",
+      "key": "options.difficulty.normal.info"
+    },
+    {
+      "value": "Server Difficulty",
+      "key": "options.difficulty.online"
+    },
+    {
+      "value": "Peaceful",
+      "key": "options.difficulty.peaceful"
+    },
+    {
+      "value": "No hostile mobs and only some neutral mobs spawn. Hunger bar doesn't deplete and health replenishes over time.",
+      "key": "options.difficulty.peaceful.info"
+    },
+    {
+      "value": "Expected boolean",
+      "key": "parsing.bool.expected"
+    },
+    {
+      "value": "Invalid boolean: expected 'true' or 'false' but found '%s'",
+      "key": "parsing.bool.invalid"
+    },
+    {
+      "value": "Expected double",
+      "key": "parsing.double.expected"
+    },
+    {
+      "value": "Invalid double '%s'",
+      "key": "parsing.double.invalid"
+    },
+    {
+      "value": "Expected '%s'",
+      "key": "parsing.expected"
+    },
+    {
+      "value": "Expected float",
+      "key": "parsing.float.expected"
+    },
+    {
+      "value": "Invalid float '%s'",
+      "key": "parsing.float.invalid"
+    },
+    {
+      "value": "Expected integer",
+      "key": "parsing.int.expected"
+    },
+    {
+      "value": "Invalid integer '%s'",
+      "key": "parsing.int.invalid"
+    },
+    {
+      "value": "Expected long",
+      "key": "parsing.long.expected"
+    },
+    {
+      "value": "Invalid long '%s'",
+      "key": "parsing.long.invalid"
+    },
+    {
+      "value": "Invalid escape sequence '\\%s' in quoted string",
+      "key": "parsing.quote.escape"
+    },
+    {
+      "value": "Unclosed quoted string",
+      "key": "parsing.quote.expected.end"
+    },
+    {
+      "value": "Expected quote to start a string",
+      "key": "parsing.quote.expected.start"
+    },
+    {
+      "key": "arguments.block.tag.unknown",
+      "value": "Unknown block tag '%s'"
+    },
+    {
+      "key": "arguments.function.tag.unknown",
+      "value": "Unknown function tag '%s'"
+    },
+    {
+      "key": "arguments.function.unknown",
+      "value": "Unknown function %s"
+    },
+    {
+      "key": "arguments.item.component.expected",
+      "value": "Expected item component"
+    },
+    {
+      "key": "arguments.item.component.malformed",
+      "value": "Malformed '%s' component: '%s'"
+    },
+    {
+      "key": "arguments.item.component.repeated",
+      "value": "Item component '%s' was repeated, but only one value can be specified"
+    },
+    {
+      "key": "arguments.item.component.unknown",
+      "value": "Unknown item component '%s'"
+    },
+    {
+      "key": "arguments.item.malformed",
+      "value": "Malformed item: '%s'"
+    },
+    {
+      "key": "arguments.item.overstacked",
+      "value": "%s can only stack up to %s"
+    },
+    {
+      "key": "arguments.item.predicate.malformed",
+      "value": "Malformed '%s' predicate: '%s'"
+    },
+    {
+      "key": "arguments.item.predicate.unknown",
+      "value": "Unknown item predicate '%s'"
+    },
+    {
+      "key": "arguments.item.tag.unknown",
+      "value": "Unknown item tag '%s'"
+    },
+    {
+      "key": "arguments.nbtpath.node.invalid",
+      "value": "Invalid NBT path element"
+    },
+    {
+      "key": "arguments.nbtpath.nothing_found",
+      "value": "Found no elements matching %s"
+    },
+    {
+      "key": "arguments.nbtpath.too_deep",
+      "value": "Resulting NBT too deeply nested"
+    },
+    {
+      "key": "arguments.nbtpath.too_large",
+      "value": "Resulting NBT too large"
+    },
+    {
+      "key": "arguments.objective.notFound",
+      "value": "Unknown scoreboard objective '%s'"
+    },
+    {
+      "key": "arguments.objective.readonly",
+      "value": "Scoreboard objective '%s' is read-only"
+    },
+    {
+      "key": "arguments.operation.div0",
+      "value": "Cannot divide by zero"
+    },
+    {
+      "key": "arguments.operation.invalid",
+      "value": "Invalid operation"
+    },
+    {
+      "key": "arguments.swizzle.invalid",
+      "value": "Invalid swizzle: expected combination of 'x', 'y' and 'z'"
+    }
+  ]
+}
