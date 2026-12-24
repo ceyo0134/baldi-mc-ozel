@@ -1,0 +1,65 @@
+name: Proje Cikar
+
+on:
+  workflow_dispatch:
+    inputs:
+      sadece_kontrol:
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  cikar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Repo gizli mi
+        run: |
+          code=$(curl -s -o /dev/null -w '%{http_code}' "https://github.com/$GITHUB_REPOSITORY")
+          echo "girissiz kod: $code"
+          [ "$code" = "404" ] || { echo "::error::kontrol gecmedi ($code)"; exit 1; }
+
+      - uses: actions/checkout@v4
+        if: ${{ !inputs.sadece_kontrol }}
+        with:
+          ref: oyun-girdi
+
+      - name: AssetRipper indir
+        if: ${{ !inputs.sadece_kontrol }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          url=$(gh api repos/AssetRipper/AssetRipper/releases/latest -q '.assets[] | select(.name|test("linux.*(x64|x86_64)";"i")) | .browser_download_url' | head -1)
+          echo "$url"
+          mkdir -p "$RUNNER_TEMP/ar" && curl -sSfL -o "$RUNNER_TEMP/ar.zip" "$url"
+          unzip -q "$RUNNER_TEMP/ar.zip" -d "$RUNNER_TEMP/ar"
+
+      - name: Projeye cevir
+        if: ${{ !inputs.sadece_kontrol }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/oyun" "$RUNNER_TEMP/proje"
+          cat oyun.tar.gz.* | tar -xzf - -C "$RUNNER_TEMP/oyun"
+          bin=$(find "$RUNNER_TEMP/ar" -maxdepth 2 -type f -name 'AssetRipper*' ! -name '*.*' | head -1)
+          chmod +x "$bin"
+          "$bin" --headless --port 8000 > "$RUNNER_TEMP/ar.log" 2>&1 &
+          for i in $(seq 1 60); do curl -s -o /dev/null http://127.0.0.1:8000/ && break; sleep 2; done
+          curl -sS -o /dev/null -X POST --data-urlencode "Path=$RUNNER_TEMP/oyun/baldcraft" http://127.0.0.1:8000/LoadFolder
+          curl -sS -o /dev/null -X POST --data-urlencode "Path=$RUNNER_TEMP/proje" http://127.0.0.1:8000/Export/UnityProject
+          tail -30 "$RUNNER_TEMP/ar.log"
+          kill %1 || true
+          du -sh "$RUNNER_TEMP/proje"; test -n "$(find "$RUNNER_TEMP/proje" -name '*.unity' | head -1)"
+
+      - name: Projeyi dala gonder
+        if: ${{ !inputs.sadece_kontrol }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd "$RUNNER_TEMP/proje"
+          find . -type f -size +95M -print -delete
+          find . -type d -name .git -prune -exec rm -rf {} +
+          git init -q -b zaacraft-proje
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add -A -f && git commit -qm "Baldcraft Unity projesi (AssetRipper)"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" zaacraft-proje
