@@ -108,10 +108,6 @@ public class PrincipalScript : MonoBehaviour
 		{
 			audioQueue.QueueAudio(audNoDrinking);
 		}
-		else if (playerScript.guiltType == "bullying") // ZaaCraft: karakterlere vurmak
-		{
-			audioQueue.QueueAudio(audNoBullying);
-		}
 		else if (playerScript.guiltType == "escape")
 		{
 			audioQueue.QueueAudio(audNoEscaping);

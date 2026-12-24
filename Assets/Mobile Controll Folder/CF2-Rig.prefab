@@ -1165,7 +1165,7 @@ MonoBehaviour:
       positiveAxisAsPositive: 1
       negativeAxisAsPositive: 1
   vertSwipeBinding:
-    enabled: 1
+    enabled: 0
     targetList:
     - separateAxes: 0
       singleAxis: Mouse Y
